@@ -2,7 +2,7 @@
 
 - **Project:** *Time's Up!* Android App (French single-phone pass-and-play party game)
 - **Repository:** `https://github.com/MatthieuHanania/times-up-android` (Public, MIT License)
-- **Status:** **v1.1.0** — Milestones 0–5 ALL `[x]`, `RulesDialog` added on `HomeScreen`, `FullGameFlowTest` 2/2 PASS, signed GitHub Releases published.
+- **Status:** **v1.2.0** — Milestones 0–5 ALL `[x]`, `RulesDialog` added, French word bank tightened to **1,933** mime-friendly cards (~26yo audience), signed GitHub Releases published.
 
 ## Local Environment
 
