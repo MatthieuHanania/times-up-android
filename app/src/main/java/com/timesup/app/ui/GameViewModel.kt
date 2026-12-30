@@ -17,12 +17,15 @@ import kotlinx.coroutines.CoroutineDispatcher
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.delay
+import kotlinx.coroutines.ensureActive
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.isActive
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.sync.Mutex
+import kotlinx.coroutines.sync.withLock
 import kotlin.random.Random
 
 enum class AppScreen {
@@ -61,6 +64,8 @@ class GameViewModel(
     val uiState: StateFlow<GameUiState> = _uiState.asStateFlow()
 
     private var timerJob: Job? = null
+    private var pendingTransitionJob: Job? = null
+    private val snapshotMutex = Mutex()
     private var currentSeenWordIds: Set<String> = emptySet()
     private var hasUserEditedSetup: Boolean = false
 
@@ -103,34 +108,55 @@ class GameViewModel(
     }
 
     fun openSetup() {
-        _uiState.update { it.copy(screen = AppScreen.SETUP, errorMessage = null) }
+        cancelPendingTransition()
+        _uiState.update { it.copy(screen = AppScreen.SETUP, isLoading = false, errorMessage = null) }
     }
 
     fun resumeSavedMatch() {
+        if (_uiState.value.isLoading) return
+        cancelPendingTransition()
         cancelTimer()
-        viewModelScope.launch {
-            val rawSaved = preferencesRepository.loadMatchSnapshot()
-            if (rawSaved == null) {
-                _uiState.update { it.copy(hasSavedMatch = false) }
-                return@launch
-            }
+        _uiState.update { it.copy(isLoading = true, errorMessage = null) }
 
-            // Never expose the active word card immediately when resuming a mid-turn snapshot.
-            val restored = if (rawSaved.phase is GamePhase.TurnPlay && !rawSaved.phase.turn.isPaused) {
-                gameEngine.pauseTurn(rawSaved).also { pausedState ->
-                    preferencesRepository.saveMatchSnapshot(pausedState)
+        pendingTransitionJob = viewModelScope.launch {
+            try {
+                val rawSaved = preferencesRepository.loadMatchSnapshot()
+                ensureActive()
+
+                if (rawSaved == null) {
+                    _uiState.update { it.copy(hasSavedMatch = false, isLoading = false) }
+                    return@launch
                 }
-            } else {
-                rawSaved
-            }
 
-            _uiState.update {
-                it.copy(
-                    screen = mapPhaseToScreen(restored.phase),
-                    matchState = restored,
-                    hasSavedMatch = true,
-                    errorMessage = null,
-                )
+                // Never expose the active word card immediately when resuming a mid-turn snapshot.
+                val restored = if (rawSaved.phase is GamePhase.TurnPlay && !rawSaved.phase.turn.isPaused) {
+                    gameEngine.pauseTurn(rawSaved).also { pausedState ->
+                        ensureActive()
+                        persistSnapshotLocked(pausedState)
+                    }
+                } else {
+                    rawSaved
+                }
+                ensureActive()
+
+                _uiState.update {
+                    it.copy(
+                        screen = mapPhaseToScreen(restored.phase),
+                        matchState = restored,
+                        hasSavedMatch = true,
+                        isLoading = false,
+                        errorMessage = null,
+                    )
+                }
+            } catch (e: CancellationException) {
+                throw e
+            } catch (_: Exception) {
+                _uiState.update {
+                    it.copy(
+                        isLoading = false,
+                        errorMessage = "Impossible de reprendre la partie.",
+                    )
+                }
             }
         }
     }
@@ -168,12 +194,15 @@ class GameViewModel(
 
     fun startNewMatch() {
         if (_uiState.value.isLoading) return
+        cancelPendingTransition()
         cancelTimer()
         _uiState.update { it.copy(isLoading = true, errorMessage = null) }
 
-        viewModelScope.launch {
+        pendingTransitionJob = viewModelScope.launch {
             try {
                 val allWords = wordBankRepository.loadWords()
+                ensureActive()
+
                 val config = _uiState.value.setupConfig
                 val selection = wordSelector.selectWords(
                     allWords = allWords,
@@ -181,16 +210,20 @@ class GameViewModel(
                     count = config.wordCount,
                     random = random,
                 )
-                currentSeenWordIds = selection.updatedSeenIds
-                preferencesRepository.updateSeenWordIds(selection.updatedSeenIds)
-
                 val matchState = gameEngine.startMatch(
                     config = config,
                     selectedWords = selection.selectedWords,
                     random = random,
                 )
+                ensureActive()
+
+                currentSeenWordIds = selection.updatedSeenIds
+                preferencesRepository.updateSeenWordIds(selection.updatedSeenIds)
                 preferencesRepository.saveLastConfig(matchState.config)
-                preferencesRepository.saveMatchSnapshot(matchState)
+                ensureActive()
+
+                persistSnapshotLocked(matchState)
+                ensureActive()
 
                 _uiState.update {
                     it.copy(
@@ -227,9 +260,7 @@ class GameViewModel(
                 hasSavedMatch = true,
             )
         }
-        viewModelScope.launch {
-            preferencesRepository.saveMatchSnapshot(next)
-        }
+        persistSnapshot(next)
     }
 
     fun startTurn() {
@@ -244,9 +275,7 @@ class GameViewModel(
                 hasSavedMatch = true,
             )
         }
-        viewModelScope.launch {
-            preferencesRepository.saveMatchSnapshot(next)
-        }
+        persistSnapshot(next)
         startTimer()
     }
 
@@ -269,9 +298,7 @@ class GameViewModel(
                         hasSavedMatch = true,
                     )
                 }
-                viewModelScope.launch {
-                    preferencesRepository.saveMatchSnapshot(next)
-                }
+                persistSnapshot(next)
             }
 
             GamePhase.Winner -> {
@@ -284,9 +311,7 @@ class GameViewModel(
                         hasSavedMatch = false,
                     )
                 }
-                viewModelScope.launch {
-                    preferencesRepository.clearMatchSnapshot()
-                }
+                clearSnapshot()
             }
 
             else -> {
@@ -317,9 +342,7 @@ class GameViewModel(
         if (next == current) return
 
         _uiState.update { it.copy(matchState = next) }
-        viewModelScope.launch {
-            preferencesRepository.saveMatchSnapshot(next)
-        }
+        persistSnapshot(next)
     }
 
     fun resumeTurn() {
@@ -328,9 +351,7 @@ class GameViewModel(
         if (next == current) return
 
         _uiState.update { it.copy(matchState = next) }
-        viewModelScope.launch {
-            preferencesRepository.saveMatchSnapshot(next)
-        }
+        persistSnapshot(next)
         startTimer()
     }
 
@@ -353,12 +374,11 @@ class GameViewModel(
                 hasSavedMatch = true,
             )
         }
-        viewModelScope.launch {
-            preferencesRepository.saveMatchSnapshot(next)
-        }
+        persistSnapshot(next)
     }
 
     fun playAgain() {
+        cancelPendingTransition()
         cancelTimer()
         val previousConfig = _uiState.value.matchState?.config ?: _uiState.value.setupConfig
         hasUserEditedSetup = true
@@ -368,27 +388,26 @@ class GameViewModel(
                 setupConfig = previousConfig,
                 matchState = null,
                 hasSavedMatch = false,
+                isLoading = false,
                 errorMessage = null,
             )
         }
-        viewModelScope.launch {
-            preferencesRepository.clearMatchSnapshot()
-        }
+        clearSnapshot()
     }
 
     fun quitToHome() {
+        cancelPendingTransition()
         cancelTimer()
         _uiState.update {
             it.copy(
                 screen = AppScreen.HOME,
                 matchState = null,
                 hasSavedMatch = false,
+                isLoading = false,
                 errorMessage = null,
             )
         }
-        viewModelScope.launch {
-            preferencesRepository.clearMatchSnapshot()
-        }
+        clearSnapshot()
     }
 
     private fun startTimer() {
@@ -417,9 +436,7 @@ class GameViewModel(
                             hasSavedMatch = true,
                         )
                     }
-                    viewModelScope.launch {
-                        preferencesRepository.saveMatchSnapshot(expired)
-                    }
+                    persistSnapshot(expired)
                     break
                 } else {
                     _uiState.update { it.copy(matchState = ticked) }
@@ -429,6 +446,39 @@ class GameViewModel(
                 }
             }
         }
+    }
+
+    private fun persistSnapshot(state: MatchState) {
+        viewModelScope.launch {
+            persistSnapshotLocked(state)
+        }
+    }
+
+    private suspend fun persistSnapshotLocked(state: MatchState) {
+        try {
+            snapshotMutex.withLock {
+                preferencesRepository.saveMatchSnapshot(state)
+            }
+        } catch (e: CancellationException) {
+            throw e
+        }
+    }
+
+    private fun clearSnapshot() {
+        viewModelScope.launch {
+            try {
+                snapshotMutex.withLock {
+                    preferencesRepository.clearMatchSnapshot()
+                }
+            } catch (e: CancellationException) {
+                throw e
+            }
+        }
+    }
+
+    private fun cancelPendingTransition() {
+        pendingTransitionJob?.cancel()
+        pendingTransitionJob = null
     }
 
     private fun cancelTimer() {
@@ -445,6 +495,7 @@ class GameViewModel(
     }
 
     override fun onCleared() {
+        cancelPendingTransition()
         cancelTimer()
         // SoundFeedbackManager is owned by AppContainer and intentionally not released here
         // so configuration changes and Activity recreations do not kill the shared SoundPool.

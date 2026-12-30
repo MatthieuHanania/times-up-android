@@ -21,6 +21,7 @@ class AssetWordBankRepository(
 ) : WordBankRepository {
 
     private val mutex = Mutex()
+    @Volatile
     private var cachedWords: List<WordCard>? = null
 
     override suspend fun loadWords(): List<WordCard> {

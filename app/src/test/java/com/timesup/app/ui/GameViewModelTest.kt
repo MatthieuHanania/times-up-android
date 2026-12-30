@@ -13,6 +13,7 @@ import com.timesup.app.domain.model.Team
 import com.timesup.app.domain.model.TeamId
 import com.timesup.app.domain.model.TurnState
 import com.timesup.app.domain.model.WordCard
+import kotlinx.coroutines.CompletableDeferred
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.flow.Flow
@@ -212,6 +213,10 @@ class GameViewModelTest {
         val restoredPhase = vm.uiState.value.matchState?.phase as GamePhase.TurnPlay
         assertTrue("Resumed TurnPlay must be forced paused to hide card", restoredPhase.turn.isPaused)
         assertEquals(14, restoredPhase.turn.remainingSeconds)
+        assertTrue(
+            "Persisted snapshot must also be forced paused",
+            (prefsRepo.savedSnapshot?.phase as GamePhase.TurnPlay).turn.isPaused,
+        )
 
         // Timer must not tick until player explicitly resumes
         advanceTimeBy(3_000L)
@@ -335,12 +340,80 @@ class GameViewModelTest {
         assertEquals(0, soundManager.passedCount)
         assertEquals(1, vm.uiState.value.matchState?.currentRoundDeck?.size)
     }
+
+    @Test
+    fun openSetupWhileLoadingWordsCancelsTransitionAndDoesNotHijackScreen() = runTest(testDispatcher) {
+        val gate = CompletableDeferred<List<WordCard>>()
+        wordBank.loadWordsDeferred = gate
+        val vm = createViewModel()
+        runCurrent()
+
+        vm.openSetup()
+        vm.updateSetupConfig(wordCount = 10, turnDurationSeconds = 30)
+        vm.startNewMatch()
+        runCurrent()
+        assertTrue(vm.uiState.value.isLoading)
+
+        vm.openSetup()
+        assertFalse(vm.uiState.value.isLoading)
+        assertEquals(AppScreen.SETUP, vm.uiState.value.screen)
+
+        gate.complete(buildWords(20))
+        runCurrent()
+
+        assertEquals(AppScreen.SETUP, vm.uiState.value.screen)
+        assertFalse(vm.uiState.value.isLoading)
+        assertNull(vm.uiState.value.matchState)
+        assertNull(prefsRepo.savedSnapshot)
+        assertEquals(0, prefsRepo.updateSeenWordIdsCount)
+        assertEquals(0, prefsRepo.saveLastConfigCount)
+    }
+
+    @Test
+    fun quitToHomeWhileLoadingSnapshotCancelsResumeAndDoesNotResurrectSnapshot() = runTest(testDispatcher) {
+        val activeSnapshot = buildMatchInTurnPlay(
+            roundType = RoundType.FREE_DESCRIPTION,
+            remainingSeconds = 12,
+            isPaused = false,
+        )
+        prefsRepo.savedSnapshot = activeSnapshot
+        val vm = createViewModel()
+        runCurrent()
+        assertTrue(vm.uiState.value.hasSavedMatch)
+
+        val gate = CompletableDeferred<MatchState?>()
+        prefsRepo.loadSnapshotDeferred = gate
+
+        vm.resumeSavedMatch()
+        runCurrent()
+        assertTrue(vm.uiState.value.isLoading)
+
+        vm.quitToHome()
+        runCurrent()
+        assertEquals(AppScreen.HOME, vm.uiState.value.screen)
+        assertFalse(vm.uiState.value.isLoading)
+        assertFalse(vm.uiState.value.hasSavedMatch)
+        assertNull(prefsRepo.savedSnapshot)
+
+        gate.complete(activeSnapshot)
+        runCurrent()
+
+        assertEquals(AppScreen.HOME, vm.uiState.value.screen)
+        assertFalse(vm.uiState.value.isLoading)
+        assertFalse(vm.uiState.value.hasSavedMatch)
+        assertNull(vm.uiState.value.matchState)
+        assertNull(prefsRepo.savedSnapshot)
+        assertEquals(0, prefsRepo.saveSnapshotCount)
+    }
 }
 
 private class FakeWordBankRepository(
     private val words: List<WordCard>,
 ) : WordBankRepository {
-    override suspend fun loadWords(): List<WordCard> = words
+    var loadWordsDeferred: CompletableDeferred<List<WordCard>>? = null
+
+    override suspend fun loadWords(): List<WordCard> =
+        loadWordsDeferred?.await() ?: words
 }
 
 private class FakeGamePreferencesRepository(
@@ -351,14 +424,18 @@ private class FakeGamePreferencesRepository(
     override val preferences: Flow<UserPreferences> = prefsFlow.asStateFlow()
 
     var savedSnapshot: MatchState? = null
+    var loadSnapshotDeferred: CompletableDeferred<MatchState?>? = null
     var saveSnapshotCount: Int = 0
     var clearSnapshotCount: Int = 0
+    var updateSeenWordIdsCount: Int = 0
+    var saveLastConfigCount: Int = 0
 
     override suspend fun setSoundEnabled(enabled: Boolean) {
         prefsFlow.update { it.copy(soundEnabled = enabled) }
     }
 
     override suspend fun saveLastConfig(config: GameConfig) {
+        saveLastConfigCount++
         prefsFlow.update {
             it.copy(
                 lastWordCount = config.wordCount,
@@ -370,6 +447,7 @@ private class FakeGamePreferencesRepository(
     }
 
     override suspend fun updateSeenWordIds(ids: Set<String>) {
+        updateSeenWordIdsCount++
         prefsFlow.update { it.copy(seenWordIds = ids) }
     }
 
@@ -378,7 +456,8 @@ private class FakeGamePreferencesRepository(
         saveSnapshotCount++
     }
 
-    override suspend fun loadMatchSnapshot(): MatchState? = savedSnapshot
+    override suspend fun loadMatchSnapshot(): MatchState? =
+        loadSnapshotDeferred?.await() ?: savedSnapshot
 
     override suspend fun clearMatchSnapshot() {
         savedSnapshot = null
