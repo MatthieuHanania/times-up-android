@@ -1,0 +1,50 @@
+# Task / Agent scratch
+.superpowers/
+
+# Local & signing secrets
+local.properties
+keystore.properties
+*.jks
+*.keystore
+
+# Word bank download cache
+tools/wordbank/sources/cache/
+
+# Gradle & Android build outputs
+.gradle/
+build/
+*/build/
+app/build/
+app/release/
+*.apk
+*.aab
+*.ap_
+*.dex
+.cxx/
+.externalNativeBuild/
+captures/
+output/
+
+# Kotlin
+.kotlin/
+
+# IDE / Editors
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+*.swp
+*~
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini

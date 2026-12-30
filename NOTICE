@@ -1,0 +1,13 @@
+Time's Up! Android App
+Copyright (c) 2026 Matthieu Hanania
+Licensed under the MIT License (see LICENSE).
+
+-------------------------------------------------------------------------------
+Third-Party Word Bank & Asset Attributions
+-------------------------------------------------------------------------------
+
+External permissive datasets (MIT / CC0 / Apache-2.0) and curated seed packs
+ingested into `app/src/main/assets/words_fr.json` during Milestone 3 (Task 5)
+will be listed below alongside `tools/wordbank/SOURCES.md`.
+
+(Attribution stub initialized in Milestone 0; no external datasets ingested yet.)
