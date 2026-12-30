@@ -5,24 +5,30 @@ import androidx.compose.material3.lightColorScheme
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.graphics.Color
 
-private val WarmCoral = Color(0xFFFF5A36)
-private val CreamSurface = Color(0xFFFFF8F0)
-private val DeepInk = Color(0xFF231917)
-private val SunsetGold = Color(0xFFFFC857)
-private val MintAccent = Color(0xFF2A9D8F)
-private val SoftCard = Color(0xFFFFFFFF)
-
 private val TimesUpColorScheme = lightColorScheme(
-    primary = WarmCoral,
+    primary = Team1Coral,
     onPrimary = Color.White,
-    secondary = MintAccent,
+    primaryContainer = Team1CoralSoft,
+    onPrimaryContainer = Team1CoralDark,
+    secondary = Team2Teal,
     onSecondary = Color.White,
-    tertiary = SunsetGold,
+    secondaryContainer = Team2TealSoft,
+    onSecondaryContainer = Team2TealDark,
+    tertiary = SunshineGold,
     onTertiary = DeepInk,
-    background = CreamSurface,
+    tertiaryContainer = SunshineGoldSoft,
+    onTertiaryContainer = DeepInk,
+    background = CreamCanvas,
     onBackground = DeepInk,
-    surface = SoftCard,
+    surface = SurfaceWhite,
     onSurface = DeepInk,
+    surfaceVariant = SurfaceWarm,
+    onSurfaceVariant = MutedInk,
+    outline = SoftOutline,
+    error = UrgentRose,
+    onError = Color.White,
+    errorContainer = UrgentRoseSoft,
+    onErrorContainer = UrgentRose,
 )
 
 @Composable
@@ -31,6 +37,8 @@ fun TimesUpTheme(
 ) {
     MaterialTheme(
         colorScheme = TimesUpColorScheme,
+        typography = TimesUpTypography,
+        shapes = TimesUpShapes,
         content = content,
     )
 }

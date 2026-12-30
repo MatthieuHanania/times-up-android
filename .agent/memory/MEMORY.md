@@ -2,7 +2,7 @@
 
 - **Project:** *Time's Up!* Android App (French single-phone pass-and-play party game)
 - **Repository:** `https://github.com/MatthieuHanania/times-up-android` (Public, MIT License)
-- **Current Milestone:** Milestones 0, 1, 2 & 3 complete (`[x]`); **Milestone 4 (Task 6: Playful Compose UI & Swipe Physics)** is NEXT.
+- **Current Milestone:** Milestones 0, 1, 2, 3 & 4 complete (`[x]`); **Milestone 5 (Tasks 7 & 8: Audio/Haptics, R8 & E2E Walkthrough)** is NEXT.
 
 ## Local Environment
 
