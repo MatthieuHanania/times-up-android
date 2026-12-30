@@ -2,7 +2,7 @@
 
 - **Project:** *Time's Up!* Android App (French single-phone pass-and-play party game)
 - **Repository:** `https://github.com/MatthieuHanania/times-up-android` (Public, MIT License)
-- **Current Milestone:** Milestone 1 complete (`[x]`); **Milestone 2 (Task 3: Pure Kotlin Domain Layer — `GameEngine` & `WordSelector`) is NEXT**.
+- **Current Milestone:** Milestones 0, 1 & 2 complete (`[x]`); **Milestone 3 (Task 5: Curated French Word Bank — >= 2,500 mimeable words)** is NEXT.
 
 ## Local Environment
 
