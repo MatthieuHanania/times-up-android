@@ -224,7 +224,7 @@ fun RoundButtonCard(
                 ) {
                     Icon(
                         imageVector = Icons.Rounded.PlayArrow,
-                        contentDescription = "Jouer",
+                        contentDescription = null,
                         tint = meta.accentColor,
                         modifier = Modifier.size(26.dp),
                     )

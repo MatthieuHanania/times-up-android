@@ -47,13 +47,13 @@ fun ConfettiOverlay(
             ConfettiParticle(
                 xFraction = rng.nextFloat(),
                 startYOffset = rng.nextFloat(),
-                speed = 0.65f + rng.nextFloat() * 0.85f,
+                speed = if (rng.nextFloat() < 0.65f) 1f else 2f,
                 widthDp = 6f + rng.nextFloat() * 7f,
                 heightDp = 9f + rng.nextFloat() * 8f,
                 swayAmplitudeDp = 10f + rng.nextFloat() * 18f,
-                swayFrequency = 1.5f + rng.nextFloat() * 2.5f,
+                swayFrequency = (1 + rng.nextInt(3)).toFloat(),
                 phase = rng.nextFloat() * (2f * PI.toFloat()),
-                rotationSpeed = (if (rng.nextBoolean()) 1f else -1f) * (180f + rng.nextFloat() * 280f),
+                rotationSpeed = (if (rng.nextBoolean()) 1f else -1f) * (1 + rng.nextInt(2)) * 360f,
                 color = ConfettiPalette[index % ConfettiPalette.size],
                 isCircle = index % 4 == 0,
             )

@@ -40,6 +40,7 @@ import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableLongStateOf
 import androidx.compose.runtime.mutableStateOf
@@ -106,6 +107,12 @@ fun TurnPlayScreen(
 
     var nextTriggerId by remember { mutableLongStateOf(0L) }
     var swipeTrigger by remember { mutableStateOf<SwipeActionRequest?>(null) }
+
+    LaunchedEffect(turn.isPaused) {
+        if (turn.isPaused) {
+            swipeTrigger = null
+        }
+    }
 
     BackHandler {
         if (!turn.isPaused) {
@@ -275,6 +282,11 @@ fun TurnPlayScreen(
                             swipeTrigger = swipeTrigger,
                             onGuessed = onGuessed,
                             onPassed = onPassed,
+                            onSwipeTriggerConsumed = { consumedId ->
+                                if (swipeTrigger?.id == consumedId) {
+                                    swipeTrigger = null
+                                }
+                            },
                             modifier = Modifier.testTag("turn_word_card"),
                         )
                     }

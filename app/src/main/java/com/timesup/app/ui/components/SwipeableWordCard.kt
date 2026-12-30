@@ -30,11 +30,13 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableFloatStateOf
+import androidx.compose.runtime.mutableLongStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.runtime.setValue
+import androidx.compose.runtime.withFrameNanos
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
@@ -93,6 +95,7 @@ fun SwipeableWordCard(
     onGuessed: () -> Unit,
     onPassed: () -> Unit,
     modifier: Modifier = Modifier,
+    onSwipeTriggerConsumed: (Long) -> Unit = {},
 ) {
     val density = LocalDensity.current
     val scope = rememberCoroutineScope()
@@ -101,9 +104,14 @@ fun SwipeableWordCard(
 
     var cardWidthPx by remember { mutableFloatStateOf(0f) }
     var showLastCardHint by remember { mutableStateOf(false) }
+    var hintTriggerId by remember { mutableLongStateOf(0L) }
+    // Unkeyed remember captures the initial event ID on mount so stale events never replay.
+    var lastHandledBounceId by remember { mutableLongStateOf(singleCardBounceEventId) }
 
+    val currentCardId by rememberUpdatedState(card.id)
     val currentOnGuessed by rememberUpdatedState(onGuessed)
     val currentOnPassed by rememberUpdatedState(onPassed)
+    val currentOnSwipeTriggerConsumed by rememberUpdatedState(onSwipeTriggerConsumed)
     val currentInteractionEnabled by rememberUpdatedState(isInteractionEnabled)
     val currentIsSingleCard by rememberUpdatedState(isSingleCard)
     val currentCardWidthPx by rememberUpdatedState(cardWidthPx)
@@ -115,8 +123,8 @@ fun SwipeableWordCard(
     val deckLiftPx = remember(density) { with(density) { 14.dp.toPx() } }
     val bounceAmplitudePx = remember(density) { with(density) { 26.dp.toPx() } }
 
-    suspend fun runBounceFeedback() {
-        showLastCardHint = true
+    suspend fun runBounceMotionOnly() {
+        hintTriggerId += 1L
         offsetX.animateTo(
             targetValue = -bounceAmplitudePx,
             animationSpec = tween(durationMillis = 75),
@@ -128,8 +136,6 @@ fun SwipeableWordCard(
                 stiffness = Spring.StiffnessMedium,
             ),
         )
-        delay(HINT_VISIBLE_MS)
-        showLastCardHint = false
     }
 
     suspend fun animateExitAndNotify(direction: SwipeDirection) {
@@ -137,9 +143,11 @@ fun SwipeableWordCard(
         if (direction == SwipeDirection.PASSED && currentIsSingleCard) {
             gestureLock.isAnimatingOut = true
             try {
+                // Advance ViewModel bounce counter while locked so the event effect does not double-bounce.
                 currentOnPassed()
-                runBounceFeedback()
+                runBounceMotionOnly()
             } finally {
+                // Unlock immediately after spring settles (never during the hint display timer).
                 gestureLock.isAnimatingOut = false
             }
             return
@@ -148,7 +156,7 @@ fun SwipeableWordCard(
         gestureLock.isAnimatingOut = true
         val width = currentCardWidthPx.takeIf { it > 0f } ?: defaultExitPx
         val targetX = if (direction == SwipeDirection.GUESSED) width * 1.4f else -width * 1.4f
-        val expectedCardId = card.id
+        val expectedCardId = currentCardId
         try {
             offsetX.animateTo(
                 targetValue = targetX,
@@ -159,8 +167,9 @@ fun SwipeableWordCard(
             } else {
                 currentOnPassed()
             }
-            // If parent did not swap card (e.g. blocked/paused), restore card position cleanly.
-            if (card.id == expectedCardId) {
+            // Wait one frame for parent state to swap cards before resetting position if unchanged.
+            withFrameNanos { }
+            if (currentCardId == expectedCardId) {
                 offsetX.snapTo(0f)
             }
         } finally {
@@ -173,17 +182,37 @@ fun SwipeableWordCard(
         gestureLock.isAnimatingOut = false
     }
 
+    LaunchedEffect(hintTriggerId) {
+        if (hintTriggerId <= 0L) return@LaunchedEffect
+        showLastCardHint = true
+        delay(HINT_VISIBLE_MS)
+        showLastCardHint = false
+    }
+
     LaunchedEffect(singleCardBounceEventId) {
-        if (singleCardBounceEventId > 0L) {
-            runBounceFeedback()
+        if (singleCardBounceEventId > lastHandledBounceId) {
+            lastHandledBounceId = singleCardBounceEventId
+            if (currentIsSingleCard && !gestureLock.isAnimatingOut) {
+                scope.launch {
+                    gestureLock.isAnimatingOut = true
+                    try {
+                        runBounceMotionOnly()
+                    } finally {
+                        gestureLock.isAnimatingOut = false
+                    }
+                }
+            }
         }
     }
 
     LaunchedEffect(swipeTrigger?.id) {
         val request = swipeTrigger ?: return@LaunchedEffect
-        if (request.id > 0L && !gestureLock.isAnimatingOut) {
-            scope.launch {
-                animateExitAndNotify(request.direction)
+        if (request.id > 0L) {
+            currentOnSwipeTriggerConsumed(request.id)
+            if (!gestureLock.isAnimatingOut) {
+                scope.launch {
+                    animateExitAndNotify(request.direction)
+                }
             }
         }
     }

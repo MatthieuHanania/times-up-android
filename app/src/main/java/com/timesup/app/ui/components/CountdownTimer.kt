@@ -19,7 +19,10 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.State
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableFloatStateOf
+import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
@@ -75,9 +78,10 @@ fun CountdownTimer(
         label = "timer_border",
     )
 
-    val pulseTransition = rememberInfiniteTransition(label = "timer_pulse")
-    val pulseScale = if (isUrgent && !isPaused) {
-        val animated by pulseTransition.animateFloat(
+    val staticScale = remember { mutableFloatStateOf(1f) }
+    val pulseScale: State<Float> = if (isUrgent && !isPaused) {
+        val pulseTransition = rememberInfiniteTransition(label = "timer_pulse")
+        pulseTransition.animateFloat(
             initialValue = 1f,
             targetValue = 1.09f,
             animationSpec = infiniteRepeatable(
@@ -86,19 +90,20 @@ fun CountdownTimer(
             ),
             label = "timer_pulse_scale",
         )
-        animated
     } else {
-        1f
+        staticScale
     }
 
     Surface(
         modifier = modifier
             .graphicsLayer {
-                scaleX = pulseScale
-                scaleY = pulseScale
+                val scale = pulseScale.value
+                scaleX = scale
+                scaleY = scale
             }
             .semantics {
-                contentDescription = "Temps restant : $safeRemaining secondes"
+                val unit = if (safeRemaining <= 1) "seconde" else "secondes"
+                contentDescription = "Temps restant : $safeRemaining $unit"
             },
         shape = PillShape,
         color = containerColor,

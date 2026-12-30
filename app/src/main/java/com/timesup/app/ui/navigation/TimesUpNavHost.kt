@@ -1,6 +1,8 @@
 package com.timesup.app.ui.navigation
 
 import androidx.compose.animation.AnimatedContent
+import androidx.compose.animation.EnterTransition
+import androidx.compose.animation.ExitTransition
 import androidx.compose.animation.core.tween
 import androidx.compose.animation.fadeIn
 import androidx.compose.animation.fadeOut
@@ -35,8 +37,13 @@ fun TimesUpNavHost(
     AnimatedContent(
         targetState = uiState.screen,
         transitionSpec = {
-            (fadeIn(animationSpec = tween(220)) + scaleIn(initialScale = 0.98f, animationSpec = tween(220))) togetherWith
-                fadeOut(animationSpec = tween(160))
+            if (initialState == AppScreen.TURN_PLAY && targetState != AppScreen.TURN_PLAY) {
+                // Instant privacy-safe transition so the active word never lingers over handoff/summary.
+                EnterTransition.None togetherWith ExitTransition.None
+            } else {
+                (fadeIn(animationSpec = tween(220)) + scaleIn(initialScale = 0.98f, animationSpec = tween(220))) togetherWith
+                    fadeOut(animationSpec = tween(160))
+            }
         },
         label = "timesup_screen_transition",
         modifier = modifier.fillMaxSize(),
