@@ -1,0 +1,679 @@
+# Métiers, professions, sports, jeux de société, hobbies & actions concrètes à mimer
+# One entry per line, UTF-8, proper French accents & capitalization, max 32 chars.
+
+# Métiers & professions
+Médecin
+Chirurgien
+Infirmier
+Dentiste
+Vétérinaire
+Pharmacien
+Kinésithérapeute
+Ostéopathe
+Sage-femme
+Psychologue
+Ophtalmologue
+Radiologue
+Ambulancier
+Pompier
+Policier
+Gendarme
+Détective privé
+Agent secret
+Espion
+Douanier
+Garde du corps
+Juge
+Avocat
+Notaire
+Huissier
+Politique
+Maire
+Président
+Diplomate
+Professeur
+Instituteur
+Bibliothécaire
+Chercheur
+Archéologue
+Historien
+Astronome
+Astrophysicien
+Astronaute
+Spationaute
+Biologiste
+Chimiste
+Géologue
+Météorologue
+Océanographe
+Pilote d'avion
+Hôtesse de l'air
+Steward
+Contrôleur aérien
+Marin
+Capitaine de bateau
+Matelot
+Pêcheur
+Phare gardien
+Plongeur
+Maître-nageur
+Sauveteur en mer
+Chauffeur de taxi
+Chauffeur de bus
+Conducteur de train
+Contrôleur de train
+Livreur
+Facteur
+Déménageur
+Éboueur
+Jardinier
+Paysagiste
+Agriculteur
+Fermier
+Vigneron
+Apiculteur
+Berger
+Éleveur
+Bûcheron
+Fleuriste
+Pépiniériste
+Boulanger
+Pâtissier
+Chocolatier
+Boucher
+Charcutier
+Poissonnier
+Fromager
+Épicier
+Primeur
+Cuisinier
+Chef étoilé
+Serveur
+Barman
+Sommelier
+Barista
+Maçon
+Plombier
+Électricien
+Menuisier
+Charpentier
+Ébéniste
+Peintre en bâtiment
+Carreleur
+Couvreur
+Serrurier
+Vitrier
+Soudeur
+Chaudronnier
+Mécanicien
+Garagiste
+Carrossier
+Cordonnier
+Tailleur
+Couturier
+Styliste
+Modiste
+Coiffeur
+Barbier
+Esthéticienne
+Manucure
+Tatoueur
+Perceur
+Masseur
+Maquilleur
+Bijoutier
+Horloger
+Orfèvre
+Verrier
+Potier
+Céramiste
+Sculpteur
+Peintre
+Dessinateur
+Illustrateur
+Photographe
+Cameraman
+Réalisateur
+Acteur
+Cascadeur
+Doubleur
+Humoriste
+Ventriloque
+Magicien
+Prestidigitateur
+Clown
+Jongleur
+Acrobate
+Funambule
+Trapéziste
+Dompteur
+Chanteur
+Musicien
+Chef d'orchestre
+DJ
+Danseur
+Ballerine
+Chorégraphe
+Écrivain
+Poète
+Journaliste
+Présentateur météo
+Commentateur sportif
+Imitateur
+Animateur radio
+Influenceur
+Streamer
+Développeur
+Programmeur
+Graphiste
+Architecte
+Urbaniste
+Géomètre
+Ingénieur
+Technicien
+Agent immobilier
+Banquier
+Comptable
+Vendeur
+Caissier
+Réceptionniste
+Concierge
+Majordome
+Femme de ménage
+Laveur de vitres
+Ramoneur
+Brocanteur
+Antiquaire
+Bouquiniste
+Commissaire-priseur
+Vendeur de glaces
+Moniteur de ski
+Coach sportif
+Arbitre
+Entraîneur
+Jockey
+Toréador
+Gladiateur
+Chevalier
+Pirate
+Corsaire
+Cowboy
+Shérif
+Bandit
+Cambrioleur
+Pickpocket
+Fauconnier
+Maréchal-ferrant
+Mineur
+Scaphandrier
+Gondolier
+Guide touristique
+Traducteur
+Interprète
+Prêtre
+Moine
+Religieuse
+Rabbin
+Imam
+Chaman
+Voyante
+Astrologue
+Faucheuse
+
+# Sports & disciplines olympiques
+Football
+Basketball
+Handball
+Volleyball
+Rugby
+Football américain
+Baseball
+Softball
+Cricket
+Hockey sur glace
+Hockey sur gazon
+Tennis
+Tennis de table
+Badminton
+Squash
+Padel
+Golf
+Mini-golf
+Pétanque
+Boule lyonnaise
+Bowling
+Billard
+Snooker
+Baby-foot
+Natation
+Plongeon
+Natation synchronisée
+Water-polo
+Aviron
+Canoë-kayak
+Voile
+Planche à voile
+Kitesurf
+Surf
+Bodyboard
+Ski nautique
+Wakeboard
+Plongée sous-marine
+Apnée
+Rafting
+Canyoning
+Athlétisme
+Course à pied
+Marathon
+Sprint
+Saut en hauteur
+Saut en longueur
+Triple saut
+Saut à la perche
+Lancer du poids
+Lancer du disque
+Lancer du javelot
+Lancer du marteau
+Course de haies
+Marche athlétique
+Gymnastique
+Gymnastique rythmique
+Accrobranche
+Escalade
+Alpinisme
+Randonnée
+Trail
+Cyclisme
+VTT
+BMX
+Cyclo-cross
+Triathlon
+Biathlon
+Ski alpin
+Ski de fond
+Saut à ski
+Snowboard
+Patinage artistique
+Patinage de vitesse
+Bobsleigh
+Luge olympique
+Curling
+Boxe anglaise
+Boxe thaïlandaise
+Kickboxing
+Karaté
+Judo
+Taekwondo
+Kung-fu
+Aïkido
+Jiu-jitsu
+Lutte
+Sumo
+MMA
+Escrime
+Tir à l'arc
+Équitation
+Dressage
+Polo
+Rodéo
+Haltérophilie
+CrossFit
+Musculation
+Yoga
+Pilates
+Tai-chi
+Zumba
+Danse classique
+Danse contemporaine
+Hip-hop
+Breakdance
+Salsa
+Tango
+Valse
+Rock acrobatique
+Flamenco
+Capoeira
+Cheerleading
+Parkour
+Roller derby
+Trottinette freestyle
+Ultimate frisbee
+Balle au prisonnier
+Tir à la corde
+Course en sac
+Course d'orientation
+Parachutisme
+Parapente
+Deltaplane
+Saut à l'élastique
+Formule 1
+Rallye
+MotoGP
+Karting
+Échecs
+Dames
+Go
+Bridge
+Poker
+Belote
+Tarot
+Scrabble
+Monopoly
+Uno
+Cluedo
+Trivial Pursuit
+Risk
+Catan
+Time's Up
+Pictionary
+Loups-Garous
+Dobble
+Jungle Speed
+Puissance 4
+Bataille navale
+Mille Bornes
+Petit Bac
+Loto
+Bingo
+Démineur
+Sudoku
+Mots croisés
+Mots fléchés
+Origami
+Poterie
+Tricot
+Crochet
+Couture
+Broderie
+Peinture à l'huile
+Aquarelle
+Calligraphie
+Jardinage
+Bricolage
+Camping
+Pêche à la ligne
+Chasse au trésor
+Escape game
+Karaoké
+Blind test
+Géocaching
+Observation d'oiseaux
+Astronomie amateur
+
+# Actions concrètes & situations hilarantes à mimer
+Faire du vélo
+Faire du skate
+Faire du ski
+Faire du snowboard
+Faire du surf
+Faire du patin à glace
+Faire du cheval
+Faire de la moto
+Conduire un camion
+Piloter un hélicoptère
+Ramer dans une barque
+Nager le papillon
+Nager la brasse
+Faire la planche
+Plonger du plongeoir
+Sauter en parachute
+Marcher sur la lune
+Flotter en apesanteur
+Grimper une montagne
+Escalade de falaise
+Glisser sur une banane
+Tomber dans les escaliers
+Marcher sur des œufs
+Marcher sur la pointe
+Marcher avec des béquilles
+Marcher contre le vent
+Danser la macarena
+Danser le moonwalk
+Danser le twist
+Faire un slow
+Faire la ola
+Faire un salto
+Faire la roue
+Faire le poirier
+Faire des pompes
+Faire des abdos
+Faire du hula hoop
+Sauter à la corde
+Jouer au frisbee
+Tirer un penalty
+Marquer un panier
+Servir au tennis
+Faire un strike
+Taper dans une piñata
+Lancer un boomerang
+Gonfler un ballon
+Éclater un ballon
+Jongler avec des œufs
+Marcher sur un fil
+Sortir un lapin du chapeau
+Faire un tour de magie
+Lire dans la main
+Hypnotiser quelqu'un
+Se brosser les dents
+Se laver les cheveux
+Se sécher les cheveux
+Se maquiller
+Se raser la barbe
+Se couper les ongles
+Se mettre de la crème
+Se parfumer
+Mettre ses lentilles
+Se moucher fort
+Éternuer en silence
+Bâiller à en décrocher
+Ronfler très fort
+Avoir le hoquet
+Avoir une crampe
+Avoir un torticolis
+Avoir des fourmis
+Avoir froid
+Avoir très chaud
+Transpirer à grosses gouttes
+Se gratter le dos
+Se frotter les yeux
+Faire un clin d'œil
+Tirer la langue
+Faire une grimace
+Sourire pour la photo
+Prendre un selfie
+Faire un câlin
+Faire la bise
+Serrer la main
+Taper dans la main
+Applaudir à tout rompre
+Siffler un taxi
+Appeler à l'aide
+Demander le silence
+Faire signe d'approcher
+Chuchoter un secret
+Écouter aux portes
+Espionner aux jumelles
+Chercher ses clés
+Chercher ses lunettes
+Trouver un billet par terre
+Casser un verre
+Renverser son café
+Tacher sa chemise
+Brûler un plat
+Couper des oignons
+Peler une banane
+Éplucher une pomme
+Manger des spaghettis
+Manger une glace
+Manger du maïs
+Manger trop épicé
+Manger avec des baguettes
+Boire à la paille
+Boire trop vite
+Déboucher du champagne
+Ouvrir une huître
+Casser des œufs
+Battre une omelette
+Pétrir la pâte
+Faire sauter une crêpe
+Tondre la pelouse
+Arroser les fleurs
+Planter un arbre
+Creuser un trou
+Balayer le sol
+Passer l'aspirateur
+Passer la serpillière
+Faire les vitres
+Faire la vaisselle
+Étendre le linge
+Repasser une chemise
+Plier un drap-housse
+Faire son lit
+Changer une ampoule
+Planter un clou
+Scier une planche
+Peindre un mur
+Monter un meuble IKEA
+Changer une roue
+Faire le plein d'essence
+Démarreur en panne
+Changer une couche
+Bercer un bébé
+Donner le biberon
+Promener son chien
+Ramasser une crotte
+Caresser un chat
+Donner à manger aux canards
+Traire une vache
+Tondre un mouton
+Monter une tente
+Allumer un feu de camp
+Griller un marshmallow
+Chasser un moustique
+Écraser une mouche
+Fuir une guêpe
+Avoir peur d'une araignée
+Se faire piquer
+Lire un journal
+Écrire une lettre
+Taper sur un clavier
+Raccrocher au nez
+Envoyer un SMS
+Scénario de film d'horreur
+Faire la queue
+Rater le bus
+Courir après le train
+Dormir debout
+S'endormir au cinéma
+Se réveiller en sursaut
+Éteindre son réveil
+Rêver tout éveillé
+Tomber amoureux
+Demander en mariage
+Se marier
+Souffler ses bougies
+Ouvrir un cadeau
+Emballer un cadeau
+Compter des billets
+Voler un tableau
+S'évader de prison
+Jouer du piano
+Jouer de la guitare
+Jouer de la batterie
+Jouer du violon
+Jouer de la trompette
+Jouer de l'accordéon
+Jouer de la flûte
+Jouer du trombone
+Jouer du triangle
+Diriger un orchestre
+Chanter sous la douche
+Chanter faux
+Faire du play-back
+Faire du stop
+Traverser un passage piéton
+Faire un créneau
+Dégivrer le pare-brise
+Sortir une écharde
+Prendre sa température
+Écouter le cœur
+Faire un massage cardiaque
+Donner un coup de coude
+Mimer un mur invisible
+Mimer un escalator
+Mimer une corde tirée
+Marcher dans la neige
+Faire une bataille de neige
+Construire un bonhomme
+Faire un château de sable
+Enterrer quelqu'un dans le sable
+Sauter dans une flaque
+Ouvrir un parapluie cassé
+Pêcher un gros poisson
+Rater sa prise
+Perdre son maillot
+Brûler au soleil
+Faire la sieste
+Piquer du nez
+Faire la vaisselle à deux
+Passer la tondeuse
+Faire une farce
+Ouvrir un pot de confiture
+Fermer une valise trop pleine
+Chercher du réseau
+Batterie à 1 pourcent
+Scanner ses courses
+Payer sans contact
+Taper son code secret
+Regarder un match
+Crier but
+Pleurer au cinéma
+Rire aux larmes
+Rire jaune
+Bouder dans son coin
+Hausser les épaules
+Se frapper le front
+Lever les yeux au ciel
+Faire du baby-sitting
+Nourrir un dragon
+Tuer un vampire
+Se transformer en loup
+Jeter un sort
+Voler sur un balai
+Sortir son épée
+Tirer à l'arc
+Lancer un lasso
+Défendre un château
+Faire semblant de travailler
+Éviter un contrôleur
+Se cacher sous le lit
+Se cacher dans un placard
+Éteindre une bougie
+Manger de la barbe à papa
+Lécher un timbre
+Cacheter une enveloppe
+Secouer un cadeau
+Tirer un feu d'artifice
+Gonfler un matelas
+Se battre avec un parasol
+Monter dans un hamac
+Tomber d'un hamac
+Enfiler des palmes
+Marcher avec des palmes
+Mettre des gants de ski
+Défaire un nœud
+Nouer sa cravate
+Lacer ses chaussures
+Se brûler la langue
+Manger un citron
+Sentir une fleur
+Éternuer sur quelqu'un
+Tousser dans son coude
+Se boucher les oreilles
+Perdre sa voix
+Faire un discours
+Remettre un trophée
+Couper le ruban
+Signature d'autographe
+Saluer la foule
+S'incliner sur scène

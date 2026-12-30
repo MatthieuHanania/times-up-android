@@ -1,0 +1,899 @@
+# Lieux, monuments, nourriture, boissons, musique, véhicules, fêtes & culture
+# One entry per line, UTF-8, proper French accents & capitalization, max 32 chars.
+
+# Monuments & sites célèbres (France & monde)
+Tour Eiffel
+Arc de Triomphe
+Musée du Louvre
+Notre-Dame de Paris
+Sacré-Cœur
+Château de Versailles
+Mont-Saint-Michel
+Pont du Gard
+Viaduc de Millau
+Château de Chambord
+Château de Chenonceau
+Châteaux de la Loire
+Arènes de Nîmes
+Palais des Papes
+Cité de Carcassonne
+Dune du Pilat
+Gorges du Verdon
+Calanques de Marseille
+Vieux-Port de Marseille
+Promenade des Anglais
+Place Bellecour
+Basilique de Fourvière
+Place Stanislas
+Cathédrale de Strasbourg
+Petite France
+Gouffre de Padirac
+Grottes de Lascaux
+Étretat
+Mont Blanc
+Aiguille du Midi
+Mer de Glace
+Puy de Dôme
+Volcans d'Auvergne
+Camargue
+Baie de Somme
+Cap Blanc-Nez
+Château d'If
+Fort Boyard
+Puy du Fou
+Disneyland Paris
+Parc Astérix
+Futuroscope
+Stade de France
+Roland-Garros
+Vélodrome
+Opéra Garnier
+Moulin Rouge
+Père-Lachaise
+Catacombes de Paris
+Jardin du Luxembourg
+Champs-Élysées
+Place de la Concorde
+Centre Pompidou
+Musée d'Orsay
+Panthéon
+Invalides
+Statue de la Liberté
+Empire State Building
+Times Square
+Central Park
+Pont de Brooklyn
+Golden Gate Bridge
+Grand Canyon
+Chutes du Niagara
+Mont Rushmore
+Maison Blanche
+Pentagone
+Hollywood
+Las Vegas
+Alcatraz
+Yellowstone
+Big Ben
+Tower Bridge
+Buckingham Palace
+Stonehenge
+Loch Ness
+Colisée
+Tour de Pise
+Vatican
+Fontaine de Trevi
+Venise
+Gondole à Venise
+Pompéi
+Sagrada Família
+Alhambra
+Acropole d'Athènes
+Parthénon
+Santorin
+Brandebourg
+Château de Neuschwanstein
+Pyramides de Gizeh
+Sphinx de Gizeh
+Pétra
+Taj Mahal
+Grande Muraille de Chine
+Cité interdite
+Mont Fuji
+Tokyo Tower
+Angkor Wat
+Opéra de Sydney
+Uluru
+Ayers Rock
+Christ Rédempteur
+Pain de Sucre
+Machu Picchu
+Chichén Itzá
+Île de Pâques
+Chutes Victoria
+Chutes d'Iguazú
+Kilimandjaro
+Burj Khalifa
+Cap Canaveral
+Zone 51
+Triangle des Bermudes
+Pôle Nord
+Pôle Sud
+Tour de Londres
+Pont des Soupirs
+Mur de Berlin
+Manneken-Pis
+Atomium
+
+# Villes, pays, régions & lieux du quotidien
+Paris
+Lyon
+Marseille
+Bordeaux
+Toulouse
+Lille
+Nantes
+Strasbourg
+Nice
+Montpellier
+Rennes
+Grenoble
+Biarritz
+Saint-Tropez
+Cannes
+Monaco
+Corse
+Bretagne
+Normandie
+Provence
+Alsace
+Savoie
+Bourgogne
+Champagne
+Pays basque
+Londres
+New York
+Los Angeles
+San Francisco
+Miami
+Chicago
+Tokyo
+Kyoto
+Pékin
+Shanghai
+Bangkok
+Singapour
+Dubaï
+Le Caire
+Marrakech
+Casablanca
+Dakar
+Rio de Janeiro
+Buenos Aires
+Mexico
+Montréal
+Québec
+Toronto
+Sydney
+Rome
+Milan
+Florence
+Naples
+Barcelone
+Madrid
+Séville
+Lisbonne
+Porto
+Amsterdam
+Bruxelles
+Genève
+Zurich
+Vienne
+Prague
+Budapest
+Berlin
+Munich
+Athènes
+Istanbul
+Moscou
+Stockholm
+Oslo
+Copenhague
+Reykjavik
+Dublin
+Édimbourg
+Japon
+Chine
+Inde
+Australie
+Nouvelle-Zélande
+Brésil
+Argentine
+Mexique
+Canada
+États-Unis
+Égypte
+Maroc
+Tunisie
+Algérie
+Afrique du Sud
+Kenya
+Madagascar
+Islande
+Norvège
+Suède
+Finlande
+Grèce
+Italie
+Espagne
+Portugal
+Suisse
+Belgique
+Allemagne
+Irlande
+Écosse
+Russie
+Thaïlande
+Vietnam
+Pérou
+Chili
+Cuba
+Jamaïque
+Tahiti
+Réunion
+Guadeloupe
+Martinique
+Aéroport
+Gare
+Métro
+Station-service
+Supermarché
+Boulangerie
+Boucherie
+Pharmacie
+Hôpital
+Clinique
+Commissariat
+Caserne de pompiers
+École primaire
+Collège
+Lycée
+Université
+Bibliothèque municipale
+Musée
+Cinéma
+Théâtre
+Opéra
+Stade
+Piscine municipale
+Patinoire
+Salle de sport
+Parc d'attractions
+Fête foraine
+Zoo
+Jardin botanique
+Cirque
+Camping
+Plage privée
+Port de plaisance
+Phare
+Marché aux puces
+Brocante
+Garage
+Coiffeur salon
+Restaurant
+Pizzeria
+Crêperie
+Kebab
+Bistrot
+Brasserie
+Bar à cocktails
+Boîte de nuit
+Banque
+Mairie
+Tribunal
+Prison
+Château fort
+Cathédrale
+Église
+Mosquée
+Synagogue
+Temple
+Cimetière
+Égouts
+Grenier
+Cave à vin
+Garage souterrain
+Ascenseur
+Escalator
+Toit-terrasse
+Balcon
+Cabane dans les arbres
+Igloo
+Tipi
+Yourte
+Caravane
+Pont suspendu
+Tunnel
+Rond-point
+Péage
+
+# Cuisine française & plats du monde
+Baguette
+Croissant
+Pain au chocolat
+Chocolatine
+Brioche
+Pain de campagne
+Pain d'épices
+Madeleine
+Canelé
+Kouign-amann
+Tarte Tatin
+Tarte au citron
+Tarte aux fraises
+Éclair au chocolat
+Religieuse
+Paris-Brest
+Saint-Honoré
+Mille-feuille
+Macaron
+Financier
+Cannelé bordelais
+Flan pâtissier
+Clafoutis
+Far breton
+Profiterole
+Chouquette
+Palmier
+Langue de chat
+Meringue
+Île flottante
+Crème brûlée
+Crème caramel
+Mousse au chocolat
+Tiramisu
+Panna cotta
+Cheesecake
+Brownie
+Cookie
+Muffin
+Cupcake
+Donut
+Waffle
+Gaufre
+Crêpe
+Crêpe Suzette
+Galette bretonne
+Pancake
+Churro
+Beignet
+Barbe à papa
+Pomme d'amour
+Guimauve
+Caramel
+Nougat
+Calisson
+Praliné
+Marshmallow
+Bonbon
+Réglisse
+Sucette caramel
+Chocolat noir
+Chocolat au lait
+Nutella
+Confiture
+Miel
+Sirop d'érable
+Fromage
+Camembert
+Brie
+Roquefort
+Comté
+Beaufort
+Reblochon
+Raclette
+Fondue savoyarde
+Tartiflette
+Mont d'Or
+Munster
+Maroilles
+Chèvre chaud
+Mozzarella
+Parmesan
+Feta
+Cheddar
+Gorgonzola
+Ratatouille
+Bouillabaisse
+Cassoulet
+Choucroute
+Bœuf bourguignon
+Blanquette de veau
+Pot-au-feu
+Coq au vin
+Confit de canard
+Magret de canard
+Foie gras
+Escargots au beurre
+Cuisses de grenouille
+Quiche lorraine
+Croque-monsieur
+Croque-madame
+Gratin dauphinois
+Aligot
+Truffade
+Hachis parmentier
+Poule au pot
+Salade niçoise
+Salade César
+Soupe à l'oignon
+Velouté de potiron
+Gaspacho
+Steak-frites
+Frites
+Moules-frites
+Andouillette
+Boudin noir
+Saucisson
+Rillettes
+Pâté
+Jambon cru
+Merguez
+Chipolata
+Couscous
+Tajine
+Pastilla
+Paella
+Tapas
+Tortilla
+Chili con carne
+Tacos
+Burrito
+Fajitas
+Guacamole
+Nachos
+Quesadilla
+Pizza
+Margherita
+Calzone
+Spaghetti bolognaise
+Lasagnes
+Carbonara
+Risotto
+Raviolis
+Gnocchi
+Pesto
+Bruschetta
+Carpaccio
+Sushi
+Maki
+Sashimi
+Ramen
+Gyoza
+Tempura
+Nems
+Rouleau de printemps
+Bò bún
+Pad thaï
+Curry
+Poulet tikka masala
+Naan
+Samoussa
+Falafel
+Houmous
+Taboulé
+Kebab
+Moussaka
+Tzatziki
+Hamburger
+Cheeseburger
+Hot-dog
+Fish and chips
+Nuggets
+Pop-corn
+Chips
+Bretzel
+Cacahuètes
+Pistaches
+Olives
+Sandwich
+Panini
+Wrap
+Bagel
+Omelette
+Œuf au plat
+Œuf à la coque
+Œufs brouillés
+Riz cantonais
+Porc caramel
+Canard laqué
+Fondue bourguignonne
+Fondue au chocolat
+Barbecue saucisses
+Glace à la vanille
+Sorbet fraise
+Banana split
+Sundae
+Dame blanche
+Bûche de Noël
+Galette des rois
+Fève
+Œuf en chocolat
+
+# Fruits, légumes & ingrédients iconiques
+Pomme
+Poire
+Banane
+Orange
+Citron
+Pamplemousse
+Mandarine
+Clémentine
+Fraise
+Framboise
+Myrtille
+Mûre
+Groseille
+Cassis
+Cerise
+Pêche
+Nectarine
+Abricot
+Prune
+Mirabelle
+Raisin
+Kiwi
+Mangue
+Ananas
+Noix de coco
+Papaye
+Fruit de la passion
+Litchi
+Melon
+Pastèque
+Figue
+Grenade
+Avocat
+Tomate
+Carotte
+Pomme de terre
+Patate douce
+Oignon
+Échalote
+Ail
+Poireau
+Céleri
+Navet
+Radis
+Betterave
+Concombre
+Cornichon
+Courgette
+Aubergine
+Poivron
+Piment
+Brocoli
+Chou-fleur
+Chou de Bruxelles
+Épinard
+Laitue
+Endive
+Artichaut
+Asperge
+Haricot vert
+Petit pois
+Lentilles
+Pois chiche
+Champignon de Paris
+Noix
+Noisette
+Amande
+Châtaigne
+Marron
+Pistache grillée
+Cacahuète salée
+Beurre
+Crème fraîche
+Yaourt
+Lait
+Œuf
+Farine
+Sucre
+Sel
+Poivre
+Moutarde
+Ketchup
+Mayonnaise
+Huile d'olive
+Vinaigre balsamique
+Cannelle
+Vanille
+Safran
+Gingembre
+Ail des ours
+Persil
+Ciboulette
+Coriandre
+
+# Boissons
+Eau gazeuse
+Limonade
+Diabolo menthe
+Grenadine
+Cola
+Jus d'orange
+Jus de pomme
+Smoothie
+Milk-shake
+Thé glacé
+Thé vert
+Café
+Expresso
+Cappuccino
+Latte
+Chocolat chaud
+Tisane
+Cidre
+Bière
+Vin rouge
+Vin blanc
+Vin rosé
+Champagne
+Mojito
+Piña colada
+Spritz
+Margarita
+Gin tonic
+Punch
+Sangria
+Vin chaud
+Cocktail
+Kombucha
+Lait ribot
+Citronnade
+
+# Instruments & genres musicaux
+Piano
+Piano à queue
+Orgue
+Clavecin
+Synthétiseur
+Accordéon
+Guitare acoustique
+Guitare électrique
+Guitare basse
+Ukulélé
+Banjo
+Mandoline
+Harpe
+Luth
+Violon
+Alto
+Violoncelle
+Contrebasse
+Flûte à bec
+Flûte traversière
+Clarinette
+Hautbois
+Basson
+Saxophone
+Trompette
+Cornet
+Cor d'harmonie
+Trombone
+Tuba
+Cornemuse
+Harmonica
+Ocarina
+Panflûte
+Batterie
+Tambour
+Djembé
+Tam-tam
+Bongo
+Congas
+Maracas
+Tambourin
+Castagnettes
+Triangle
+Cymbales
+Gong
+Xylophone
+Vibraphone
+Triangle musical
+Bâton de pluie
+Kazoo
+Métronome
+Diapason
+Platine DJ
+Rock'n'roll
+Jazz
+Blues
+Reggae
+Rap
+Disco
+Funk
+Gospel
+Électro
+Techno
+House
+Musique classique
+Rap français
+Chanson française
+Bossa nova
+Samba
+Country
+Metal
+Punk
+K-pop
+Chorale
+Orchestre
+Concert
+Festival
+
+# Véhicules & transports
+Voiture
+Décapotable
+Limousine
+Taxi
+Camion
+Camion-benne
+Camion de pompiers
+Ambulance
+Voiture de police
+Fourgon blindé
+Camping-car
+Bus
+Autocar
+Tramway
+Train à vapeur
+TGV
+Funiculaire
+Téléphérique
+Télésiège
+Monorail
+Vélo
+Tandem
+Vélo électrique
+Tricycle
+Monocycle
+Trottinette électrique
+Scooter
+Vespa
+Moto
+Side-car
+Quad
+Motoneige
+Tracteur
+Moissonneuse-batteuse
+Pelleteuse
+Bulldozer
+Grue
+Rouleau compresseur
+Chariot élévateur
+Chasse-neige
+Dépanneuse
+Avion de ligne
+Avion à réaction
+Avion de chasse
+Planeur
+Hydravion
+Hélicoptère
+U.L.M.
+Montgolfière
+Dirigeable
+Fusée
+Navette spatiale
+Station spatiale
+Satellite
+Soucoupe volante
+Paquebot
+Bateau de croisière
+Voilier
+Catamaran
+Yacht
+Bateau pirate
+Galion
+Drakkar
+Cargo
+Pétrolier
+Péniche
+Barque
+Canoë
+Kayak
+Pédalo
+Jet-ski
+Radeau
+Gondole
+Sous-marin
+Bathyscaphe
+Hovercraft
+Aéroglisseur
+Chariot
+Charrette
+Carrosse
+Diligence
+Traîneau
+Calèche
+Pousse-pousse
+Tuk-tuk
+Segway
+Hoverboard
+Skates électriques
+Char d'assaut
+Quadricycle
+
+# Fêtes, traditions & culture populaire
+Noël
+Réveillon
+Sapin de Noël
+Crèche de Noël
+Calendrier de l'Avent
+Jour de l'An
+Épiphanie
+Chandeleur
+Mardi Gras
+Carnaval
+Saint-Valentin
+Pâques
+Chasse aux œufs
+Poisson d'avril
+Fête du Travail
+Fête de la Musique
+14 Juillet
+Feux d'artifice
+Tour de France
+Halloween
+Toussaint
+Anniversaire
+Mariage
+Lune de miel
+Enterrement de vie
+Baptême
+Baby shower
+Crémaillère
+Diplôme
+Remise des prix
+Oscars
+Festival de Cannes
+Jeux Olympiques
+Coupe du monde
+Eurovision
+Pique-nique
+Soirée pyjama
+Soirée déguisée
+Bal masqué
+Barbecue party
+Apéro
+Goûter
+Brunch
+Raclette party
+Fête des mères
+Fête des pères
+Fête des grands-mères
+Saint-Patrick
+Oktoberfest
+Nouvel An chinois
+Dia de los Muertos
+Thanksgiving
+Midsommar
+Grande roue
+Auto-tamponneuse
+Montagnes russes
+Maison hantée
+Train fantôme
+Palais des glaces
+Tir à la carabine
+Pêche aux canards
+Roue de la fortune
+Stand de crêpes
+Défilé militaire
+Bal populaire
+Feu de la Saint-Jean
+Vide-grenier
+Rentrée des classes
+Grandes vacances
+Long week-end
+Pont du 1er mai
+Soldes
+Saint-Sylvestre

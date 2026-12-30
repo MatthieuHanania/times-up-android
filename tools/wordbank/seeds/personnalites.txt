@@ -1,0 +1,1105 @@
+# Personnalités célèbres (Histoire, cinéma, musique, sport, science, arts, TV, culture)
+# One entry per line, UTF-8, proper French accents & capitalization, max 32 chars.
+
+# Histoire & figures mondiales
+Napoléon Bonaparte
+Jeanne d'Arc
+Louis XIV
+Cléopâtre
+Jules César
+Alexandre le Grand
+Charlemagne
+Marie-Antoinette
+Charles de Gaulle
+Nelson Mandela
+Martin Luther King
+Mahatma Gandhi
+Abraham Lincoln
+George Washington
+Winston Churchill
+John F. Kennedy
+Barack Obama
+Élisabeth II
+La reine Victoria
+Che Guevara
+Anne Frank
+Mère Teresa
+Simone Veil
+Jean Moulin
+Napoléon III
+François Ier
+Henri IV
+Louis XVI
+Robespierre
+Vercingétorix
+Christophe Colomb
+Marco Polo
+Vasco de Gama
+Magellan
+Jacques Cartier
+Gengis Khan
+Ramsès II
+Toutânkhamon
+Néfertiti
+Sparte
+Léonidas
+Hannibal
+Spartacus
+Casanova
+Gutenberg
+La Fayette
+Jean Jaurès
+Clemenceau
+Simone de Beauvoir
+Olympe de Gouges
+Louise Michel
+Sissi l'Impératrice
+Raspoutine
+Al Capone
+Billy the Kid
+Jesse James
+Buffalo Bill
+Barbe Noire
+Attila
+Néron
+Auguste
+Socrate
+Platon
+Aristote
+Confucius
+Bouddha
+Moïse
+Clovis
+Saint Louis
+Richelieu
+Mazarin
+La Marquise de Pompadour
+Mata Hari
+Dreyfus
+Rosa Parks
+Harriet Tubman
+Malala Yousafzai
+Dalaï-Lama
+Le Pape François
+Donald Trump
+Vladimir Poutine
+Emmanuel Macron
+Jacques Chirac
+François Mitterrand
+Valéry Giscard d'Estaing
+Nicolas Sarkozy
+Angela Merkel
+Justin Trudeau
+Volodymyr Zelensky
+Lady Diana
+Meghan Markle
+Le Prince Harry
+Kate Middleton
+Le Prince William
+Le Prince Albert de Monaco
+Grace Kelly
+
+# Sciences, inventions & exploration
+Albert Einstein
+Marie Curie
+Louis Pasteur
+Léonard de Vinci
+Galilée
+Isaac Newton
+Charles Darwin
+Nikola Tesla
+Thomas Edison
+Stephen Hawking
+Alan Turing
+Archimède
+Pythagore
+Blaise Pascal
+René Descartes
+Nicolas Copernic
+Johannes Kepler
+Antoine Lavoisier
+Sigmund Freud
+Carl Jung
+Neil Armstrong
+Buzz Aldrin
+Youri Gagarine
+Thomas Pesquet
+Claudie Haigneré
+Commandant Cousteau
+Jean-Baptiste Charcot
+Mike Horn
+Frères Lumière
+Frères Wright
+Gustave Eiffel
+Antoine de Saint-Exupéry
+Roland Garros
+Louis Blériot
+Ada Lovelace
+Rosalind Franklin
+Jane Goodall
+Dian Fossey
+Hubert Reeves
+Jamy Gourmaud
+Steve Jobs
+Bill Gates
+Mark Zuckerberg
+Elon Musk
+Jeff Bezos
+Tim Berners-Lee
+Graham Bell
+Alfred Nobel
+Gregor Mendel
+Dmitri Mendeleïev
+Haroun Tazieff
+Philippe Croizon
+Hélène Boucher
+Amelia Earhart
+
+# Littérature, philosophie & bande dessinée
+Victor Hugo
+Molière
+William Shakespeare
+Jules Verne
+Alexandre Dumas
+Émile Zola
+Gustave Flaubert
+Honoré de Balzac
+Marcel Proust
+Albert Camus
+Jean-Paul Sartre
+Voltaire
+Jean-Jacques Rousseau
+Charles Baudelaire
+Arthur Rimbaud
+Paul Verlaine
+Guillaume Apollinaire
+Jean de La Fontaine
+Charles Perrault
+Les frères Grimm
+Hans Christian Andersen
+George Sand
+Colette
+Marguerite Duras
+Françoise Sagan
+Agatha Christie
+Arthur Conan Doyle
+Stephen King
+J.K. Rowling
+J.R.R. Tolkien
+George R.R. Martin
+Ernest Hemingway
+F. Scott Fitzgerald
+George Orwell
+Edgar Allan Poe
+Oscar Wilde
+Mark Twain
+Hermann Melville
+Miguel de Cervantes
+Dante Alighieri
+Homère
+Virgile
+Stendhal
+Guy de Maupassant
+Alphonse Daudet
+Marcel Pagnol
+Boris Vian
+Jacques Prévert
+Romain Gary
+Daniel Pennac
+Amélie Nothomb
+Guillaume Musso
+Marc Levy
+Joël Dicker
+Michel Houellebecq
+Frédéric Beigbeder
+René Goscinny
+Albert Uderzo
+Hergé
+Franquin
+Moebius
+Enki Bilal
+Zéphir
+Zep
+Gotlib
+Jean-Michel Charlier
+Philippe Geluck
+Riad Sattouf
+Peyo
+Morris
+Stan Lee
+Jack Kirby
+Eiichirō Oda
+Akira Toriyama
+Hayao Miyazaki
+Masashi Kishimoto
+Naoko Takeuchi
+Machiavel
+Montaigne
+Montesquieu
+Diderot
+Épicure
+Nietzsche
+Kant
+Spinoza
+Karl Marx
+Sénèque
+Marc Aurèle
+Michel-Ange
+Rabelais
+Roald Dahl
+Jean-Claude Mourlevat
+Pierre Bottero
+
+# Peinture, sculpture, architecture & arts visuels
+Pablo Picasso
+Claude Monet
+Vincent van Gogh
+Salvador Dalí
+Frida Kahlo
+Auguste Renoir
+Edgar Degas
+Paul Cézanne
+Henri Matisse
+Édouard Manet
+Eugène Delacroix
+Théodore Géricault
+Jean-Auguste-Dominique Ingres
+Rembrandt
+Johannes Vermeer
+Raphaël
+Botticelli
+Le Caravage
+Auguste Rodin
+Camille Claudel
+Andy Warhol
+Jean-Michel Basquiat
+Keith Haring
+Banksy
+Roy Lichtenstein
+Edvard Munch
+Gustav Klimt
+Vassily Kandinsky
+Piet Mondrian
+Joan Miró
+René Magritte
+Marc Chagall
+Amedeo Modigliani
+Jackson Pollock
+Pierre Soulages
+Niki de Saint Phalle
+Yves Klein
+Le Corbusier
+Jean Nouvel
+Zaha Hadid
+Antoni Gaudí
+Robert Doisneau
+Henri Cartier-Bresson
+Yann Arthus-Bertrand
+JR
+Ben Vautier
+Ernest Pignon-Ernest
+
+# Musique française & francophone
+Édith Piaf
+Johnny Hallyday
+Charles Aznavour
+Jacques Brel
+Georges Brassens
+Serge Gainsbourg
+Claude François
+Michel Sardou
+Jean-Jacques Goldman
+Mylène Farmer
+Céline Dion
+Zazie
+Vanessa Paradis
+Florent Pagny
+Patrick Bruel
+Renaud
+Francis Cabrel
+Alain Souchon
+Laurent Voulzy
+Julien Clerc
+Daniel Balavoire
+Michel Berger
+France Gall
+Véronique Sanson
+Dalida
+Joe Dassin
+Sylvie Vartan
+Sheila
+Eddy Mitchell
+Dick Rivers
+Nino Ferrer
+Henri Salvador
+Charles Trenet
+Yves Montand
+Léo Ferré
+Barbara
+Juliette Gréco
+Serge Lama
+Gérard Lenorman
+Christophe
+Alain Bashung
+Matthieu Chedid
+Mika
+Stromae
+Angèle
+Aya Nakamura
+Orelsan
+Ninho
+Jul
+Soprano
+Bigflo et Oli
+Gims
+Kendji Girac
+Vianney
+Louane
+Clara Luciani
+Juliette Armanet
+Pomme
+Hoshi
+Zaho de Sagazan
+Slimane
+Vitaa
+Amel Bent
+Shy'm
+Jenifer
+M. Pokora
+Garou
+Pascal Obispo
+Calogero
+Benjamin Biolay
+Gaëtan Roussel
+Indochine
+Téléphone
+Daft Punk
+David Guetta
+DJ Snake
+Jean-Michel Jarre
+Bob Sinclar
+Martin Solveig
+Justice
+Air
+Phoenix
+Christine and the Queens
+Lomepal
+Nekfeu
+Booba
+Kaaris
+Damso
+MC Solaar
+IAM
+NTM
+Akhenaton
+Kool Shen
+JoeyStarr
+Diam's
+Tryo
+La Rue Kétanou
+Kyo
+Christophe Maé
+Bénabar
+Sanseverino
+Thomas Dutronc
+Zaz
+Nolwenn Leroy
+Élodie Frégé
+Lorie
+Alizée
+Hélène Ségara
+Lara Fabian
+Maurane
+Nana Mouskouri
+Enrico Macias
+Michel Polnareff
+Mireille Mathieu
+Hugues Aufray
+Dave
+Plastic Bertrand
+Philippe Katerine
+Julien Doré
+Eddy de Pretto
+Pierre de Maere
+Yseult
+Jain
+Dadju
+Lartiste
+Grand Corps Malade
+Camille Lellouche
+
+# Musique internationale & classique
+Michael Jackson
+Madonna
+Elvis Presley
+Freddie Mercury
+David Bowie
+Elton John
+John Lennon
+Paul McCartney
+George Harrison
+Ringo Starr
+Bob Marley
+Bob Dylan
+Jimi Hendrix
+Prince
+Stevie Wonder
+Aretha Franklin
+Whitney Houston
+Mariah Carey
+Beyoncé
+Rihanna
+Taylor Swift
+Lady Gaga
+Adele
+Amy Winehouse
+Britney Spears
+Shakira
+Jennifer Lopez
+Dua Lipa
+Billie Eilish
+Ariana Grande
+Selena Gomez
+Miley Cyrus
+Katy Perry
+Justin Bieber
+Justin Timberlake
+Bruno Mars
+Ed Sheeran
+The Weeknd
+Drake
+Eminem
+Snoop Dogg
+Dr. Dre
+50 Cent
+Tupac
+Notorious B.I.G.
+Jay-Z
+Kanye West
+Kendrick Lamar
+Travis Scott
+Pharrell Williams
+Mick Jagger
+Keith Richards
+Kurt Cobain
+Bruce Springsteen
+U2 Bono
+Sting
+Phil Collins
+Eric Clapton
+Carlos Santana
+B.B. King
+Ray Charles
+James Brown
+Tina Turner
+Cher
+Barbra Streisand
+Frank Sinatra
+Louis Armstrong
+Ella Fitzgerald
+Nina Simone
+Billie Holiday
+Miles Davis
+John Coltrane
+Chet Baker
+Luciano Pavarotti
+Andrea Bocelli
+Maria Callas
+Roberto Alagna
+Mozart
+Beethoven
+Jean-Sébastien Bach
+Frédéric Chopin
+Tchaïkovski
+Vivaldi
+Claude Debussy
+Maurice Ravel
+Hector Berlioz
+Camille Saint-Saëns
+Erik Satie
+Georges Bizet
+Johannes Brahms
+Franz Schubert
+Franz Liszt
+Giuseppe Verdi
+Giacomo Puccini
+Richard Wagner
+Sergueï Prokofiev
+Igor Stravinsky
+Hans Zimmer
+John Williams
+Ennio Morricone
+Vladimir Cosma
+Joe Hisaishi
+Bad Bunny
+Rosalía
+BTS
+Blackpink
+PSY
+Harry Styles
+Lana Del Rey
+Sia
+Sam Smith
+Alicia Keys
+Usher
+Chris Brown
+Nelly Furtado
+Avril Lavigne
+P!nk
+Christina Aguilera
+Gwen Stefani
+Björk
+Enya
+Dolly Parton
+Johnny Cash
+Chuck Berry
+Buddy Holly
+Iggy Pop
+Lou Reed
+Patti Smith
+Liam Gallagher
+Noel Gallagher
+Chris Martin
+Damon Albarn
+Thom Yorke
+Robbie Williams
+George Michael
+Lionel Richie
+Barry White
+Marvin Gaye
+Otis Redding
+Gloria Gaynor
+Donna Summer
+Cyndi Lauper
+Grace Jones
+Annie Lennox
+Sade
+Janet Jackson
+Sean Paul
+Daddy Yankee
+Enrique Iglesias
+Ricky Martin
+Julio Iglesias
+Cesária Évora
+Youssou N'Dour
+Fela Kuti
+Manu Chao
+
+# Cinéma & réalisation (français et international)
+Louis de Funès
+Bourvil
+Fernandel
+Jean Gabin
+Lino Ventura
+Jean-Paul Belmondo
+Alain Delon
+Gérard Depardieu
+Jean Reno
+Christian Clavier
+Thierry Lhermitte
+Gérard Jugnot
+Michel Blanc
+Marie-Anne Chazel
+Josiane Balasko
+Jean Dujardin
+Omar Sy
+François Cluzet
+Vincent Cassel
+Gilles Lellouche
+Guillaume Canet
+Marion Cotillard
+Sophie Marceau
+Isabelle Adjani
+Catherine Deneuve
+Brigitte Bardot
+Romy Schneider
+Simone Signoret
+Jeanne Moreau
+Fanny Ardant
+Juliette Binoche
+Audrey Tautou
+Léa Seydoux
+Mélanie Laurent
+Cécile de France
+Camille Cottin
+Virginie Efira
+Sandrine Kiberlain
+Karin Viard
+Isabelle Huppert
+Fabrice Luchini
+Daniel Auteuil
+François Civil
+Pierre Niney
+Tahar Rahim
+Benoît Poelvoorde
+Benoît Magimel
+Gaspard Ulliel
+Romain Duris
+Vincent Lindon
+Albert Dupontel
+Dany Boon
+Kad Merad
+Franck Dubosc
+Élie Semoun
+Jamel Debbouze
+Gad Elmaleh
+Kev Adams
+Michaël Youn
+Éric Judor
+Ramzy Bedia
+Alain Chabat
+Dominique Farrugia
+Bruno Carette
+Chantal Lauby
+Philippe Lacheau
+Tarek Boudali
+Hakim Jemili
+Jérôme Commandeur
+Jonathan Cohen
+Vincent Dedienne
+Florence Foresti
+Muriel Robin
+Anne Roumanoff
+Michèle Laroque
+Pierre Palmade
+Coluche
+Thierry Le Luron
+Raymond Devos
+Pierre Desproges
+Laurent Gerra
+Nicolas Canteloup
+Blanche Gardin
+Artus
+Paul Mirabel
+Fary
+Kyan Khojandi
+Bérénice Bejo
+Adèle Exarchopoulos
+Laure Calamy
+Valérie Lemercier
+Sylvie Testud
+Mathilde Seigner
+Marina Foïs
+Sandrine Bonnaire
+Nathalie Baye
+Miou-Miou
+Anouk Aimée
+Emmanuelle Béart
+Carole Bouquet
+Patrick Dewaere
+Bernard Blier
+Jean Carmet
+Michel Serrault
+Jacques Villeret
+Michel Galabru
+Jean Lefebvre
+Claude Brasseur
+Philippe Noiret
+Jean Rochefort
+Jean-Pierre Marielle
+Michel Piccoli
+Gérard Philippe
+Jacques Tati
+Steven Spielberg
+Quentin Tarantino
+Martin Scorsese
+Christopher Nolan
+James Cameron
+Tim Burton
+Alfred Hitchcock
+Stanley Kubrick
+Francis Ford Coppola
+Ridley Scott
+George Lucas
+Peter Jackson
+Guillermo del Toro
+Wes Anderson
+David Fincher
+Denis Villeneuve
+Greta Gerwig
+Sofia Coppola
+Luc Besson
+Jean-Pierre Jeunet
+François Truffaut
+Jean-Luc Godard
+Jacques Audiard
+Céline Sciamma
+Justine Triet
+Michel Hazanavicius
+Xavier Dolan
+Pedro Almodóvar
+Federico Fellini
+Sergio Leone
+Charlie Chaplin
+Buster Keaton
+Laurel et Hardy
+Leonardo DiCaprio
+Brad Pitt
+Tom Cruise
+Johnny Depp
+Will Smith
+Denzel Washington
+Morgan Freeman
+Robert De Niro
+Al Pacino
+Jack Nicholson
+Marlon Brando
+Clint Eastwood
+Harrison Ford
+Tom Hanks
+Matt Damon
+Ben Affleck
+George Clooney
+Ryan Gosling
+Ryan Reynolds
+Hugh Jackman
+Robert Downey Jr.
+Chris Hemsworth
+Chris Evans
+Scarlett Johansson
+Meryl Streep
+Julia Roberts
+Sandra Bullock
+Nicole Kidman
+Cate Blanchett
+Charlize Theron
+Angelina Jolie
+Jennifer Aniston
+Jennifer Lawrence
+Emma Stone
+Emma Watson
+Margot Robbie
+Anne Hathaway
+Natalie Portman
+Keira Knightley
+Audrey Hepburn
+Marilyn Monroe
+Elizabeth Taylor
+Ingrid Bergman
+Bette Davis
+Jodie Foster
+Sigourney Weaver
+Demi Moore
+Sharon Stone
+Cameron Diaz
+Reese Witherspoon
+Salma Hayek
+Penélope Cruz
+Monica Bellucci
+Zendaya
+Timothée Chalamet
+Daniel Radcliffe
+Rupert Grint
+Orlando Bloom
+Keanu Reeves
+Arnold Schwarzenegger
+Sylvester Stallone
+Bruce Willis
+Jackie Chan
+Jet Li
+Bruce Lee
+Chuck Norris
+Dwayne Johnson
+Vin Diesel
+Jason Statham
+Jean-Claude Van Damme
+Jim Carrey
+Robin Williams
+Eddie Murphy
+Adam Sandler
+Ben Stiller
+Owen Wilson
+Steve Carell
+Rowan Atkinson
+Sacha Baron Cohen
+Hugh Grant
+Colin Firth
+Daniel Craig
+Sean Connery
+Pierce Brosnan
+Roger Moore
+Joaquin Phoenix
+Christian Bale
+Heath Ledger
+Jake Gyllenhaal
+Adam Driver
+Benedict Cumberbatch
+Cillian Murphy
+Pedro Pascal
+Samuel L. Jackson
+Anthony Hopkins
+Ian McKellen
+Liam Neeson
+Ewan McGregor
+Viggo Mortensen
+Sean Penn
+Dustin Hoffman
+Mel Gibson
+Kevin Costner
+Nicolas Cage
+John Travolta
+Uma Thurman
+Milla Jovovich
+Whoopi Goldberg
+Viola Davis
+Michelle Yeoh
+Halle Berry
+Zoe Saldaña
+Gal Gadot
+Brie Larson
+Florence Pugh
+Saoirse Ronan
+Judi Dench
+Maggie Smith
+Helen Mirren
+Glenn Close
+Susan Sarandon
+Jamie Lee Curtis
+Carrie Fisher
+Mark Hamill
+
+# Sportifs & championnes
+Zinédine Zidane
+Kylian Mbappé
+Antoine Griezmann
+Karim Benzema
+Thierry Henry
+Michel Platini
+Didier Deschamps
+Olivier Giroud
+Hugo Lloris
+N'Golo Kanté
+Paul Pogba
+Franck Ribéry
+Eric Cantona
+Jean-Pierre Papin
+Marcel Desailly
+Lilian Thuram
+Fabien Barthez
+Raymond Kopa
+Just Fontaine
+Wendie Renard
+Lionel Messi
+Cristiano Ronaldo
+Pelé
+Diego Maradona
+Johan Cruyff
+Ronaldo
+Ronaldinho
+Neymar
+David Beckham
+Zlatan Ibrahimović
+Luka Modrić
+Robert Lewandowski
+Erling Haaland
+Jude Bellingham
+Mohamed Salah
+Sadio Mané
+Riyad Mahrez
+Gianluigi Buffon
+Iker Casillas
+Manuel Neuer
+Paolo Maldini
+Sergio Ramos
+Raphaël Varane
+Teddy Riner
+Clarisse Agbegnenou
+David Douillet
+Léon Marchand
+Florent Manaudou
+Laure Manaudou
+Camille Lacourt
+Alain Bernard
+Michael Phelps
+Usain Bolt
+Carl Lewis
+Jesse Owens
+Marie-José Pérec
+Renaud Lavillenie
+Armand Duplantis
+Kevin Mayer
+Mo Farah
+Eliud Kipchoge
+Simone Biles
+Nadia Comăneci
+Tony Parker
+Victor Wembanyama
+Michael Jordan
+LeBron James
+Kobe Bryant
+Stephen Curry
+Shaquille O'Neal
+Magic Johnson
+Larry Bird
+Rudy Gobert
+Boris Diaw
+Evan Fournier
+Céline Dumerc
+Roger Federer
+Rafael Nadal
+Novak Djokovic
+Serena Williams
+Venus Williams
+Steffi Graf
+Björn Borg
+John McEnroe
+Andre Agassi
+Yannick Noah
+Amélie Mauresmo
+Marion Bartoli
+Jo-Wilfried Tsonga
+Gaël Monfils
+Richard Gasquet
+Caroline Garcia
+Carlos Alcaraz
+Iga Świątek
+Sébastien Loeb
+Sébastien Ogier
+Alain Prost
+Ayrton Senna
+Michael Schumacher
+Lewis Hamilton
+Max Verstappen
+Charles Leclerc
+Fernando Alonso
+Niki Lauda
+Valentino Rossi
+Marc Márquez
+Fabio Quartararo
+Eddy Merckx
+Bernard Hinault
+Jacques Anquetil
+Raymond Poulidor
+Laurent Fignon
+Richard Virenque
+Thomas Voeckler
+Julian Alaphilippe
+Tadej Pogačar
+Jonas Vingegaard
+Lance Armstrong
+Jeannie Longo
+Pauline Ferrand-Prévot
+Antoine Dupont
+Sébastien Chabal
+Jonah Lomu
+Dan Carter
+Jonny Wilkinson
+Fabien Galthié
+Romain Ntamack
+Martin Fourcade
+Quentin Fillon Maillet
+Perrine Laffont
+Alexis Pinturault
+Jean-Claude Killy
+Marielle Goitschel
+Candeloro
+Surya Bonaly
+Gabriella Papadakis
+Guillaume Cizeron
+Mohamed Ali
+Mike Tyson
+Floyd Mayweather
+Conor McGregor
+Georges St-Pierre
+Cédric Doumbé
+Marcel Cerdan
+Estelle Mossely
+Tiger Woods
+Armel Le Cléac'h
+François Gabart
+Ellen MacArthur
+Éric Tabarly
+Loïck Peyron
+Alain Bombard
+Camille Muffat
+Mélina Robert-Michon
+Benoît Paire
+
+# Gastronomie, télévision, médias, mode & web
+Paul Bocuse
+Cyril Lignac
+Philippe Etchebest
+Hélène Darroze
+Jean-François Piège
+Pierre Hermé
+Cedric Grolet
+Joël Robuchon
+Alain Ducasse
+Gordon Ramsay
+Maïté
+Jean-Pierre Coffe
+Auguste Escoffier
+François Vatel
+Michel Drucker
+Laurent Ruquier
+Arthur
+Nikos Aliagas
+Denis Brogniart
+Nagui
+Stéphane Bern
+Stéphane Plaza
+Karine Le Marchand
+Cyril Hanouna
+Yann Barthès
+Antoine de Caunes
+Thierry Ardisson
+Marc-Olivier Fogiel
+Claire Chazal
+Patrick Poivre d'Arvor
+Jean-Pierre Pernaut
+Anne-Sophie Lapix
+Laurent Delahousse
+Élise Lucet
+Frédéric Taddeï
+Christophe Dechavanne
+Vincent Lagaf'
+Jean-Luc Reichmann
+Julien Lepers
+Patrice Laffont
+Dorothée
+Sébastien Cauet
+Patrick Sébastien
+Camille Combal
+Cristina Córdula
+Mélissa Theuriau
+Faustine Bollaert
+Léa Salamé
+Apolline de Malherbe
+Fred et Jamy
+Oprah Winfrey
+Ellen DeGeneres
+Jimmy Fallon
+Coco Chanel
+Yves Saint Laurent
+Christian Dior
+Karl Lagerfeld
+Jean-Paul Gaultier
+Christian Louboutin
+Pierre Cardin
+Hubert de Givenchy
+Louis Vuitton
+Jean-Claude Decaux
+Jacques-Yves Cousteau
+Squeezie
+Cyprien
+Norman
+Tibo InShape
+Léna Situations
+Inoxtag
+Michou
+Mister V
+McFly et Carlito
+Gotaga
+Domingo
+Natoo
+EnjoyPhoenix
+Amixem
+HugoDécrypte
+Joueur du Grenier
+Rémi Gaillard
+Benoît Chaigneau
+Jean-Baptiste Say
+Bernard Arnault
+Vincent Bolloré
+Xavier Niel
+Liliane Bettencourt
