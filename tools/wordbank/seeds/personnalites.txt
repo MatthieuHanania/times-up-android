@@ -132,7 +132,6 @@ Frères Lumière
 Frères Wright
 Gustave Eiffel
 Antoine de Saint-Exupéry
-Roland Garros
 Louis Blériot
 Ada Lovelace
 Rosalind Franklin
@@ -218,7 +217,7 @@ Hergé
 Franquin
 Moebius
 Enki Bilal
-Zéphir
+Zéphyr
 Zep
 Gotlib
 Jean-Michel Charlier
@@ -263,7 +262,7 @@ Henri Matisse
 Édouard Manet
 Eugène Delacroix
 Théodore Géricault
-Jean-Auguste-Dominique Ingres
+Ingres
 Rembrandt
 Johannes Vermeer
 Raphaël
@@ -483,7 +482,8 @@ Mick Jagger
 Keith Richards
 Kurt Cobain
 Bruce Springsteen
-U2 Bono
+U2
+Bono
 Sting
 Phil Collins
 Eric Clapton

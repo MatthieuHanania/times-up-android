@@ -3,6 +3,7 @@ package com.timesup.app.data
 import com.timesup.app.domain.model.WordCard
 import java.io.File
 import java.text.Normalizer
+import java.util.Locale
 import kotlinx.serialization.json.Json
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
@@ -41,9 +42,14 @@ class WordBankIntegrityTest {
     }
 
     private fun normalizeForDedup(text: String): String {
-        val nfd = Normalizer.normalize(text, Normalizer.Form.NFD)
+        val folded = text
+            .replace("\u0153", "oe")
+            .replace("\u0152", "oe")
+            .replace("\u00e6", "ae")
+            .replace("\u00c6", "ae")
+        val nfd = Normalizer.normalize(folded, Normalizer.Form.NFD)
         val withoutAccents = combiningMarksRegex.replace(nfd, "")
-        return whitespaceCollapseRegex.replace(withoutAccents.lowercase(), " ").trim()
+        return whitespaceCollapseRegex.replace(withoutAccents.lowercase(Locale.ROOT), " ").trim()
     }
 
     private fun loadWords(): List<WordCard> {

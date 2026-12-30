@@ -8,7 +8,7 @@
   - Task 3: Pure Kotlin `domain/` (`GameModels`, `WordSelector`, `GameEngine`) via strict TDD.
   - Task 4: `WordBankRepository`, `GamePreferencesRepository` (DataStore + corrupt-safe snapshot recovery), `SoundFeedbackManager`, and `GameViewModel` timer/lifecycle loop with JVM unit tests.
 - [x] **Milestone 3 — Curated French Word Bank (Task 5)**
-  - Authored 6 original curated mimeable French seed packs (`tools/wordbank/seeds/`), `build_wordbank.py` (Python 3.12 stdlib), and `SOURCES.md`, updated `NOTICE`, bundled `app/src/main/assets/words_fr.json` (**5,177** unique cards, length `2..32`, deterministic SHA-256), and passed `WordBankIntegrityTest` (**27/27** total unit tests).
+  - Authored 6 original curated mimeable French seed packs (`tools/wordbank/seeds/`), `build_wordbank.py` (Python 3.12 stdlib, ligature/accent/case-folded dedup & sorting), and `SOURCES.md`, updated `NOTICE`, bundled `app/src/main/assets/words_fr.json` (**5,176** unique cards, length `2..32`, deterministic SHA-256), and passed `WordBankIntegrityTest` + full Gradle gate (`testDebugUnitTest`, `lintDebug`, `assembleDebug`, `assembleMinifiedDebug`).
 - [ ] **Milestone 4 — Playful Compose UI & Swipe Physics (Task 6)**
   - Build `TimesUpTheme`, `SwipeableWordCard` (`graphicsLayer` drag physics), reusable components, and all 7 French screens + `@Preview`s visually verified via Android Compose Preview.
 - [ ] **Milestone 5 — Audio, Haptics, R8 Verification & Live Emulator Walkthrough (Tasks 7 & 8)**

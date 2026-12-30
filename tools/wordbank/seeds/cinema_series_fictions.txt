@@ -152,7 +152,7 @@ Casino
 Taxi Driver
 Shining
 Orange mécanique
-2001 l'Odyssée de l'espace
+2001, l'Odyssée de l'espace
 Psychose
 Les Oiseaux
 Fenêtre sur cour
@@ -968,7 +968,7 @@ Counter-Strike
 Overwatch
 World of Warcraft
 Diablo
-Starcraft
+StarCraft
 Hearthstone
 Call of Duty
 Battlefield

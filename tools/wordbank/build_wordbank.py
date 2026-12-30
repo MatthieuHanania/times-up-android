@@ -56,7 +56,7 @@ ABSTRACT_BLOCKLIST = frozenset({
 })
 
 WHITESPACE_RE = re.compile(r"\s+")
-TOKEN_SPLIT_RE = re.compile(r"[^\w]+", re.UNICODE)
+TOKEN_SPLIT_RE = re.compile(r"[\W_]+", re.UNICODE)
 ID_RE = re.compile(r"^w_\d{4,}$")
 
 
@@ -76,8 +76,14 @@ def normalize_display(raw: str) -> str:
 
 
 def normalize_key(text: str) -> str:
-    """Accent- and case-insensitive key for deduplication and matching."""
-    nfd = unicodedata.normalize("NFD", text)
+    """Ligature-, accent-, and case-insensitive key for deduplication and sorting."""
+    folded = (
+        text.replace("\u0153", "oe")
+        .replace("\u0152", "oe")
+        .replace("\u00e6", "ae")
+        .replace("\u00c6", "ae")
+    )
+    nfd = unicodedata.normalize("NFD", folded)
     stripped = "".join(ch for ch in nfd if unicodedata.category(ch) != "Mn")
     return WHITESPACE_RE.sub(" ", stripped.casefold()).strip()
 

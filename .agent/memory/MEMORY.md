@@ -18,7 +18,7 @@
 - **AGP / Kotlin:** `8.8.2` / `2.1.20` (`compileSdk = 35`, `targetSdk = 35`, `minSdk = 26`, JDK 21)
 - **Key libs:** Compose BOM `2025.04.01`, `core-ktx` `1.15.0`, `activity-compose` `1.10.1`, `lifecycle` `2.8.7`, `navigation-compose` `2.8.9`, `datastore-preferences` `1.1.4`, `kotlinx-serialization-json` `1.8.0`, `kotlinx-coroutines` `1.10.1`, `material-icons-extended`
 - **Build types:** `debug`, `minifiedDebug` (R8 + resource shrinking, debug-signed), `release` (optional gitignored `keystore.properties`)
-- **Word bank:** `app/src/main/assets/words_fr.json` — **5,177** unique curated French cards (MIT, original seed packs under `tools/wordbank/seeds/`, deterministic SHA-256 `9635494d506cf9ed779154c1b3ab6979741961c709b71bc5f52fbf7649139f85`)
+- **Word bank:** `app/src/main/assets/words_fr.json` — **5,176** unique curated French cards (MIT, original seed packs under `tools/wordbank/seeds/`, ligature-folded sort/dedup, deterministic SHA-256 `b7bf78b4192929dc5e18adcb615a76c7ce0cfd284fcd7d348891dc19ed5b2cc0`)
 
 ## Architecture Snapshot
 

@@ -621,7 +621,7 @@ Faire une farce
 Ouvrir un pot de confiture
 Fermer une valise trop pleine
 Chercher du réseau
-Batterie à 1 pourcent
+Batterie à 1 %
 Scanner ses courses
 Payer sans contact
 Taper son code secret
