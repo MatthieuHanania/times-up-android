@@ -7,7 +7,7 @@
 ## What Shipped in v1.0.0 (Including Milestone 5)
 
 - **Pure Kotlin Game Engine (`domain/`):** Zero `android.*` imports; deterministic 3-round state machine (`Description libre`, `Un seul mot`, `Mime`), unlimited swipe-left passing with single-card bounce, trailing-team-starts rule (opponent of last-turn team on ties), unseen-first `WordSelector`.
-- **Offline French Word Bank (`assets/words_fr.json`):** **5,176** unique curated French cards (MIT, original seed packs in `tools/wordbank/seeds/`, ligature-folded dedup/sorting, deterministic SHA-256 `b7bf78b4192929dc5e18adcb615a76c7ce0cfd284fcd7d348891dc19ed5b2cc0`).
+- **Offline French Word Bank (`assets/words_fr.json`):** **2,032** unique curated French cards (MIT, original seed packs in `tools/wordbank/seeds/`, ligature-folded dedup/sorting, deterministic SHA-256 `28f0e16ecbd288ef9551d81c5216d56f624e7030342cbe5135e4d63d084c7da6`).
 - **Persistence (`data/`):** `GamePreferencesRepository` via Jetpack DataStore Preferences (`times_up_prefs`) with JSON match snapshot recovery and corrupt-snapshot auto-clear.
 - **Playful French Compose UI (`ui/`):** Custom Material 3 `TimesUpTheme`, `SwipeableWordCard` (`Animatable` strictly read inside `Modifier.graphicsLayer { ... }`), reusable components (`ScoreHeader`, `CountdownTimer`, `RoundButtonCard`, `ConfettiOverlay`), 7 stateless screens + 10 `@Preview`s, edge-to-edge `WindowInsets.safeDrawing`.
 - **Audio, Haptics & R8 (Task 7):** 6 synthesized CC0 WAV SFX in `app/src/main/res/raw/sfx_*.wav` (`tools/audio/generate_sfx.py`), `AndroidSoundFeedbackManager` (`SoundPool` + `Vibrator`/`VibratorManager` using `android.permission.VIBRATE`), tightened `proguard-rules.pro` serialization keep rules, `SfxAssetsIntegrityTest`.
@@ -30,6 +30,7 @@
 ## Post-v1.0.0 Updates
 
 - **`Règles du jeu` button & modal (`RulesDialog` — `v1.1.0`):** Added `home_rules_button` on `HomeScreen` (refactored into an overlap-safe `Column` layout) opening `RulesDialog` (`rules_dialog` / `rules_close_button`), explaining turn mechanics and all 3 color-coded rounds (`Manche 1 · Description libre`, `Manche 2 · Un seul mot`, `Manche 3 · Mime`). Verified via Compose Preview (`HomeScreenPreview` + `RulesDialogPreview`), full Gradle gate (`testDebugUnitTest lintDebug assembleDebug assembleMinifiedDebug`), `FullGameFlowTest` (**2/2 PASS** on `Medium_Phone_API_35`), and signed release APK (`versionCode = 2`, `versionName = "1.1.0"`).
+- **Word bank curation pass (pending independent review before push):** Tightened `tools/wordbank/seeds/*.txt` from `5,176` bloated entries down to **`2,032`** high-recognition, Round 3 mimeable cards for ~26-year-old French players (`personnalites`: 220, `cinema_series_fictions`: 350, `animaux_nature`: 237, `objets_quotidien`: 387, `metiers_actions_sports`: 471, `lieux_nourriture_culture`: 367; 0 duplicates, 0 validation rejections, deterministic SHA-256 `28f0e16ecbd288ef9551d81c5216d56f624e7030342cbe5135e4d63d084c7da6`, `min=2, median=10, max=29`). Lowered `MIN_WORDS_REQUIRED` / `MIN_WORD_COUNT` from `2500` to `1800`.
 
 ## Gotchas & Minor Follow-Up Ideas
 

@@ -1,4 +1,4 @@
-# Cinéma, séries, dessins animés, anime, BD, super-héros, jeux vidéo, contes & fiction
+# Cinéma, séries, animation, anime, BD, super-héros, jeux vidéo & contes (curated for ~26yo FR)
 # One entry per line, UTF-8, proper French accents & capitalization, max 32 chars.
 
 # Cinéma français culte
@@ -9,7 +9,6 @@ Les Visiteurs
 Intouchables
 Bienvenue chez les Ch'tis
 Amélie Poulain
-Astérix et Obélix
 Le Père Noël est une ordure
 La Cité de la peur
 OSS 117
@@ -18,117 +17,23 @@ Le Cinquième Élément
 Léon
 La Haine
 Les Choristes
-Un prophète
-Amour
-The Artist
-La Vie en rose
-La Boum
-Le Grand Bleu
-Nikita
-Subway
-La Gloire de mon père
-Le Château de ma mère
-Jean de Florette
-Manon des Sources
-La Soupe aux choux
 Le Gendarme de Saint-Tropez
-L'Aile ou la Cuisse
 Rabbi Jacob
-La Folie des grandeurs
-Les Tontons flingueurs
-La Traversée de Paris
-Le Corniaud
-Oscar
-Hibernatus
-La Chèvre
-Les Compères
-Les Fugitifs
-Trois hommes et un couffin
-Le Placard
-La Cage aux folles
-Papi fait de la résistance
-Le Petit Nicolas
-Kirikou et la sorcière
-Persepolis
-Ernest et Célestine
-La Belle et la Bête
-Les Demoiselles de Rochefort
-Les Parapluies de Cherbourg
-Le Mépris
-À bout de souffle
-Les 400 Coups
-Jules et Jim
-Playtime
-Mon oncle
-Les Vacances de M. Hulot
-Le Salaire de la peur
-Les Enfants du paradis
-La Règle du jeu
-Pépé le Moko
-Cyrano de Bergerac
-La Reine Margot
-Le Pacte des loups
-Les Rivières pourpres
-Ne le dis à personne
-Polisse
-La Famille Bélier
-Le Prénom
-Le Sens de la fête
-Nos jours heureux
-Hors normes
-Babysitting
-Alibi.com
 Les Tuche
 Camping
 Brice de Nice
-Dikkenek
-C'est arrivé près de chez vous
-Bernie
-Dupont Lajoie
-Les Valseuses
-Garde à vue
-La Piscine
-Le Samouraï
-Le Clan des Siciliens
-Borsalino
-Le Professionnel
-L'As des as
-L'Animal
-Le Magnifique
-Peur sur la ville
-Flic ou Voyou
-L'Armée des ombres
-La Grande Illusion
-Jour de fête
-Le Jour le plus long
-Anatomie d'une chute
-Bac Nord
-La Nuit du 12
-Boîte noire
-Le Chant du loup
-Au revoir là-haut
-Edmond
-Gainsbourg vie héroïque
-La Môme
-Cloclo
-Sagan
-Coco avant Chanel
-Yves Saint Laurent
-Diva
-Buffet froid
-Delicatessen
-La Cité des enfants perdus
-Un long dimanche de fiançailles
-La Vie d'Adèle
-Mommy
-C.R.A.Z.Y.
-Incendies
+La Famille Bélier
+Kirikou
+Le Petit Nicolas
+La Soupe aux choux
+L'Aile ou la Cuisse
+Babysitting
+Alibi.com
 
 # Cinéma international culte
 Star Wars
 Harry Potter
 Le Seigneur des Anneaux
-Le Hobbit
 Jurassic Park
 Indiana Jones
 Retour vers le futur
@@ -141,216 +46,72 @@ Forrest Gump
 Inception
 Interstellar
 The Dark Knight
-Batman Begins
-The Batman
 Gladiator
-Braveheart
 Le Parrain
 Scarface
-Les Affranchis
-Casino
-Taxi Driver
 Shining
-Orange mécanique
-2001, l'Odyssée de l'espace
-Psychose
-Les Oiseaux
-Fenêtre sur cour
-Sueurs froides
 E.T. l'extraterrestre
 Les Dents de la mer
-Rencontres du troisième type
-Il faut sauver le soldat Ryan
-La Liste de Schindler
-Attrape-moi si tu peux
-Arrête-moi si tu peux
-Blade Runner
 Alien
-Predator
 Terminator
-RoboCop
 Rocky
 Rambo
 Piège de cristal
-Die Hard
-L'Arme fatale
 James Bond
 Mission Impossible
-Jason Bourne
 Fast and Furious
 John Wick
 Kill Bill
 Django Unchained
 Inglourious Basterds
-Reservoir Dogs
-Les Évadés
 La Ligne verte
-Seven
-Usual Suspects
 Shutter Island
 Le Loup de Wall Street
-Gatsby le Magnifique
-Le Revenant
-Once Upon a Time in Hollywood
-Mad Max Fury Road
-Dune (le film)
+Dune
 Oppenheimer
 Barbie
-Parasite
-Oldboy
-Drive
 La La Land
-Whiplash
-Black Swan
-Requiem for a Dream
-The Truman Show
 The Mask
-Ace Ventura
-Dumb et Dumber
 Maman j'ai raté l'avion
-Ghostbusters
 SOS Fantômes
 Gremlins
-Les Goonies
-Beetlejuice
-Edward aux mains d'argent
 Charlie et la Chocolaterie
 L'Étrange Noël de M. Jack
-Sleepy Hollow
-Big Fish
-Sweeney Todd
 Pirates des Caraïbes
-Narnia
 Hunger Games
 Twilight
-Labyrinthe
-Divergente
-Le Cinquième Élément
 Le Silence des agneaux
-Sixième Sens
-Split
-Get Out
-Conjuring
-Ça
 L'Exorciste
-Halloween
-Vendredi 13
 Scream
 Saw
-Destination finale
-World War Z
-Je suis une légende
-28 jours plus tard
-Bienvenue à Zombieland
-Shaun of the Dead
-Hot Fuzz
 Very Bad Trip
-SuperGrave
-Ted
-Bridesmaids
-Coup de foudre à Notting Hill
-Love Actually
-Bridget Jones
 Le Diable s'habille en Prada
-Pretty Woman
 Dirty Dancing
 Grease
-Bohemian Rhapsody
-Rocketman
-Mamma Mia
-West Side Story
-Chantons sous la pluie
-Les Temps modernes
-Le Dictateur
-Le Kid
-Ben-Hur
-Les Dix Commandements
-Autant en emporte le vent
-Casablanca
-Citizen Kane
-Lawrence d'Arabie
-Le Pont de la rivière Kwaï
-Le Bon la Brute et le Truand
-Il était une fois dans l'Ouest
-Gran Torino
-Million Dollar Baby
-Mystic River
-Vol au-dessus d'un nid de coucou
-Rain Man
-Apollo 13
 Seul au monde
-Seul sur Mars
-Gravity
-Premier Contact
-Ex Machina
-Her
-Eternal Sunshine
-Slumdog Millionaire
-Gran Budapest Hotel
-Moonrise Kingdom
-Juno
-Little Miss Sunshine
-Billy Elliot
-The Full Monty
-Trainspotting
-Snatch
-Arnaques Crimes et Botanique
 Top Gun
-Days of Thunder
-Platoon
-Apocalypse Now
-Full Metal Jacket
-Dunkerque
-1917
-Tu ne tueras point
-American Sniper
-American History X
-American Beauty
-Donnie Darko
-Memento
-Le Prestige
-Insomnia
-Tenet
-Good Will Hunting
-Le Cercle des poètes disparus
-Mrs. Doubtfire
 Jumanji
-Hook
-Night at the Museum
 Men in Black
-Independence Day
-Armageddon
-Le Jour d'après
-2012
-San Andreas
 King Kong
 Godzilla
-Pacific Rim
-Transformers
-Aquaman
-Wonder Woman
-Man of Steel
-Justice League
-Suicide Squad
 Deadpool
-Logan
-X-Men
 Avengers
-Hulk
-Black Panther
-Doctor Strange
 Les Gardiens de la Galaxie
-Venom
-Ant-Man
-Shazam
-Watchmen
-V pour Vendetta
-Sin City
-300
-A Star Is Born
-Nope
+Transformers
+Bohemian Rhapsody
+Mamma Mia
+Pretty Woman
+Parasite
+Ted
+Je suis une légende
+Conjuring
+Sixième Sens
+Narnia
+Edward aux mains d'argent
+The Truman Show
+Black Swan
 
-# Disney, Pixar, DreamWorks & Animation
+# Disney, Pixar, DreamWorks & Ghibli
 Le Roi Lion
 La Reine des Neiges
 Aladdin
@@ -370,40 +131,21 @@ Ratatouille
 Toy Story
 Monstres et Cie
 Le Monde de Nemo
-Le Monde de Dory
 Les Indestructibles
 Là-haut
 WALL-E
 Cars
-Rebelle
-Soul
-Luca
-Élémentaire
 Hercule
 Tarzan
-Le Bossu de Notre-Dame
-Atlantide
-La Planète au trésor
 Lilo et Stitch
-Kuzco
-Frère des ours
 Les 101 Dalmatiens
-Les Aristochats
 Le Livre de la Jungle
-Robin des Bois
-Rox et Rouky
 Bambi
 Dumbo
 Pinocchio
 Peter Pan
 Alice au pays des merveilles
-Merlin l'Enchanteur
-Bernard et Bianca
-Basil détective privé
-Oliver et Compagnie
-Taram et le Chaudron magique
 Winnie l'ourson
-Anastasia
 Shrek
 Madagascar
 Kung Fu Panda
@@ -411,674 +153,214 @@ Dragons
 Moi moche et méchant
 Les Minions
 L'Âge de glace
-Rio
-Megamind
-Les Croods
 Baby Boss
-Le Chat potté
-Chicken Run
-Wallace et Gromit
-Corpse Bride
-Coraline
-Kubo
 Le Voyage de Chihiro
 Mon voisin Totoro
 Princesse Mononoké
-Le Château ambulant
-Kiki la petite sorcière
-Ponyo sur la falaise
-Nausicaä
-Le Château dans le ciel
-Porco Rosso
-Le Tombeau des lucioles
-Your Name
-Suzume
-Akira
-Ghost in the Shell
-Paprika
-Le Petit Prince
+Kuzco
+Les Aristochats
+Chicken Run
+Le Chat potté
+Rebelle
 
 # Séries TV & sitcoms
 Game of Thrones
 Breaking Bad
-Better Call Saul
 Stranger Things
 La Casa de Papel
 Squid Game
 The Walking Dead
-Lost
 Prison Break
-Dexter
-House of Cards
 Peaky Blinders
 Vikings
 Sherlock
-Doctor Who
 Black Mirror
-Westworld
 The Last of Us
-The Mandalorian
-Andor
 The Boys
 The Witcher
-Dark
 Narcos
-Mindhunter
-True Detective
-Fargo
-The Wire
-Les Soprano
-Mad Men
-Succession
-The Crown
-Downton Abbey
-Bridgerton
-Outlander
 Grey's Anatomy
-Dr House
-Urgences
-New York Unité Spéciale
 Les Experts
-NCIS
-Esprits criminels
-Mentalist
-Monk
-Columbo
-Bones
-Castle
-Lucifer
-Supernatural
-Buffy contre les vampires
-Charmed
-Smallville
-Arrow
-Daredevil
-Jessica Jones
-WandaVision
 Mercredi
-Emily in Paris
 Lupin
-Dix pour cent
-Le Bureau des Légendes
-Engrenages
-Baron Noir
-HPI
 Bref
 Kaamelott
-Caméra Café
-Un gars une fille
 Scènes de ménages
-Plus belle la vie
-Demain nous appartient
-Joséphine ange gardien
-Camping Paradis
-Julie Lescaut
-Navarro
-Maigret
-Fais pas ci fais pas ça
-Kaboul Kitchen
-Platane (série)
 La Flamme
-Le Flambeau
-OVNI(s)
-Parlement
 Friends
 How I Met Your Mother
-The Big Bang Theory
 The Office
-Parks and Recreation
 Brooklyn Nine-Nine
-Modern Family
 Malcolm
 Ma famille d'abord
 Le Prince de Bel-Air
-Scrubs
-Seinfeld
 South Park
 Les Simpson
-Futurama
 Rick et Morty
-Bob's Burgers
-BoJack Horseman
-Arcane
-Les Griffin
-Notre-Dame
-Amour Gloire et Beauté
-Les Feux de l'amour
-Alerte à Malibu
-MacGyver
-Agence tous risques
-K2000
-Magnum
-Starky et Hutch
-X-Files
-Twin Peaks
 Desperate Housewives
-Sex and the City
-Gossip Girl
-Vampire Diaries
-Teen Wolf
-Riverdale
 Élite
-Skins
-Euphoria
-Orange Is the New Black
-Ozark
-Chernobyl
-Band of Brothers
-The Pacific
-Severance
-Silo
-Ted Lasso
-The Bear
-Only Murders in the Building
-Homeland
-24 Heures chrono
-Alias
-Dallas
-Dynastie
-La Petite Maison dans la prairie
-Dr Quinn
-Zorro
-L'Homme qui valait 3 milliards
+Dr House
+Columbo
+Lucifer
+Lost
+Dexter
+The Big Bang Theory
+Modern Family
+Emily in Paris
+Dix pour cent
+HPI
+Plus belle la vie
+Camping Paradis
 
 # Manga, anime & dessins animés jeunesse
-Dragon Ball
 Dragon Ball Z
 One Piece
 Naruto
-Bleach
 L'Attaque des Titans
 Death Note
-Fullmetal Alchemist
 Demon Slayer
 Jujutsu Kaisen
 My Hero Academia
-Hunter x Hunter
 One Punch Man
-Chainsaw Man
-Spy x Family
-Tokyo Ghoul
-Fairy Tail
-Saint Seiya
 Les Chevaliers du Zodiaque
-Ken le Survivant
-Captain Tsubasa
 Olive et Tom
 Pokémon
-Digimon
 Yu-Gi-Oh!
-Beyblade
-Sailor Moon
-Cardcaptor Sakura
-Dr Slump
-Ranma 1/2
-City Hunter
-Nicky Larson
-GTO
-Slam Dunk
-Haikyuu
-Blue Lock
-Berserk
-Cowboy Bebop
-Samurai Champloo
-Neon Genesis Evangelion
-JoJo's Bizarre Adventure
-Goldorak
-Albator
-Ulysse 31
-Les Mystérieuses Cités d'or
-Il était une fois la vie
 Inspecteur Gadget
-Scoubidou
+Scooby-Doo
 Tom et Jerry
-Looney Tunes
 Bugs Bunny
-Daffy Duck
 Titi et Grosminet
 Bip Bip et Coyote
-SpongeBob
 Bob l'éponge
-Patrick l'Étoile de mer
 Dora l'exploratrice
 Peppa Pig
 Pat' Patrouille
-Tchoupi
-Petit Ours Brun
-Franklin
-Oui-Oui
-Sam le pompier
-Bob le bricoleur
-Maya l'abeille
-Calimero
-Barbapapa
 Les Bisounours
-Mon Petit Poney
-Winx Club
 Totally Spies
-Martin Mystère
-Code Lyoko
-Wakfu
 Miraculous Ladybug
 Oggy et les Cafards
-Les Zinzins de l'espace
-Ratz
-Minus et Cortex
-Les Animaniacs
-Les Supers Nanas
-Ben 10
-Avatar le dernier maître
-Adventure Time
-Gravity Falls
-Kim Possible
-Phinéas et Ferb
 Les Schtroumpfs
 
-# Personnages de fiction, BD, super-héros & contes
+# Personnages, BD, super-héros & contes
 Astérix
 Obélix
 Idéfix
-Panoramix
-Abraracourcix
-Assurancetourix
-Falbala
 Tintin
 Milou
 Capitaine Haddock
-Professeur Tournesol
-Dupond et Dupont
-Castafiore
-Spirou
-Fantasio
 Marsupilami
 Gaston Lagaffe
 Lucky Luke
-Jolly Jumper
-Rantanplan
 Les Dalton
-Iznogoud
 Titeuf
-Cédric
 Boule et Bill
-Kid Paddle
-Largo Winch
-Thorgal
-Blake et Mortimer
-Corto Maltese
-Schtroumpfette
-Grand Schtroumpf
 Gargamel
 Dark Vador
-Luke Skywalker
-Princesse Leia
-Han Solo
 Chewbacca
 Yoda
 R2-D2
-C-3PO
-Obi-Wan Kenobi
-Boba Fett
-Grogu
 Bébé Yoda
-Palpatine
-Dark Maul
 Hermione Granger
-Ron Weasley
-Dumbledore
 Voldemort
-Rogue
-Hagrid
 Dobby
-Drago Malefoy
 Gandalf
-Frodon
-Aragorn
-Legolas
-Gimli
 Gollum
-Sauron
-Bilbo
 Batman
 Superman
 Wonder Woman
 Aquaman
 Flash
-Green Lantern
 Joker
 Harley Quinn
 Catwoman
-Le Pingouin
-Lex Luthor
 Iron Man
 Captain America
 Thor
 Hulk
-Black Widow
-Hawkeye
-Loki
 Thanos
 Spider-Man
-Bouffon Vert
-Docteur Octopus
 Wolverine
-Professeur X
-Magnéto
-Mystique
-Jean Grey
-Cyclope
-Deadpool
 Groot
-Rocket Raccoon
-Captain Marvel
-Nick Fury
 Sherlock Holmes
-Dr Watson
-Moriarty
-Hercule Poirot
-Miss Marple
 Arsène Lupin
-Fantômas
 Dracula
 Frankenstein
-Le Loup-garou
-La Momie
-Docteur Jekyll
-Mr Hyde
-Le Fantôme de l'Opéra
 Quasimodo
-Esmeralda
-Jean Valjean
-Cosette
-Javert
-Gavroche
 Les Trois Mousquetaires
 D'Artagnan
-Athos
-Porthos
-Aramis
-Milady
-Le Comte de Monte-Cristo
-Zorro
-Robin des Bois
-Shérif de Nottingham
 Le Roi Arthur
 Merlin
-Lancelot
-Excalibur
-Don Quichotte
-Sancho Panza
-Robinson Crusoé
-Capitaine Nemo
-Phileas Fogg
-Tarzan
-Jane
-Mowgli
-Baloo
-Bagheera
-Shere Khan
+Robin des Bois
+Zorro
 Simba
 Mufasa
 Scar
 Timon et Pumbaa
-Rafiki
-Nala
 Elsa
-Anna
 Olaf
-Ariel
-Ursula
-Sébastien le crabe
-Polochon
-Génie de la lampe
-Jafar
-Jasmine
 Cruella d'Enfer
 Maléfique
 Capitaine Crochet
 Fée Clochette
-Wendy
 Woody
 Buzz l'Éclair
-Jessie
-Mr Patate
 Flash McQueen
-Martin la dépanneuse
-Rémy le rat
-Nemo
-Dory
-Bob Razowski
 Sulli
-Wall-E
-Eve
-Mushu
-Stitch
 Le Petit Chaperon rouge
 Le Grand Méchant Loup
 Les Trois Petits Cochons
-Le Chat Botté
-Le Petit Poucet
-Barbe-Bleue
-La Belle
-La Bête
-Peau d'Âne
+La Belle et la Bête
 Boucle d'or
-Le Vilain Petit Canard
-La Petite Fille aux allumettes
-La Cigale et la Fourmi
-Le Corbeau et le Renard
-La Tortue et le Lièvre
-Père Noël
-Mère Noël
-Lutin du Père Noël
-Renne du Père Noël
-Lapin de Pâques
-Petite Souris
-Marchand de sable
-Bonhomme de neige
+Le Père Noël
+La Petite Souris
 Jack Sparrow
-Will Turner
-Davy Jones
-Indiana Jones
 Lara Croft
-James Bond
-Kermit la Grenouille
-Miss Piggy
-Elmo
-Alf
-Gisèle
 Mickey Mouse
 Minnie Mouse
 Donald Duck
-Daisy Duck
 Dingo
-Pluto
 Picsou
-Riri Fifi Loulou
 Snoopy
 Garfield
-Félix le Chat
 Popeye
-Olive Oyl
 Babar
-Casper le gentil fantôme
-Chucky
-Freddy Krueger
-Jason Voorhees
-Leatherface
-Michael Myers
 Ghostface
-Hannibal Lecter
-Pennywise
-Beetlejuice
-Morticia Addams
-Gomez Addams
-La Chose
-Lurch
-Cousin Machin
-Naruto Uzumaki
-Sasuke Uchiwa
-Son Goku
-Vegeta
-Piccolo
-Monkey D. Luffy
-Zoro
-Nami
-Sanji
-Chopper
 Pikachu
 Ronflex
-Salamèche
-Bulbizarre
-Carapuce
-Evoli
-Mewtwo
 Dracaufeu
-Sacha
+Son Goku
+Vegeta
+Monkey D. Luffy
+Sauron
+La Famille Addams
 
-# Jeux vidéo & personnages vidéoludiques
+# Jeux vidéo
 Super Mario
-Luigi
-Princesse Peach
-Bowser
-Yoshi
-Toad
-Wario
-Donkey Kong
-Link
 Zelda
-Ganondorf
-Samus Aran
-Kirby
-Fox McCloud
 Sonic
-Tails
-Knuckles
-Dr Eggman
 Pac-Man
 Tetris
 Minecraft
-Creeper
-Steve de Minecraft
 Fortnite
-Roblox
 Among Us
 League of Legends
-Valorant
-Counter-Strike
-Overwatch
-World of Warcraft
-Diablo
-StarCraft
-Hearthstone
 Call of Duty
-Battlefield
-Apex Legends
-PUBG
 FIFA
-EA Sports FC
-NBA 2K
-Rocket League
 Mario Kart
-Super Smash Bros
 Animal Crossing
-Tom Nook
-Splatoon
-Luigi's Mansion
-Metroid
-Final Fantasy
-Cloud Strife
-Sephiroth
-Kingdom Hearts
-Dragon Quest
-Resident Evil
-Silent Hill
-The Last of Us
-Uncharted
-Nathan Drake
-God of War
-Kratos
-Horizon Zero Dawn
-Assassin's Creed
-Ezio Auditore
 Grand Theft Auto
-Red Dead Redemption
-Cyberpunk 2077
-The Witcher 3
-Elden Ring
-Dark Souls
-Skyrim
-Fallout
-BioShock
-Portal
-GLaDOS
-Half-Life
-Gordon Freeman
-Mass Effect
-Halo
-Master Chief
-Gears of War
-Metal Gear Solid
-Solid Snake
-Street Fighter
-Ryu
-Chun-Li
-Mortal Kombat
-Tekken
-Sub-Zero
-Pac-Man
-Space Invaders
-Pong
-Bomberman
-Rayman
-Les Lapins Crétins
-Crash Bandicoot
-Spyro
 Candy Crush
 Clash Royale
-Clash of Clans
-Brawl Stars
-Angry Birds
-Subway Surfers
 Pokémon Go
 Just Dance
-Wii Sports
-Guitar Hero
-SingStar
-Sims
 Les Sims
-SimCity
-Civilization
-Age of Empires
-Stardew Valley
-Terraria
-Undertale
-Hollow Knight
-Cuphead
-Celeste
-It Takes Two
-Fall Guys
-Phasmophobia
-Dead by Daylight
-Lethal Company
-Baldur's Gate 3
-Starfield
-Hogwarts Legacy
-Palworld
-Helldivers
-Dofus
-Wakfu
-Trackmania
-Gran Turismo
-Need for Speed
-Forza Horizon
-Euro Truck Simulator
-Flight Simulator
-Plague Inc.
-Doodle Jump
-Temple Run
-Fruit Ninja
-Jetpack Joyride
-Geometry Dash
-Flappy Bird
-Cut the Rope
-Plant vs Zombies
+Roblox
+Rocket League
+Angry Birds
+Subway Surfers
+Brawl Stars
+Clash of Clans
+Rayman
+Les Lapins Crétins
+Wii Sports

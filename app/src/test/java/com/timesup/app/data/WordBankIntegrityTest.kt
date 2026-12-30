@@ -61,8 +61,8 @@ class WordBankIntegrityTest {
     fun wordBankMeetsMinimumSizeAndSchema() {
         val words = loadWords()
         assertTrue(
-            "Expected at least 2500 curated words, found ${words.size}",
-            words.size >= 2500,
+            "Expected at least $MIN_WORD_COUNT curated words, found ${words.size}",
+            words.size >= MIN_WORD_COUNT,
         )
         val badIds = words.filterNot { idPatternRegex.matches(it.id) }
         assertTrue(
@@ -137,5 +137,9 @@ class WordBankIntegrityTest {
             "Word bank integrity violations (${violations.size}): ${violations.take(10)}",
             violations.isEmpty(),
         )
+    }
+
+    private companion object {
+        const val MIN_WORD_COUNT = 1800
     }
 }

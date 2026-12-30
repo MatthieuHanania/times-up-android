@@ -1,59 +1,32 @@
-# Objets du quotidien (cuisine, salle de bain, maison, vêtements, outils, tech, école, jouets, voyage)
+# Objets du quotidien (curated for ~26yo FR — Round 3 mimeable everyday items)
 # One entry per line, UTF-8, proper French accents & capitalization, max 32 chars.
 
 # Cuisine & arts de la table
 Casserole
 Poêle à frire
-Wok
-Marmite
-Cocotte-minute
-Autocuiseur
-Plat à gratin
-Moule à gâteau
-Moule à tarte
-Fouet de cuisine
-Spatule
 Louche
-Écumoire
 Passoire
-Chinois
 Râpe à fromage
 Économe
-Couteau de chef
-Couteau à pain
+Couteau
 Planche à découper
 Rouleau à pâtisserie
-Poche à douille
-Balance de cuisine
-Verre doseur
-Entonnoir
 Ouvre-boîte
 Tire-bouchon
 Décapsuleur
 Casse-noix
-Presse-ail
 Presse-agrumes
-Centrifugeuse
 Mixeur
-Blender
-Robot pâtissier
-Batteur électrique
 Grille-pain
 Bouilloire
 Cafetière
-Machine à expresso
 Théière
-Moka italienne
 Gaufrier
 Crêpière
 Appareil à raclette
 Appareil à fondue
-Plancha
 Barbecue
 Four micro-ondes
-Four électrique
-Cuisinière
-Hotte aspirante
 Réfrigérateur
 Congélateur
 Lave-vaisselle
@@ -61,57 +34,31 @@ Lave-vaisselle
 Robinet
 Éponge
 Torchon
-Manique
 Tablier
-Minuteur de cuisine
 Saladier
-Soupière
 Assiette
-Assiette creuse
 Bol
 Tasse
 Mug
-Sous-tasse
-Verre à eau
 Verre à vin
 Flûte à champagne
 Chope de bière
 Carafe
 Gourde
 Thermos
-Pichet
 Fourchette
-Couteau
-Cuillère à soupe
-Cuillère à café
+Cuillère
 Baguettes chinoises
 Paille
-Serviette en papier
 Nappe
-Dessous de plat
 Salière
 Poivrière
-Moulin à poivre
-Huilier
-Vinaigrier
-Beurrier
-Sucrier
 Bocal
 Tupperware
-Film alimentaire
 Papier aluminium
-Papier cuisson
-Sac congélation
 Glacière
 Plateau
-Panier à pain
-Corbeille à fruits
-Coquetier
-Pince à barbecue
-Ciseaux de cuisine
-Aiguiseur de couteaux
 Shaker
-Bouchon de liège
 Allumette
 Briquet
 
@@ -119,78 +66,54 @@ Briquet
 Brosse à dents
 Dentifrice
 Fil dentaire
-Bain de bouche
 Savon
 Gel douche
 Shampoing
-Après-shampoing
 Gant de toilette
-Fleur de douche
-Éponge de bain
 Serviette de bain
 Peignoir
-Tapis de bain
 Rideau de douche
 Pommeau de douche
 Baignoire
 Lavabo
-Miroir de salle de bain
+Miroir
 Sèche-cheveux
 Fer à lisser
-Fer à boucler
 Brosse à cheveux
 Peigne
 Élastique à cheveux
-Barrette
-Pince à cheveux
 Rasoir
 Mousse à raser
-Après-rasage
 Tondeuse à barbe
-Épilateur
 Pince à épiler
 Coupe-ongles
 Lime à ongles
 Vernis à ongles
-Dissolvant
 Rouge à lèvres
 Mascara
-Fard à paupières
-Poudre libre
-Fond de teint
 Pinceau de maquillage
 Coton-tige
-Disque démaquillant
-Mouche-bébé
-Mouchoir en papier
+Mouchoir
 Papier toilette
 Brosse WC
 Ventouse
 Pèse-personne
 Thermomètre
 Pansement
-Sparadrap
-Bandage
 Béquille
 Stéthoscope
 Biberon
 Tétine
-Sucette
 Couche
-Pot de bébé
-Bavoir
-Flacon de parfum
+Parfum
 Déodorant
 Crème solaire
-Crème hydratante
 Baume à lèvres
-Brosse à ongles
-Pierre ponce
 Bouillotte
 Bouchon d'oreille
 Masque de nuit
 
-# Maison, mobilier & décoration
+# Maison, mobilier & jardin
 Canapé
 Fauteuil
 Pouf
@@ -198,54 +121,31 @@ Chaise
 Tabouret
 Banc
 Table basse
-Table à manger
 Bureau
-Secrétaire
-Bibliothèque
-Étagère
 Commode
 Armoire
-Dressing
-Penderie
 Cintre
-Table de chevet
 Lit superposé
-Lit double
 Berceau
 Matelas
-Sommier
 Oreiller
-Traversin
 Couette
-Drap
-Couverture
-Plaid
 Hamac
-Paravent
 Tapis
 Paillasson
 Rideaux
-Voilages
 Volets
-Store vénitien
-Moustiquaire
 Lampe de chevet
 Lampadaire
 Lustre
-Abat-jour
 Ampoule
 Guirlande lumineuse
 Bougie
-Chandelier
-Bougeoir
-Lanternes
 Horloge
 Réveil
 Pendule à coucou
 Sablier
 Cadre photo
-Tableau
-Poster
 Vase
 Pot de fleurs
 Arrosoir
@@ -256,17 +156,12 @@ Cheminée
 Radiateur
 Ventilateur
 Climatiseur
-Humidificateur
-Purificateur d'air
 Aspirateur
 Robot aspirateur
 Balai
-Balai-brosse
 Serpillière
-Pelle et balayette
 Plumeau
 Seau
-Bassine
 Fer à repasser
 Table à repasser
 Étendoir
@@ -275,10 +170,8 @@ Machine à laver
 Sèche-linge
 Panier à linge
 Poubelle
-Sac poubelle
 Boîte aux lettres
 Sonnette
-Judas
 Poignée de porte
 Serrure
 Clé
@@ -287,241 +180,112 @@ Cadenas
 Interrupteur
 Prise électrique
 Multiprise
-Rallonge
 Coffre-fort
 Détecteur de fumée
 Extincteur
 Échelle
 Escabeau
-Marchepied
 Parapluie
 Parasol
-Portemanteau
-Chausse-pied
-Brosse à chaussures
-Cirage
-Boîte à bijoux
-Trousseau de clés
 Télescope
 Jumelles
 Loupe
 Aimant
-Thermostat
 Nain de jardin
 Transat
 Balançoire
 Tondeuse à gazon
-Souffleur de feuilles
 Tuyau d'arrosage
-Pelle de jardin
 Râteau
 Brouette
 Sécateur
-Bêche
+Pelle
 Pioche
-Arrosoir en zinc
-Niche à chien
 Aquarium
-Cage à oiseau
-Litière pour chat
-Griffoir
 
 # Vêtements, chaussures & accessoires
 T-shirt
 Chemise
-Chemisier
-Polo
-Débardeur
 Pull
-Gilet
 Sweat à capuche
-Cardigan
-Veste
-Blouson
 Manteau
-Trench-coat
 Doudoune
-Anorak
-Imperméable
-Parka
-K-Way
 Smoking
-Costume
-Gilet de costume
-Robe
 Robe de mariée
 Jupe
-Minijupe
 Short
-Bermuda
-Pantalon
 Jean
 Salopette
-Legging
-Jogging
 Pyjama
-Nuisette
-Peignoir de bain
 Maillot de bain
-Bikini
-Short de bain
-Caleçon
-Boxer
-Culotte
 Soutien-gorge
-Collants
-Chaussettes
-Chaussures de sport
 Baskets
 Escarpins
-Ballerines
-Mocassins
-Bottes
-Bottines
-Bottes de pluie
-Sandales
 Tongs
 Claquettes
 Pantoufles
-Chaussons
-Espadrilles
-Sabots
 Palmes
-Chaussures de ski
-Patins à roulettes
+Rollers
 Chapeau
 Casquette
 Bonnet
 Béret
-Bob
-Bandeau
-Foulard
 Écharpe
-Tour de cou
 Cravate
 Nœud papillon
 Bretelles
 Ceinture
 Gants
-Moufles
 Lunettes de vue
 Lunettes de soleil
-Lentilles de contact
 Montre
-Bracelet
-Collier
-Boucles d'oreilles
 Bague
-Alliance
-Broche
 Couronne
-Diadème
 Sac à main
 Sac à dos
-Sac de voyage
-Sac banane
 Portefeuille
-Porte-monnaie
-Pochette
-Valise
 Valise à roulettes
 Cartable
-Trousse
 Éventail
-Masque de carnaval
 Perruque
 Nez de clown
 Cape
 Masque de plongée
-Tuba
+Tuba de plongée
 Bouée
 Brassards
 
 # Outils & bricolage
 Marteau
-Maillet
 Tournevis
 Clé anglaise
-Clé à molette
-Clé Allen
-Pince multiprise
-Pince coupante
-Tenaille
 Scie
-Scie sauteuse
 Tronçonneuse
 Perceuse
-Visseuse
-Ponceuse
-Meuleuse
 Mètre ruban
 Niveau à bulle
-Équerre
-Fil à plomb
-Clou
 Vis
-Boulon
-Écrou
-Rondelle
-Cheville
-Charnière
-Ruban adhésif
 Scotch
-Pistolet à colle
-Tube de colle
-Mastic
 Pinceau
 Rouleau à peinture
 Pot de peinture
-Papier de verre
-Chalumeau
-Fer à souder
-Étau
-Établi
-Cutter
 Ciseaux
-Pelle
 Hache
-Merlin
-Faucille
-Faux
-Fourche
 Corde
-Sangle
-Tendeur
-Chaîne
-Mousqueton
-Câble
-Fil de fer
+Menottes
 Lampe torche
-Lampe frontale
-Bâche
 Sifflet
 Gilet jaune
 Casque de chantier
-Gants de chantier
-Lunettes de protection
-Bouchon anti-bruit
-Masque anti-poussière
-Compresseur
-Générateur
-Bidon d'essence
-Entonnoir à huile
-Cric
 Pompe à vélo
-Rustine
 
 # Technologie, bureau & école
 Smartphone
-Téléphone fixe
-Talkie-walkie
 Tablette
+Talkie-walkie
 Ordinateur portable
-Ordinateur fixe
-Écran d'ordinateur
 Clavier
 Souris d'ordinateur
-Tapis de souris
 Webcam
 Microphone
 Casque audio
@@ -529,125 +293,64 @@ Casque audio
 Enceinte Bluetooth
 Télécommande
 Télévision
-Écran plat
 Vidéoprojecteur
 Console de jeux
 Manette de jeu
-Joystick
 Casque de réalité virtuelle
 Imprimante
-Scanner
-Photocopieuse
-Destructeur de documents
 Clé USB
-Disque dur externe
-Carte SD
-Câble HDMI
 Chargeur
 Batterie externe
-Routeur Wi-Fi
-Antenne
 Appareil photo
-Reflex
-Objectif
 Trépied
-Caméscope
 Drone
-Caméra d'action
-Enregistreur
-Radio
 Platine vinyle
 Disque vinyle
 Cassette audio
 CD
-DVD
-Blu-ray
-Baladeur MP3
 Walkman
-Magnétophone
 Jukebox
 Mégaphone
 Calculatrice
 Caisse enregistreuse
-Terminal de paiement
 Carte bancaire
 Billet de banque
 Pièce de monnaie
-Chéquier
 Passeport
-Carte d'identité
 Permis de conduire
 Timbre-poste
 Enveloppe
-Colis
 Crayon à papier
-Crayon de couleur
 Feutre
 Surligneur
 Stylo bille
-Stylo plume
-Cartouche d'encre
 Gomme
 Taille-crayon
 Règle
 Compas
-Rapporteur
-Équerre d'école
 Trousse scolaire
 Cahier
-Classeur
-Chemise cartonnée
-Bloc-notes
 Post-it
 Agenda
 Calendrier
 Dictionnaire
-Encyclopédie
-Livre de poche
 Bande dessinée
 Journal
-Magazine
-Marque-page
 Agrafeuse
-Trombone
-Punaise
-Perforatrice
-Tampon encreur
 Tableau blanc
-Tableau noir
 Craie
-Effaceur
-Colle en bâton
-Correcteur
-Machine à écrire
-Fax
-Bip de voiture
 GPS
 
 # Jouets, jeux & loisirs
 Poupée
-Peluche
-Ours en peluche
 Doudou
-Voiture miniature
-Train électrique
-Circuit de billes
-Billes
 Toupie
 Yo-yo
 Rubik's Cube
 Puzzle
-Jeu de Lego
-Playmobil
-Pâte à modeler
+Lego
 Jeu de cartes
-Dés
-Pion
 Échiquier
-Damier
-Dominos
-Mikado
-Osselets
 Ballon de baudruche
 Bulles de savon
 Cerf-volant
@@ -655,139 +358,48 @@ Boomerang
 Frisbee
 Bilboquet
 Diabolo
-Balles de jonglage
 Corde à sauter
-Élastique de cour
-Marelle
 Hula hoop
 Trampoline
-Bateau en papier
-Avion en papier
-Fusée jouet
 Pistolet à eau
-Ballon d'eau
-Pelle et seau
 Château de sable
 Toboggan
-Tourniquet
-Bascule
-Maison de poupée
-Coffre à jouets
-Boîte à musique
-Kaléidoscope
-Confettis
-Serpentin
-Cotillon
 Boule à facettes
-Boule de neige
 Piñata
 Cadeau
-Ruban cadeau
-Pétard
 Feu d'artifice
-Cierge magique
-Lampion
-Masque
-Épée en plastique
 Baguette magique
-Bouclier
 Fléchettes
-Cible
 Baby-foot
-Billard
 Flipper
 Borne d'arcade
-Machine à sous
 Roulette de casino
-Jetons de poker
 
-# Camping, voyage & équipement sportif
+# Camping, voyage & sport
 Tente
-Sac de couchage
-Matelas gonflable
-Lampe de camping
-Réchaud à gaz
 Boussole
-Carte routière
-Sac à dos de rando
-Bâton de marche
-Couteau suisse
-Jumelles de poche
-Hamac de voyage
-Glacière portable
-Moustiquaire de lit
-Crème anti-moustiques
 Raquette de tennis
-Balle de tennis
 Raquette de ping-pong
 Raquette de badminton
-Volant de badminton
 Club de golf
-Balle de golf
 Ballon de foot
 Ballon de basket
 Ballon de rugby
-Ballon de volley
-Ballon de handball
-Balle de baseball
 Batte de baseball
-Crosse de hockey
-Palet
-Ballon de plage
 Boule de pétanque
-Cochonnet
 Boule de bowling
-Quille
 Gants de boxe
 Sac de frappe
-Corde de ring
-Protège-dents
 Tapis de yoga
 Haltère
-Kettlebell
-Barre de traction
 Planche de surf
-Bodyboard
-Planche à voile
 Skateboard
-Longboard
 Trottinette
-Rollers
 Ski
-Bâtons de ski
 Snowboard
 Luge
-Raquettes à neige
-Piolet
-Crampons
-Baudrier
-Mousqueton d'escalade
-Corde d'escalade
-Casque de vélo
 Casque de moto
-Genouillère
-Gilet de sauvetage
 Canne à pêche
-Hameçon
-Flotteur
-Épuisette
-Nasse
 Arc
-Flèche
-Carquois
-Fronde
-Tuba de plongée
-Bouteille de plongée
-Sifflet d'arbitre
-Chronomètre
-Médaille
 Trophée
-Coupe
-Drapeau à damier
-Maillot de sport
-Selle de cheval
-Cravache
-Éperon
-Fer à cheval
-Filet de pêche
-Filet à papillons
+Médaille

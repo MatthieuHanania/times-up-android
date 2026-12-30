@@ -1,760 +1,257 @@
-# Animaux, oiseaux, vie marine, insectes, dinosaures, créatures mythiques, plantes & nature
+# Animaux, créatures mythiques, plantes & nature (curated for ~26yo FR — Round 3 mimeable)
 # One entry per line, UTF-8, proper French accents & capitalization, max 32 chars.
 
-# Mammifères terrestres
+# Mammifères
 Lion
-Lionne
 Tigre
-Panthère noire
 Guépard
-Léopard
-Jaguar
-Puma
-Lynx
-Serval
-Caracal
-Ocelot
 Loup
 Renard
-Fennec
-Chacal
-Coyote
 Hyène
-Lycaon
-Ours brun
+Ours
 Ours polaire
-Ours noir
 Panda géant
-Panda roux
 Koala
 Kangourou
-Wallaby
-Wombat
 Ornithorynque
-Échidné
-Diable de Tasmanie
-Opossum
-Éléphant d'Afrique
-Éléphant d'Asie
+Éléphant
 Rhinocéros
 Hippopotame
 Girafe
 Zèbre
-Gnou
-Bison
-Buffle
-Antilope
-Gazelle
-Impala
-Okapi
-Tapir
 Dromadaire
 Chameau
 Lama
-Alpaga
-Vigogne
-Guanaco
 Sanglier
 Phacochère
-Babiroussa
 Cerf
-Biche
-Faon
-Daim
-Chevreuil
-Élan
 Renne
-Caribou
-Moose
-Bouquetin
-Chamois
-Mouflon
-Yack
 Mouton
-Brebis
 Agneau
-Bélier
 Chèvre
 Bouc
-Chevreau
 Vache
 Taureau
-Veau
-Bœuf
 Cochon
-Truie
-Porcelet
 Cochon d'Inde
 Cheval
-Jument
-Poulain
 Poney
 Âne
-Mule
-Bardot
 Singe
 Chimpanzé
 Gorille
 Orang-outan
-Bonobo
 Babouin
-Mandrill
-Macaque
-Gibbon
-Ouistiti
-Capucin
 Lémurien
-Maki catta
 Paresseux
 Fourmilier
-Tamanoir
 Tatou
-Pangolin
-Oryctérope
 Hérisson
 Porc-épic
 Taupe
-Musaraigne
 Chauve-souris
-Vampire chauve-souris
-Renard volant
 Écureuil
-Écureuil volant
 Marmotte
 Castor
-Ragondin
-Rat musqué
 Hamster
-Gerbille
 Souris
-Mulot
 Rat
-Loir
-Chinchilla
 Lapin
 Lièvre
-Blaireau
-Belette
-Hermine
-Furet
-Fouine
-Martre
-Putois
-Moufette
-Glouton
+Mouffette
 Loutre
-Mangouste
 Suricate
-Fossa
-Genette
-Civette
 Raton laveur
-Coati
 Chien
 Chiot
 Caniche
 Chihuahua
 Bouledogue
-Labrador
-Berger allemand
 Husky
 Dalmatien
 Teckel
-Beagle
-Golden Retriever
 Saint-Bernard
-Levrier
 Chat
 Chaton
-Chat siamois
-Chat persan
-Maine Coon
-Sphynx
+Panthère noire
+Bison
+Gazelle
+Alpaga
 
 # Oiseaux
 Aigle
 Faucon
-Épervier
-Buse
 Vautour
-Condor
-Milan
-Balbuzard
 Hibou
 Chouette
-Grand-duc
-Harfang des neiges
-Effraie
 Autruche
-Émeu
-Casoar
-Nandou
 Kiwi
 Manchot
 Pingouin
-Macareux
-Albatros
 Mouette
-Goéland
 Pélican
-Cormoran
-Fou de Bassan
 Cigogne
-Héron
-Aigrette
 Flamant rose
-Grue
-Ibis
-Spatule
 Cygne
 Oie
 Canard
-Colvert
-Cane
-Caneton
-Caille
-Faisan
-Perdrix
 Paon
 Dindon
-Dinde
 Coq
 Poule
 Poussin
-Pintade
 Pigeon
 Colombe
-Tourterelle
 Pie
 Corbeau
-Corneille
-Geai
-Étourneau
-Merle
-Grive
-Rossignol
-Rouge-gorge
-Mésange
-Moineau
 Hirondelle
-Martinet
-Alouette
 Pic-vert
-Martin-pêcheur
-Huppe fasciée
-Coucou
-Guêpier
 Perroquet
-Perruche
-Cacatoès
-Ara
-Inséparable
 Toucan
-Calao
 Colibri
-Oiseau-mouche
-Oiseau de paradis
-Oiseau-lyre
-Pique-bœuf
 
 # Vie marine & eau douce
-Baleine bleue
-Baleine à bosse
-Béluga
-Cachalot
+Baleine
 Orque
 Narval
 Dauphin
-Marsouin
 Phoque
 Otarie
 Morse
-Lion de mer
-Lamantin
-Dugong
-Loutre de mer
-Requin blanc
+Requin
 Requin-marteau
-Requin-baleine
-Requin-tigre
 Raie manta
-Raie pastenague
-Poisson-scie
-Poisson-lune
 Poisson-clown
 Poisson-globe
-Poisson-épée
 Espadon
-Marlin
-Thon
-Saumon
-Truite
-Carpe
-Brochet
-Perche
-Sandre
-Silure
-Anguille
-Murène
 Hippocampe
-Dragon de mer
-Sardine
-Anchois
-Hareng
-Maquereau
-Morue
-Cabillaud
-Sole
-Turbot
-Bar
-Daurade
-Rouget
 Piranha
-Barracuda
 Poisson rouge
-Combattant
-Guppy
 Méduse
-Anémone de mer
-Corail
-Éponge de mer
 Étoile de mer
-Oursin
-Concombre de mer
 Pieuvre
-Poulpe
 Calmar
-Seiche
-Nautile
 Crabe
-Tourteau
-Araignée de mer
-Bernard-l'ermite
 Homard
-Langouste
-Langoustine
-Écrevisse
 Crevette
-Gambas
-Krill
 Moule
 Huître
-Palourde
 Coquille Saint-Jacques
-Bulot
-Bigorneau
-Limule
-Plancton
-Poisson volant
-Poisson-chat
-Poisson-pierre
+Corail
+Oursin
+Saumon
+Thon
+Anguille
+Sardine
 
 # Reptiles & amphibiens
 Crocodile
-Alligator
-Caïman
-Gavial
-Tortue marine
-Tortue terrestre
-Tortue luth
-Tortue ninja
+Tortue
 Serpent
 Cobra
 Vipère
-Couleuvre
 Boa
-Python
-Anaconda
-Mamba noir
-Serpent à sonnette
-Lézard
-Gecko
 Caméléon
 Iguane
-Varan
-Dragon de Komodo
-Basilic
-Orvet
-Scinque
+Lézard
 Grenouille
-Rainette
 Crapaud
-Têtard
-Salamandre
-Triton
 Axolotl
-Protée
 
 # Insectes, arachnides & petites bêtes
 Abeille
 Guêpe
 Frelon
-Frelon asiatique
 Bourdon
 Fourmi
-Fourmi rouge
-Termite
 Papillon
-Papillon monarque
 Chenille
-Chrysalide
-Cocon
-Mite
 Moustique
 Mouche
-Taon
 Libellule
-Demoiselle
 Sauterelle
-Criquet
-Grillon
 Cigale
 Mante religieuse
-Phasme
-Scarabée
 Coccinelle
-Hanneton
-Lucane
-Bousier
-Ver luisant
-Luciole
 Cafard
-Blatte
-Perce-oreille
-Punaise
-Punaise de lit
 Puce
 Pou
-Puceron
-Doryphore
-Charançon
-Tique
-Acarien
 Araignée
-Mygale
-Veuve noire
-Faucheux
 Scorpion
 Mille-pattes
-Scolopendre
-Cloporte
 Ver de terre
-Lombric
-Sangsue
 Escargot
 Limace
+Sangsue
 
-# Dinosaures & animaux préhistoriques
-Tyrannosaure
+# Dinosaures & préhistoire
 T-Rex
 Tricératops
 Vélociraptor
 Diplodocus
-Brachiosaure
-Stégosaure
-Ankylosaure
 Ptérodactyle
-Ptéranodon
-Spinosaurus
-Allosaure
-Iguanodon
-Plésiosaure
-Mosasaurus
-Mégalodon
-Mammouth laineux
-Tigre à dents de sabre
+Mammouth
 Dodo
-Archéoptéryx
 
-# Créatures mythiques & légendaires
+# Créatures mythiques & fantastiques
 Dragon
 Licorne
 Pégase
 Phénix
-Griffon
-Chimère
-Hydre
 Minotaure
 Centaure
-Sphinx
 Sirène
 Kraken
-Léviathan
-Méduse gorgone
 Cyclope
-Cerbère
 Loup-garou
 Vampire
 Zombie
 Fantôme
-Revenant
 Momie
-Golem
-Gargouille
 Troll
-Ogre
-Gobelin
 Elfe
-Nain
 Fée
-Lutin
-Korrigans
-Farfadet
-Gnome
-Père Fouettard
-Croque-mitaine
 Yéti
-Bigfoot
-Monstre du Loch Ness
-Chupacabra
-Sorcier
 Sorcière
-Banshee
-Djinn
-Génie
 Ange
-Chérubin
-Démon
 Diable
 
-# Arbres, fleurs, plantes & champignons
+# Arbres, fleurs & plantes
 Chêne
-Hêtre
-Bouleau
-Érable
-Saule pleureur
-Peuplier
-Frêne
-Orme
-Châtaignier
-Noyer
-Tilleul
-Platane
-Marronnier
-Acacia
-Pin
 Sapin
-Épicéa
-Cèdre
-Cyprès
-Mélèze
-Séquoia
 Baobab
 Palmier
 Cocotier
 Bambou
-Eucalyptus
-Olivier
-Vigne
-Lierre
-Houx
-Gui
-Bonsaï
 Cactus
-Aloe vera
-Agave
-Yucca
 Rose
-Tulipe
 Tournesol
-Marguerite
-Pâquerette
-Coquelicot
 Lavande
-Jasmin
-Lilas
-Muguet
-Orchidée
-Pivoine
-Hortensia
-Mimosa
-Glycine
-Géranium
-Bégonia
-Jonquille
-Narcisse
-Iris
-Lys
-Dahlia
-Chrysanthème
-Bleuet
-Violette
-Pensée
-Edelweiss
-Fleur de cerisier
-Lotus
-Nénuphar
-Chardon
-Ortie
-Pissenlit
 Trèfle à quatre feuilles
-Fougère
-Mousse
-Lichen
-Algue
-Roseau
-Jonc
-Blé
-Maïs
-Orge
-Avoine
-Riz
-Tournesol géant
 Plante carnivore
-Dionée
-Népenthès
 Champignon
-Cèpe
-Girolle
-Morille
-Truffe
-Amanite tue-mouches
-Chanterelle
-Bambou géant
-Gazon
-Haie
-Ronce
-Aubépine
-Bruyère
-Genêt
-Romarin
-Thym
-Menthe
-Sauge
+Maïs
 
-# Nature, paysages, météo & espace
+# Nature, météo & espace
 Montagne
 Volcan
-Colline
-Vallée
-Gorge
-Canyon
-Falaise
 Grotte
-Caverne
-Gouffre
-Glacier
 Iceberg
-Banquise
 Avalanche
-Éboulement
 Désert
-Dune
-Oasis
-Mirage
-Savane
 Jungle
-Forêt vierge
-Taïga
-Toundra
-Prairie
-Steppe
-Marais
-Marécage
-Tourbière
-Rivière
-Fleuve
-Ruisseau
-Torrent
 Cascade
-Chute d'eau
-Lac
-Étang
-Mare
-Lagune
-Lagon
-Source chaude
-Geyser
-Mer
-Océan
-Vague
 Tsunami
-Marée
-Rocher
-Brouillard
-Brume
-Nuage
-Cumulonimbus
 Arc-en-ciel
 Aurore boréale
 Orage
 Éclair
-Foudre
-Tonnerre
-Pluie
-Averse
-Bruine
-Grêle
 Neige
-Flocon de neige
-Blizzard
-Tempête
-Ouragan
-Cyclone
 Tornade
-Typhon
-Mistral
-Sirocco
-Canicule
-Sécheresse
-Gelée
-Verglas
-Givre
-Rosée
-Inondation
-Séisme
 Tremblement de terre
-Éruption volcanique
 Soleil
-Éclipse solaire
-Éclipse lunaire
 Lune
-Pleine lune
-Croissant de lune
-Étoile
 Étoile filante
-Constellation
-Voie lactée
-Galaxie
 Trou noir
-Nébuleuse
-Comète
-Astéroïde
-Météorite
-Planète
-Mercure
-Vénus
-Terre
-Mars
-Jupiter
 Saturne
-Uranus
-Neptune
-Pluton
-Système solaire
-Cristal
-Diamant
-Émeraude
-Rubis
-Saphir
-Améthyste
-Quartz
-Fossile
-Ambre
-Stalactite
-Stalagmite
-Feu de forêt
 Feu de camp
-Fumée
-Cendre
-Poussière
-Boue
-Gravier
-Terreau
-Sable
-Eau
-Glace
-Vapeur
-Goutte d'eau
-Bulle
-Écume
