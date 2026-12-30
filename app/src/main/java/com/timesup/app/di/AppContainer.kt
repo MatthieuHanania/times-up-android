@@ -3,7 +3,7 @@ package com.timesup.app.di
 import android.content.Context
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.ViewModelProvider
-import com.timesup.app.audio.NoOpSoundFeedbackManager
+import com.timesup.app.audio.AndroidSoundFeedbackManager
 import com.timesup.app.audio.SoundFeedbackManager
 import com.timesup.app.data.AssetWordBankRepository
 import com.timesup.app.data.DataStoreGamePreferencesRepository
@@ -16,7 +16,6 @@ import com.timesup.app.ui.GameViewModel
 
 /**
  * Manual dependency injection container scoped to the application lifecycle.
- * Task 7 replaces [NoOpSoundFeedbackManager] with AndroidSoundFeedbackManager.
  */
 class AppContainer(
     private val context: Context,
@@ -34,7 +33,7 @@ class AppContainer(
     val wordSelector: WordSelector = WordSelector()
 
     val soundFeedbackManager: SoundFeedbackManager by lazy {
-        NoOpSoundFeedbackManager()
+        AndroidSoundFeedbackManager(context = context)
     }
 
     fun gameViewModelFactory(): ViewModelProvider.Factory = object : ViewModelProvider.Factory {
