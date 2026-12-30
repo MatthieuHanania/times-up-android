@@ -29,7 +29,7 @@
 
 ## Post-v1.0.0 Updates
 
-- **`Règles du jeu` button & modal (`RulesDialog`):** Added `home_rules_button` on `HomeScreen` (refactored into an overlap-safe `Column` layout) opening `RulesDialog` (`rules_dialog` / `rules_close_button`), explaining turn mechanics and all 3 color-coded rounds (`Manche 1 · Description libre`, `Manche 2 · Un seul mot`, `Manche 3 · Mime`). Verified via Compose Preview (`HomeScreenPreview` + `RulesDialogPreview`), full Gradle gate (`testDebugUnitTest lintDebug assembleDebug assembleMinifiedDebug`), and `FullGameFlowTest` (**2/2 PASS** on `Medium_Phone_API_35`).
+- **`Règles du jeu` button & modal (`RulesDialog` — `v1.1.0`):** Added `home_rules_button` on `HomeScreen` (refactored into an overlap-safe `Column` layout) opening `RulesDialog` (`rules_dialog` / `rules_close_button`), explaining turn mechanics and all 3 color-coded rounds (`Manche 1 · Description libre`, `Manche 2 · Un seul mot`, `Manche 3 · Mime`). Verified via Compose Preview (`HomeScreenPreview` + `RulesDialogPreview`), full Gradle gate (`testDebugUnitTest lintDebug assembleDebug assembleMinifiedDebug`), `FullGameFlowTest` (**2/2 PASS** on `Medium_Phone_API_35`), and signed release APK (`versionCode = 2`, `versionName = "1.1.0"`).
 
 ## Gotchas & Minor Follow-Up Ideas
 
