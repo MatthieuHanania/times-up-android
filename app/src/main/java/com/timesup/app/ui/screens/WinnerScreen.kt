@@ -152,7 +152,7 @@ fun WinnerScreen(
                             }
                             Text(
                                 text = if (winnerName != null) {
-                                    "$winnerName remporte la partie !"
+                                    "Victoire de $winnerName !"
                                 } else {
                                     "Égalité parfaite !"
                                 },

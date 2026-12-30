@@ -128,12 +128,12 @@ fun SetupScreen(
                 }
                 Column {
                     Text(
-                        text = "Préparez la partie",
+                        text = "Prépare la partie",
                         style = MaterialTheme.typography.headlineLarge,
                         color = DeepInk,
                     )
                     Text(
-                        text = "Choisissez vos cartes, vos équipes et le chrono",
+                        text = "Choisis tes cartes, tes équipes et le chrono",
                         style = MaterialTheme.typography.bodyMedium,
                         color = MutedInk,
                     )

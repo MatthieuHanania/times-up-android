@@ -320,7 +320,7 @@ fun TurnPlayScreen(
                             horizontalArrangement = Arrangement.spacedBy(4.dp),
                         ) {
                             Text(
-                                text = "Trouvé : Glisse",
+                                text = "Glisse : Trouvé",
                                 style = MaterialTheme.typography.labelMedium,
                                 color = MutedInk,
                             )
