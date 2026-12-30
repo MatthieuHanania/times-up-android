@@ -6,9 +6,13 @@ on:
   pull_request:
     branches: [ main ]
 
+permissions:
+  contents: read
+
 jobs:
   build-and-test:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
 
     steps:
       - name: Checkout repository
@@ -24,10 +28,4 @@ jobs:
         uses: gradle/actions/setup-gradle@v4
 
       - name: Run unit tests, lint, and build debug + minifiedDebug APKs
-        run: |
-          if [ -f ./gradlew ]; then
-            chmod +x ./gradlew
-            ./gradlew testDebugUnitTest lintDebug assembleDebug assembleMinifiedDebug
-          else
-            echo "Gradle wrapper not scaffolded yet (Task 2)"
-          fi
+        run: ./gradlew testDebugUnitTest lintDebug assembleDebug assembleMinifiedDebug

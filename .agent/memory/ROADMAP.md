@@ -2,7 +2,7 @@
 
 - [x] **Milestone 0 — Environment, Repo & Memory Bootstrap (Task 1)**
   - Install `android` CLI, initialize SDK & official skills, create `.gitignore`, `LICENSE`, `NOTICE`, `README.md`, `.github/workflows/ci.yml`, `AGENTS.md`, `.agent/memory/*`, and push public repo `MatthieuHanania/times-up-android`.
-- [ ] **Milestone 1 — Project Scaffolding & First Visual Render (Task 2)**
+- [x] **Milestone 1 — Project Scaffolding & First Visual Render (Task 2)**
   - Scaffold Gradle Kotlin DSL + `libs.versions.toml`, `TimesUpApplication`, `AppContainer`, `minifiedDebug` R8 build type, `AndroidManifest.xml` (portrait, no `INTERNET`), French placeholder `HomeScreen` + `@Preview`, verify `./gradlew testDebugUnitTest lintDebug assembleDebug assembleMinifiedDebug`, render first preview in Android Compose Preview.
 - [ ] **Milestone 2 — Game Engine & Data Layer (Tasks 3 & 4)**
   - Task 3: Pure Kotlin `domain/` (`GameModels`, `WordSelector`, `GameEngine`) via strict TDD.

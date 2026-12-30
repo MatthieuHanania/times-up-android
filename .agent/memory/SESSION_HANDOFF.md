@@ -1,40 +1,42 @@
-# SESSION_HANDOFF.md — Milestone 0 -> Milestone 1
+# SESSION_HANDOFF.md — Milestone 1 -> Milestone 2
 
 - **Date:** 2026-12-30
-- **Completed Milestone:** Milestone 0 — Environment, Android CLI, Public GitHub Repo & Hermes Memory Bootstrap (Task 1)
+- **Completed Milestone:** Milestone 1 — Android Project Scaffolding, Build Types & CI Activation (Task 2)
 - **Repository:** `https://github.com/MatthieuHanania/times-up-android` (`main` branch, Public, MIT License)
 
-## What Shipped in Milestone 0
+## What Shipped in Milestone 1
 
-1. **Android CLI & Official Skills:**
-   - Installed `android` CLI `1.1.17205650` (`C:\Users\Matthieu\AppData\AndroidCLI`) and initialized with `--sdk "C:\Users\Matthieu\AppData\Local\Android\Sdk"`.
-   - Verified `android info` detects SDK `C:\Users\Matthieu\AppData\Local\Android\Sdk` and `android emulator list` detects `Medium_Phone_API_35`.
-   - Installed official Android skills via `android init` / `android skills add`: `android-cli`, `jetpack-compose-performance`, `edge-to-edge`, `r8-analyzer`, `testing-setup`.
-2. **Repository Hygiene & CI:**
-   - Created `.gitignore` (excludes `.superpowers/`, `local.properties`, `keystore.properties`, `*.jks`, `*.keystore`, `tools/wordbank/sources/cache/`, plus standard Android/Gradle/IDE/Python/OS ignores).
-   - Created `LICENSE` (MIT, Copyright (c) 2026 Matthieu Hanania) and `NOTICE` (attribution stub for Task 5 permissive datasets).
-   - Created `README.md` and `.github/workflows/ci.yml` (JDK 21 Temurin, `gradle/actions/setup-gradle@v4`, guarded `./gradlew testDebugUnitTest lintDebug assembleDebug assembleMinifiedDebug`).
-3. **Hermes Persistent Memory:**
-   - Created `AGENTS.md` and `.agent/memory/{MEMORY.md, ARCHITECTURE.md, DECISIONS.md, ROADMAP.md, SESSION_HANDOFF.md}`.
+1. **Gradle Kotlin DSL & Version Catalog:**
+   - Added authentic Gradle wrapper (`8.11.1`, SHA-256 pinned in `gradle/wrapper/gradle-wrapper.properties`, `gradlew` executable bit `100755` in Git index).
+   - Created `settings.gradle.kts`, `build.gradle.kts`, `gradle.properties` (`android.nonTransitiveRClass=true`, caching, parallel), `gradle/libs.versions.toml`, and gitignored `local.properties`.
+   - Pinned API 35-compatible stack: AGP `8.8.2`, Kotlin `2.1.20`, Compose BOM `2025.04.01`, `core-ktx` `1.15.0`, `activity-compose` `1.10.1`, `lifecycle` `2.8.7`, `navigation-compose` `2.8.9`, `datastore-preferences` `1.1.4`, `kotlinx-serialization-json` `1.8.0`, `kotlinx-coroutines` `1.10.1`, `material-icons-extended`, `junit` `4.13.2`, `androidx.test.ext:junit` `1.2.1`, `espresso-core` `3.6.1`.
+2. **Build Types & ProGuard:**
+   - Configured `debug`, `minifiedDebug` (`isMinifyEnabled = true`, `isShrinkResources = true`, debug-signed, `matchingFallbacks += listOf("release", "debug")`), and `release` (optional gitignored `keystore.properties`).
+   - Added baseline `kotlinx.serialization` keep rules in `app/proguard-rules.pro`.
+3. **App Skeleton, Manifest, Icons & Placeholder UI:**
+   - `AndroidManifest.xml`: `TimesUpApplication`, `MainActivity` (`portrait`, `exported="true"`, `adjustResize`), ZERO `INTERNET` permission, `allowBackup="false"`.
+   - Adaptive launcher icon vectors (`mipmap-anydpi-v26/`, `drawable/ic_launcher_*.xml`, `values/colors.xml`), French `strings.xml`, `themes.xml`.
+   - `TimesUpApplication`, `AppContainer` stub, `MainActivity` (`enableEdgeToEdge()`), `TimesUpTheme`, French placeholder `HomeScreen` + `HomeScreenPreview`.
+   - Temporary 30-word `app/src/main/assets/words_fr.json` (replaced in Task 5).
+4. **CI Activation:**
+   - Updated `.github/workflows/ci.yml`: removed `if [ -f ./gradlew ]` guard, added `permissions: contents: read` and `timeout-minutes: 20`.
 
 ## Verification State
 
-- `android --version` -> `1.1.17205650`
-- `android info` -> `sdk: C:\Users\Matthieu\AppData\Local\Android\Sdk`
-- `android emulator list` -> `Medium_Phone_API_35`
-- GitHub repo `MatthieuHanania/times-up-android` created and pushed to `main` (public).
-- Gradle wrapper does not exist yet (expected; scaffolded in Task 2).
+- `.\gradlew.bat testDebugUnitTest lintDebug assembleDebug assembleMinifiedDebug` -> `BUILD SUCCESSFUL` (0 Lint errors; `app-debug.apk` ~18.2 MB, `app-minifiedDebug.apk` ~874 KB).
+- `testDebugUnitTest` currently `NO-SOURCE` (tests start in Task 3).
+- `git ls-files -s gradlew` verified `100755`; `local.properties` confirmed gitignored.
+- Note: `HomeScreenPreview` visual rendering in Android Compose Preview sidecar is handled by the orchestrator/IDE pane (not invoked directly via shell).
 
 ## Gotchas & Notes
 
-- On Windows PowerShell 5.1, refresh `$env:PATH` if calling `android` from a new shell before OS env reloads, or ensure `C:\Users\Matthieu\AppData\AndroidCLI` is on user PATH.
-- Never commit `.superpowers/`, `local.properties`, `keystore.properties`, or keystores.
+- `android create empty-activity` attempts to fetch `platforms/android-37` and creates a Gradle 9.1.0 wrapper; we pinned Gradle `8.11.1` + AGP `8.8.2` + `compileSdk = 35` so everything aligns cleanly with installed SDK 35.
+- Gradle auto-installed `build-tools/35.0.0` alongside `35.0.1` on first build.
+- Expected Lint warnings only: `AndroidGradlePluginVersion`/`GradleDependency` (deliberate API 35 pins), `LockedOrientationActivity`/`DiscouragedApi` (deliberate portrait lock), `DataExtractionRules` (`allowBackup="false"`), and `ObsoleteSdkInt` on `mipmap-anydpi-v26/` (keep `-v26` because AGP 8.8.2 failed to merge `mipmap-anydpi/` without it).
 
 ## Exact Next Step
 
-Execute **Task 2 (Milestone 1 — Project Scaffolding & First Visual Render)** from `docs/superpowers/plans/2026-12-30-times-up-implementation.md`:
-- Scaffold Gradle Kotlin DSL (`settings.gradle.kts`, `build.gradle.kts`, `gradle.properties`, `gradle/libs.versions.toml`, Gradle wrapper, gitignored `local.properties`, `app/build.gradle.kts`, `app/proguard-rules.pro`).
-- Configure `debug`, `minifiedDebug` (`isMinifyEnabled = true`, `isShrinkResources = true`, debug-signed), and `release` (optional `keystore.properties`).
-- Create `AndroidManifest.xml` (portrait lock, NO `INTERNET`), `TimesUpApplication`, `AppContainer`, `MainActivity`, `Theme.kt`, French placeholder `HomeScreen` + `@Preview`, and temporary 30-word `assets/words_fr.json`.
-- Remove the `if [ -f ./gradlew ]` guard in `.github/workflows/ci.yml`.
-- Verify `.\gradlew.bat testDebugUnitTest lintDebug assembleDebug assembleMinifiedDebug` and render `HomeScreenPreview` in **Android Compose Preview**.
+Execute **Task 3 (Milestone 2A — Pure Kotlin Domain Layer: Models, `WordSelector` & `GameEngine` via strict TDD)** from `docs/superpowers/plans/2026-12-30-times-up-implementation.md`:
+- Create `WordSelectorTest.kt` and `GameEngineTest.kt` first (failing).
+- Implement `com.timesup.app.domain.model.GameModels`, `WordSelector`, and `GameEngine` with ZERO `android.*` imports.
+- Verify `.\gradlew.bat testDebugUnitTest --tests "com.timesup.app.domain.*"` passes.

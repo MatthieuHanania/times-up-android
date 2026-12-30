@@ -2,15 +2,22 @@
 
 - **Project:** *Time's Up!* Android App (French single-phone pass-and-play party game)
 - **Repository:** `https://github.com/MatthieuHanania/times-up-android` (Public, MIT License)
-- **Current Milestone:** Milestone 0 complete (`[x]`); **Milestone 1 (Task 2: Android Compose Scaffolding & First Visual Render) is NEXT**.
+- **Current Milestone:** Milestone 1 complete (`[x]`); **Milestone 2 (Task 3: Pure Kotlin Domain Layer — `GameEngine` & `WordSelector`) is NEXT**.
 
 ## Local Environment
 
 - **OS:** Windows (PowerShell 5.1)
-- **Android SDK:** `C:\Users\Matthieu\AppData\Local\Android\Sdk` (API 35, `build-tools 35.0.1`)
+- **Android SDK:** `C:\Users\Matthieu\AppData\Local\Android\Sdk` (API 35, `build-tools 35.0.0` / `35.0.1`)
 - **AVD:** `Medium_Phone_API_35`
 - **JDK:** Java 21 LTS (`21.0.2`)
-- **Android CLI:** Installed at `%LOCALAPPDATA%\..\AndroidCLI` / `C:\Users\Matthieu\AppData\AndroidCLI` (see `SESSION_HANDOFF.md` for exact version & installed skills)
+- **Android CLI:** `C:\Users\Matthieu\AppData\AndroidCLI` (see `SESSION_HANDOFF.md` for exact version & installed skills)
+
+## Toolchain Snapshot
+
+- **Gradle:** `8.11.1` (SHA-256 pinned in `gradle-wrapper.properties`, `gradlew` mode `100755`)
+- **AGP / Kotlin:** `8.8.2` / `2.1.20` (`compileSdk = 35`, `targetSdk = 35`, `minSdk = 26`, JDK 21)
+- **Key libs:** Compose BOM `2025.04.01`, `core-ktx` `1.15.0`, `activity-compose` `1.10.1`, `lifecycle` `2.8.7`, `navigation-compose` `2.8.9`, `datastore-preferences` `1.1.4`, `kotlinx-serialization-json` `1.8.0`, `kotlinx-coroutines` `1.10.1`, `material-icons-extended`
+- **Build types:** `debug`, `minifiedDebug` (R8 + resource shrinking, debug-signed), `release` (optional gitignored `keystore.properties`)
 
 ## Architecture Snapshot
 

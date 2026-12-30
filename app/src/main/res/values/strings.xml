@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Time\'s Up!</string>
+    <string name="home_subtitle">Le jeu d\'ambiance à faire deviner en 3 manches</string>
+    <string name="action_new_game">Nouvelle partie</string>
+</resources>
