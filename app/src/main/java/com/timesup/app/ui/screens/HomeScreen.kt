@@ -19,6 +19,7 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.rounded.MenuBook
 import androidx.compose.material.icons.automirrored.rounded.VolumeOff
 import androidx.compose.material.icons.automirrored.rounded.VolumeUp
 import androidx.compose.material.icons.rounded.AutoAwesome
@@ -36,6 +37,10 @@ import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
@@ -50,9 +55,11 @@ import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.timesup.app.R
+import com.timesup.app.ui.components.RulesDialog
 import com.timesup.app.ui.theme.DeepInk
 import com.timesup.app.ui.theme.MutedInk
 import com.timesup.app.ui.theme.PillShape
+import com.timesup.app.ui.theme.SoftOutline
 import com.timesup.app.ui.theme.SunshineGold
 import com.timesup.app.ui.theme.SunshineGoldDark
 import com.timesup.app.ui.theme.SurfaceWhite
@@ -73,6 +80,8 @@ fun HomeScreen(
     soundEnabled: Boolean = true,
     onToggleSound: () -> Unit = {},
 ) {
+    var showRulesDialog by rememberSaveable { mutableStateOf(false) }
+
     Scaffold(
         modifier = modifier.fillMaxSize(),
         containerColor = MaterialTheme.colorScheme.background,
@@ -110,146 +119,180 @@ fun HomeScreen(
                     .background(Team1Coral.copy(alpha = 0.25f)),
             )
 
-            // Top bar with Sound toggle
-            Row(
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .align(Alignment.TopCenter)
-                    .padding(top = 12.dp),
-                horizontalArrangement = Arrangement.SpaceBetween,
-                verticalAlignment = Alignment.CenterVertically,
+            // Overlap-safe vertical flow for top bar, hero, and bottom CTAs
+            Column(
+                modifier = Modifier.fillMaxSize(),
+                horizontalAlignment = Alignment.CenterHorizontally,
             ) {
-                Surface(
-                    shape = PillShape,
-                    color = Team1CoralSoft,
-                    border = BorderStroke(1.5.dp, Team1Coral.copy(alpha = 0.35f)),
+                // Top bar with Sound toggle
+                Row(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .padding(top = 12.dp),
+                    horizontalArrangement = Arrangement.SpaceBetween,
+                    verticalAlignment = Alignment.CenterVertically,
                 ) {
-                    Text(
-                        text = "JEU DE SOIRÉE · 3 MANCHES",
-                        style = MaterialTheme.typography.labelSmall,
-                        color = Team1CoralDark,
-                        modifier = Modifier.padding(horizontal = 12.dp, vertical = 6.dp),
-                    )
+                    Surface(
+                        shape = PillShape,
+                        color = Team1CoralSoft,
+                        border = BorderStroke(1.5.dp, Team1Coral.copy(alpha = 0.35f)),
+                    ) {
+                        Text(
+                            text = "JEU DE SOIRÉE · 3 MANCHES",
+                            style = MaterialTheme.typography.labelSmall,
+                            color = Team1CoralDark,
+                            modifier = Modifier.padding(horizontal = 12.dp, vertical = 6.dp),
+                        )
+                    }
+
+                    Surface(
+                        shape = CircleShape,
+                        color = SurfaceWhite,
+                        border = BorderStroke(1.5.dp, MaterialTheme.colorScheme.outline),
+                        shadowElevation = 2.dp,
+                    ) {
+                        IconButton(onClick = onToggleSound) {
+                            Icon(
+                                imageVector = if (soundEnabled) {
+                                    Icons.AutoMirrored.Rounded.VolumeUp
+                                } else {
+                                    Icons.AutoMirrored.Rounded.VolumeOff
+                                },
+                                contentDescription = if (soundEnabled) "Couper le son" else "Activer le son",
+                                tint = if (soundEnabled) DeepInk else MutedInk,
+                            )
+                        }
+                    }
                 }
 
-                Surface(
-                    shape = CircleShape,
-                    color = SurfaceWhite,
-                    border = BorderStroke(1.5.dp, MaterialTheme.colorScheme.outline),
-                    shadowElevation = 2.dp,
+                // Center hero
+                Column(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .weight(1f),
+                    horizontalAlignment = Alignment.CenterHorizontally,
+                    verticalArrangement = Arrangement.Center,
                 ) {
-                    IconButton(onClick = onToggleSound) {
-                        Icon(
-                            imageVector = if (soundEnabled) {
-                                Icons.AutoMirrored.Rounded.VolumeUp
-                            } else {
-                                Icons.AutoMirrored.Rounded.VolumeOff
-                            },
-                            contentDescription = if (soundEnabled) "Couper le son" else "Activer le son",
-                            tint = if (soundEnabled) DeepInk else MutedInk,
+                    PlayfulCardStack()
+
+                    Spacer(modifier = Modifier.height(24.dp))
+
+                    Text(
+                        text = stringResource(R.string.app_name),
+                        style = MaterialTheme.typography.displayLarge.copy(fontSize = 52.sp),
+                        color = DeepInk,
+                        textAlign = TextAlign.Center,
+                    )
+                    Spacer(modifier = Modifier.height(8.dp))
+                    Surface(
+                        shape = PillShape,
+                        color = SurfaceWhite,
+                        border = BorderStroke(1.5.dp, MaterialTheme.colorScheme.outline),
+                    ) {
+                        Text(
+                            text = "Décris  ·  Un mot  ·  Mime",
+                            style = MaterialTheme.typography.titleMedium,
+                            color = Team1Coral,
+                            modifier = Modifier.padding(horizontal = 20.dp, vertical = 8.dp),
                         )
                     }
                 }
-            }
 
-            // Center hero
-            Column(
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .align(Alignment.Center)
-                    .padding(bottom = 32.dp),
-                horizontalAlignment = Alignment.CenterHorizontally,
-            ) {
-                PlayfulCardStack()
-
-                Spacer(modifier = Modifier.height(28.dp))
-
-                Text(
-                    text = stringResource(R.string.app_name),
-                    style = MaterialTheme.typography.displayLarge.copy(fontSize = 52.sp),
-                    color = DeepInk,
-                    textAlign = TextAlign.Center,
-                )
-                Spacer(modifier = Modifier.height(8.dp))
-                Surface(
-                    shape = PillShape,
-                    color = SurfaceWhite,
-                    border = BorderStroke(1.5.dp, MaterialTheme.colorScheme.outline),
-                ) {
-                    Text(
-                        text = "Décris  ·  Un mot  ·  Mime",
-                        style = MaterialTheme.typography.titleMedium,
-                        color = Team1Coral,
-                        modifier = Modifier.padding(horizontal = 20.dp, vertical = 8.dp),
-                    )
-                }
-            }
-
-            // Bottom CTAs
-            Column(
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .align(Alignment.BottomCenter)
-                    .padding(bottom = 28.dp),
-                verticalArrangement = Arrangement.spacedBy(12.dp),
-            ) {
-                Button(
-                    onClick = onNewGameClick,
+                // Bottom CTAs
+                Column(
                     modifier = Modifier
                         .fillMaxWidth()
-                        .height(62.dp)
-                        .testTag("home_start_button"),
-                    shape = PillShape,
-                    colors = ButtonDefaults.buttonColors(
-                        containerColor = Team1Coral,
-                        contentColor = Color.White,
-                    ),
-                    border = BorderStroke(2.dp, Team1CoralDark),
-                    elevation = ButtonDefaults.buttonElevation(
-                        defaultElevation = 6.dp,
-                        pressedElevation = 2.dp,
-                    ),
-                    contentPadding = PaddingValues(horizontal = 24.dp),
+                        .padding(bottom = 24.dp),
+                    verticalArrangement = Arrangement.spacedBy(12.dp),
                 ) {
-                    Icon(
-                        imageVector = Icons.Rounded.PlayArrow,
-                        contentDescription = null,
-                        modifier = Modifier.size(28.dp),
-                    )
-                    Spacer(modifier = Modifier.width(8.dp))
-                    Text(
-                        text = "Nouvelle partie",
-                        style = MaterialTheme.typography.titleLarge,
-                    )
-                }
-
-                if (hasSavedMatch) {
-                    OutlinedButton(
-                        onClick = onResumeGameClick,
+                    Button(
+                        onClick = onNewGameClick,
                         modifier = Modifier
                             .fillMaxWidth()
-                            .height(54.dp),
+                            .height(62.dp)
+                            .testTag("home_start_button"),
                         shape = PillShape,
-                        border = BorderStroke(2.dp, Team2Teal),
+                        colors = ButtonDefaults.buttonColors(
+                            containerColor = Team1Coral,
+                            contentColor = Color.White,
+                        ),
+                        border = BorderStroke(2.dp, Team1CoralDark),
+                        elevation = ButtonDefaults.buttonElevation(
+                            defaultElevation = 6.dp,
+                            pressedElevation = 2.dp,
+                        ),
+                        contentPadding = PaddingValues(horizontal = 24.dp),
+                    ) {
+                        Icon(
+                            imageVector = Icons.Rounded.PlayArrow,
+                            contentDescription = null,
+                            modifier = Modifier.size(28.dp),
+                        )
+                        Spacer(modifier = Modifier.width(8.dp))
+                        Text(
+                            text = "Nouvelle partie",
+                            style = MaterialTheme.typography.titleLarge,
+                        )
+                    }
+
+                    if (hasSavedMatch) {
+                        OutlinedButton(
+                            onClick = onResumeGameClick,
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .height(54.dp),
+                            shape = PillShape,
+                            border = BorderStroke(2.dp, Team2Teal),
+                            colors = ButtonDefaults.outlinedButtonColors(
+                                containerColor = SurfaceWhite,
+                                contentColor = Team2TealDark,
+                            ),
+                        ) {
+                            Icon(
+                                imageVector = Icons.Rounded.Restore,
+                                contentDescription = null,
+                                modifier = Modifier.size(22.dp),
+                            )
+                            Spacer(modifier = Modifier.width(8.dp))
+                            Text(
+                                text = "Reprendre la partie",
+                                style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.ExtraBold),
+                            )
+                        }
+                    }
+
+                    OutlinedButton(
+                        onClick = { showRulesDialog = true },
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .height(52.dp)
+                            .testTag("home_rules_button"),
+                        shape = PillShape,
+                        border = BorderStroke(1.5.dp, SoftOutline),
                         colors = ButtonDefaults.outlinedButtonColors(
                             containerColor = SurfaceWhite,
-                            contentColor = Team2TealDark,
+                            contentColor = DeepInk,
                         ),
                     ) {
                         Icon(
-                            imageVector = Icons.Rounded.Restore,
+                            imageVector = Icons.AutoMirrored.Rounded.MenuBook,
                             contentDescription = null,
+                            tint = SunshineGoldDark,
                             modifier = Modifier.size(22.dp),
                         )
                         Spacer(modifier = Modifier.width(8.dp))
                         Text(
-                            text = "Reprendre la partie",
+                            text = "Règles du jeu",
                             style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.ExtraBold),
                         )
                     }
                 }
             }
         }
+    }
+
+    if (showRulesDialog) {
+        RulesDialog(onDismiss = { showRulesDialog = false })
     }
 }
 

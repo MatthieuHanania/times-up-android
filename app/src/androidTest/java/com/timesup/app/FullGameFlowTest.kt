@@ -134,6 +134,22 @@ class FullGameFlowTest {
         composeTestRule.onNodeWithTag("winner_replay_button").assertIsDisplayed()
     }
 
+    @Test
+    fun rulesDialogOpensFromHomeAndExplainsAllThreeRounds() {
+        waitForTag("home_rules_button")
+        composeTestRule.onNodeWithTag("home_rules_button").assertIsDisplayed().performClick()
+
+        waitForTag("rules_dialog")
+        composeTestRule.onNodeWithTag("rules_dialog").assertIsDisplayed()
+        composeTestRule.onNodeWithText("Manche 1 · Description libre").performScrollTo().assertIsDisplayed()
+        composeTestRule.onNodeWithText("Manche 2 · Un seul mot").performScrollTo().assertIsDisplayed()
+        composeTestRule.onNodeWithText("Manche 3 · Mime").performScrollTo().assertIsDisplayed()
+
+        composeTestRule.onNodeWithTag("rules_close_button").performClick()
+        composeTestRule.onNodeWithTag("rules_dialog").assertDoesNotExist()
+        composeTestRule.onNodeWithTag("home_start_button").assertIsDisplayed()
+    }
+
     private fun playRoundCards(
         cardsCount: Int,
         passFirst: Boolean,

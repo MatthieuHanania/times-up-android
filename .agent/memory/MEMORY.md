@@ -29,7 +29,7 @@
   - `data` (asset word bank + DataStore preferences/snapshot recovery)
   - `audio` (`SoundFeedbackManager` + `AndroidSoundFeedbackManager` `SoundPool`/haptics impl)
   - `di` (`AppContainer`)
-  - `ui` (`GameViewModel` + 7 stateless French Compose screens + 10 `@Preview`s)
+  - `ui` (`GameViewModel` + 7 stateless French Compose screens + `RulesDialog` + 11 `@Preview`s)
 
 ## Core Non-Negotiable Invariants
 

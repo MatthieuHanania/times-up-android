@@ -27,6 +27,10 @@
 - **Merged `minifiedDebug` Manifest:** ZERO `android.permission.INTERNET` — only `android.permission.VIBRATE` + `com.timesup.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION`.
 - **Live R8 Logcat (`--pid=<app_pid> *:E`):** ZERO app exceptions, ZERO `SerializationException`, ZERO `SecurityException`, ZERO `FATAL EXCEPTION`.
 
+## Post-v1.0.0 Updates
+
+- **`Règles du jeu` button & modal (`RulesDialog`):** Added `home_rules_button` on `HomeScreen` (refactored into an overlap-safe `Column` layout) opening `RulesDialog` (`rules_dialog` / `rules_close_button`), explaining turn mechanics and all 3 color-coded rounds (`Manche 1 · Description libre`, `Manche 2 · Un seul mot`, `Manche 3 · Mime`). Verified via Compose Preview (`HomeScreenPreview` + `RulesDialogPreview`), full Gradle gate (`testDebugUnitTest lintDebug assembleDebug assembleMinifiedDebug`), and `FullGameFlowTest` (**2/2 PASS** on `Medium_Phone_API_35`).
+
 ## Gotchas & Minor Follow-Up Ideas
 
 - **Headless emulator GPU snapshot quirk (Windows NVIDIA hosts):** If `Medium_Phone_API_35` restores an older NVIDIA GL snapshot while running headless under SwiftShader, `screencap` returns black frames (`glUniformMatrix3fv error 0x502`). Start cleanly with:
