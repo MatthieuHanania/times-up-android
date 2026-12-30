@@ -20,7 +20,7 @@ Winston Churchill
 John F. Kennedy
 Vercingétorix
 Christophe Colomb
-Le Pape François
+Pape François
 Donald Trump
 Vladimir Poutine
 Emmanuel Macron
@@ -58,14 +58,12 @@ Charles Aznavour
 Jacques Brel
 Serge Gainsbourg
 Claude François
-Jean-Jacques Goldman
 Mylène Farmer
 Céline Dion
 Stromae
 Angèle
 Aya Nakamura
 Orelsan
-Ninho
 Jul
 Soprano
 Bigflo et Oli
@@ -75,13 +73,8 @@ David Guetta
 DJ Snake
 Booba
 Kaaris
-Damso
-Nekfeu
 Renaud
 Florent Pagny
-Dalida
-Joe Dassin
-Vianney
 Louane
 Julien Doré
 
@@ -98,7 +91,6 @@ Beyoncé
 Rihanna
 Taylor Swift
 Lady Gaga
-Adele
 Britney Spears
 Shakira
 Billie Eilish
@@ -112,25 +104,17 @@ BTS
 PSY
 Ariana Grande
 Miley Cyrus
-Katy Perry
-Dua Lipa
 The Weeknd
-Jennifer Lopez
 Amy Winehouse
-Prince
 David Bowie
 
 # Cinéma, humour & réalisation
 Louis de Funès
-Gérard Depardieu
 Jean Reno
 Christian Clavier
 Jean Dujardin
 Omar Sy
-Marion Cotillard
-Pierre Niney
 Dany Boon
-Kad Merad
 Franck Dubosc
 Kev Adams
 Michaël Youn
@@ -138,70 +122,52 @@ Jamel Debbouze
 Gad Elmaleh
 Alain Chabat
 Jonathan Cohen
-Florence Foresti
 Coluche
-Artus
 Paul Mirabel
-Quentin Tarantino
 Steven Spielberg
 Charlie Chaplin
 Leonardo DiCaprio
-Brad Pitt
 Tom Cruise
 Johnny Depp
 Will Smith
-Morgan Freeman
 Ryan Gosling
-Robert Downey Jr.
-Scarlett Johansson
 Angelina Jolie
 Emma Watson
 Margot Robbie
 Marilyn Monroe
-Zendaya
 Keanu Reeves
 Arnold Schwarzenegger
-Sylvester Stallone
 Jackie Chan
 Bruce Lee
 Chuck Norris
 Dwayne Johnson
 Jean-Claude Van Damme
 Jim Carrey
-Rowan Atkinson
 
 # Sportifs & championnes
 Zinédine Zidane
 Kylian Mbappé
 Antoine Griezmann
 Karim Benzema
-Thierry Henry
-Olivier Giroud
-N'Golo Kanté
 Lionel Messi
 Cristiano Ronaldo
-Pelé
 Diego Maradona
 Neymar
 Zlatan Ibrahimović
 Teddy Riner
 Léon Marchand
-Laure Manaudou
 Michael Phelps
 Usain Bolt
 Simone Biles
-Tony Parker
 Victor Wembanyama
 Michael Jordan
 LeBron James
-Kobe Bryant
 Stephen Curry
 Roger Federer
 Rafael Nadal
 Novak Djokovic
 Serena Williams
 Lewis Hamilton
-Max Verstappen
 Antoine Dupont
 Sébastien Chabal
 Mohamed Ali
@@ -210,27 +176,17 @@ Conor McGregor
 Tiger Woods
 
 # Gastronomie, TV, mode & web
-Cyril Lignac
 Philippe Etchebest
-Gordon Ramsay
-Nikos Aliagas
 Denis Brogniart
-Nagui
-Stéphane Plaza
 Cyril Hanouna
 Cristina Córdula
 Fred et Jamy
-Coco Chanel
 Karl Lagerfeld
 Squeezie
 Cyprien
 Tibo InShape
 Léna Situations
 Inoxtag
-Michou
-Mister V
 McFly et Carlito
-Amixem
 HugoDécrypte
 Joueur du Grenier
-Gotaga

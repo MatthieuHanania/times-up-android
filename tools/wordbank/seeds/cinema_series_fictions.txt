@@ -9,12 +9,9 @@ Les Visiteurs
 Intouchables
 Bienvenue chez les Ch'tis
 Amélie Poulain
-Le Père Noël est une ordure
 La Cité de la peur
 OSS 117
-Taxi
 Le Cinquième Élément
-Léon
 La Haine
 Les Choristes
 Le Gendarme de Saint-Tropez
@@ -45,7 +42,6 @@ Fight Club
 Forrest Gump
 Inception
 Interstellar
-The Dark Knight
 Gladiator
 Le Parrain
 Scarface
@@ -56,7 +52,6 @@ Alien
 Terminator
 Rocky
 Rambo
-Piège de cristal
 James Bond
 Mission Impossible
 Fast and Furious
@@ -67,7 +62,6 @@ Inglourious Basterds
 La Ligne verte
 Shutter Island
 Le Loup de Wall Street
-Dune
 Oppenheimer
 Barbie
 La La Land
@@ -126,7 +120,6 @@ Vaiana
 Encanto
 Zootopie
 Vice-Versa
-Coco
 Ratatouille
 Toy Story
 Monstres et Cie
@@ -173,7 +166,6 @@ The Walking Dead
 Prison Break
 Peaky Blinders
 Vikings
-Sherlock
 Black Mirror
 The Last of Us
 The Boys
@@ -182,8 +174,6 @@ Narcos
 Grey's Anatomy
 Les Experts
 Mercredi
-Lupin
-Bref
 Kaamelott
 Scènes de ménages
 La Flamme
@@ -202,15 +192,12 @@ Desperate Housewives
 Dr House
 Columbo
 Lucifer
-Lost
 Dexter
 The Big Bang Theory
 Modern Family
 Emily in Paris
 Dix pour cent
-HPI
 Plus belle la vie
-Camping Paradis
 
 # Manga, anime & dessins animés jeunesse
 Dragon Ball Z
@@ -222,7 +209,6 @@ Demon Slayer
 Jujutsu Kaisen
 My Hero Academia
 One Punch Man
-Les Chevaliers du Zodiaque
 Olive et Tom
 Pokémon
 Yu-Gi-Oh!
@@ -260,7 +246,6 @@ Dark Vador
 Chewbacca
 Yoda
 R2-D2
-Bébé Yoda
 Hermione Granger
 Voldemort
 Dobby
@@ -298,14 +283,12 @@ Mufasa
 Scar
 Timon et Pumbaa
 Elsa
-Olaf
 Cruella d'Enfer
 Maléfique
 Capitaine Crochet
 Fée Clochette
 Woody
 Buzz l'Éclair
-Flash McQueen
 Sulli
 Le Petit Chaperon rouge
 Le Grand Méchant Loup
@@ -326,11 +309,11 @@ Garfield
 Popeye
 Babar
 Ghostface
+Mr. Bean
 Pikachu
 Ronflex
 Dracaufeu
 Son Goku
-Vegeta
 Monkey D. Luffy
 Sauron
 La Famille Addams
@@ -345,14 +328,12 @@ Minecraft
 Fortnite
 Among Us
 League of Legends
-Call of Duty
 FIFA
 Mario Kart
 Animal Crossing
 Grand Theft Auto
 Candy Crush
 Clash Royale
-Pokémon Go
 Just Dance
 Les Sims
 Roblox

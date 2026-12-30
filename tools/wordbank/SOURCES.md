@@ -18,13 +18,13 @@ only) from **original curated French seed packs** committed directly under
 
 | File | Category | Unique Kept Entries |
 | --- | --- | ---: |
-| `metiers_actions_sports.txt` | Professions, sports, board games, hobbies & concrete mimeable everyday actions | 471 |
-| `objets_quotidien.txt` | Concrete everyday objects: kitchen, bathroom, house/furniture, clothing/accessories, tools, tech/office, toys, camping & sports gear | 387 |
-| `lieux_nourriture_culture.txt` | French & world landmarks, cities/countries/places, dishes, desserts, fruits/veggies, drinks, instruments, music styles, vehicles & holidays | 367 |
-| `cinema_series_fictions.txt` | Movies, TV series, Disney/Pixar/DreamWorks, anime/manga, comics/BD, superheroes, video games, fairy tales & fictional characters | 350 |
-| `animaux_nature.txt` | Mammals, birds, sea life, reptiles, insects, dinosaurs, mythical creatures, trees, flowers, plants, landscapes, weather & space | 237 |
-| `personnalites.txt` | Iconic historical figures, artists, musicians, actors, directors, athletes, scientists, writers, TV & web icons | 220 |
-| **Total** | **Deduplicated (case-, accent- & ligature-insensitive)** | **2,032** |
+| `metiers_actions_sports.txt` | Professions, sports, board games, hobbies & concrete mimeable everyday actions | 460 |
+| `objets_quotidien.txt` | Concrete everyday objects: kitchen, bathroom, house/furniture, clothing/accessories, tools, tech/office, toys, camping & sports gear | 380 |
+| `lieux_nourriture_culture.txt` | French & world landmarks, cities/countries/places, dishes, desserts, fruits/veggies, drinks, instruments, music styles, vehicles & holidays | 355 |
+| `cinema_series_fictions.txt` | Movies, TV series, Disney/Pixar/DreamWorks, anime/manga, comics/BD, superheroes, video games, fairy tales & fictional characters | 331 |
+| `animaux_nature.txt` | Mammals, birds, sea life, reptiles, insects, dinosaurs, mythical creatures, trees, flowers, plants, landscapes, weather & space | 231 |
+| `personnalites.txt` | Iconic historical figures, artists, musicians, actors, directors, athletes, scientists, writers, TV & web icons | 176 |
+| **Total** | **Deduplicated (case-, accent- & ligature-insensitive)** | **1,933** |
 
 ## Quality & Determinism Rules
 
@@ -38,7 +38,7 @@ only) from **original curated French seed packs** committed directly under
   safe-phrase allowlist for harmless French terms `"chili con carne"` and
   `"pique-nique"`), and no abstract bureaucratic terms.
 - Deterministic sort by `(normalized_key, display_text)` with sequential IDs
-  `w_0001`..`w_2032`.
+  `w_0001`..`w_1933`.
 - Curated specifically for ~26-year-old French party-game players (9/12 instant
   recognition + Round 3 mimeability; zero FR/EN duplicates or cut-off phrases).
 
@@ -49,4 +49,4 @@ python tools/wordbank/build_wordbank.py --verify
 ```
 
 Re-running `build_wordbank.py` produces a byte-for-byte identical JSON file
-(verified SHA-256: `28f0e16ecbd288ef9551d81c5216d56f624e7030342cbe5135e4d63d084c7da6`).
+(verified SHA-256: `18020faecbda3621822a73e1bf96447d94e8e3adc215d9d25fe4fed32e8d3fa9`).

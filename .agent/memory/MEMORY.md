@@ -18,7 +18,7 @@
 - **AGP / Kotlin:** `8.8.2` / `2.1.20` (`compileSdk = 35`, `targetSdk = 35`, `minSdk = 26`, JDK 21)
 - **Key libs:** Compose BOM `2025.04.01`, `core-ktx` `1.15.0`, `activity-compose` `1.10.1`, `lifecycle` `2.8.7`, `navigation-compose` `2.8.9`, `datastore-preferences` `1.1.4`, `kotlinx-serialization-json` `1.8.0`, `kotlinx-coroutines` `1.10.1`, `material-icons-extended`
 - **Build types:** `debug` (17.90 MB), `minifiedDebug` (R8 + resource shrinking, debug-signed, 1.44 MB), `release` (optional gitignored `keystore.properties`)
-- **Word bank:** `app/src/main/assets/words_fr.json` — **2,032** unique curated French cards (MIT, original seed packs under `tools/wordbank/seeds/`, tightened for ~26yo FR players & Round 3 mimeability, ligature-folded sort/dedup, deterministic SHA-256 `28f0e16ecbd288ef9551d81c5216d56f624e7030342cbe5135e4d63d084c7da6`)
+- **Word bank:** `app/src/main/assets/words_fr.json` — **1,933** unique curated French cards (MIT, original seed packs under `tools/wordbank/seeds/`, tightened & auditor-polished for ~26yo FR players & Round 3 mimeability, ligature-folded sort/dedup, deterministic SHA-256 `18020faecbda3621822a73e1bf96447d94e8e3adc215d9d25fe4fed32e8d3fa9`)
 - **Audio SFX:** 6 synthesized CC0 WAV files in `app/src/main/res/raw/sfx_*.wav` generated via `tools/audio/generate_sfx.py` (`guessed`, `passed`, `tick`, `buzzer`, `round_win`, `victory`)
 
 ## Architecture Snapshot

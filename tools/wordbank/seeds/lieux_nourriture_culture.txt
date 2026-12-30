@@ -6,7 +6,6 @@ Tour Eiffel
 Arc de Triomphe
 Musée du Louvre
 Notre-Dame de Paris
-Sacré-Cœur
 Château de Versailles
 Mont-Saint-Michel
 Mont Blanc
@@ -18,7 +17,6 @@ Futuroscope
 Stade de France
 Roland-Garros
 Moulin Rouge
-Champs-Élysées
 Statue de la Liberté
 Times Square
 Golden Gate Bridge
@@ -106,7 +104,6 @@ Restaurant
 Pizzeria
 Kebab
 Boîte de nuit
-Banque
 Prison
 Château fort
 Église
@@ -139,11 +136,9 @@ Crème brûlée
 Mousse au chocolat
 Tiramisu
 Cheesecake
-Brownie
 Cookie
 Donut
 Gaufre
-Crêpe
 Pancake
 Churro
 Barbe à papa
@@ -154,7 +149,6 @@ Réglisse
 Nutella
 Miel
 Camembert
-Roquefort
 Raclette
 Fondue savoyarde
 Tartiflette
@@ -231,8 +225,7 @@ Mayonnaise
 
 # Boissons
 Limonade
-Cola
-Smoothie
+Coca-Cola
 Milk-shake
 Thé
 Café
@@ -244,7 +237,6 @@ Mojito
 Piña colada
 Spritz
 Vin chaud
-Cocktail
 
 # Instruments & genres musicaux
 Piano
@@ -262,7 +254,6 @@ Clarinette
 Saxophone
 Trompette
 Trombone
-Tuba
 Cornemuse
 Harmonica
 Batterie
@@ -275,11 +266,9 @@ Triangle
 Cymbales
 Gong
 Xylophone
-Platine DJ
 Rock'n'roll
 Jazz
 Reggae
-Rap
 Disco
 Techno
 K-pop
@@ -312,7 +301,6 @@ Motoneige
 Tracteur
 Pelleteuse
 Bulldozer
-Grue
 Rouleau compresseur
 Chasse-neige
 Dépanneuse

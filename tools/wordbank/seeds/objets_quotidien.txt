@@ -54,7 +54,6 @@ Nappe
 Salière
 Poivrière
 Bocal
-Tupperware
 Papier aluminium
 Glacière
 Plateau
@@ -116,11 +115,9 @@ Masque de nuit
 # Maison, mobilier & jardin
 Canapé
 Fauteuil
-Pouf
 Chaise
 Tabouret
 Banc
-Table basse
 Bureau
 Commode
 Armoire
@@ -251,7 +248,6 @@ Perruque
 Nez de clown
 Cape
 Masque de plongée
-Tuba de plongée
 Bouée
 Brassards
 
@@ -259,7 +255,6 @@ Brassards
 Marteau
 Tournevis
 Clé anglaise
-Scie
 Tronçonneuse
 Perceuse
 Mètre ruban
@@ -300,7 +295,6 @@ Casque de réalité virtuelle
 Imprimante
 Clé USB
 Chargeur
-Batterie externe
 Appareil photo
 Trépied
 Drone
@@ -330,7 +324,6 @@ Règle
 Compas
 Trousse scolaire
 Cahier
-Post-it
 Agenda
 Calendrier
 Dictionnaire

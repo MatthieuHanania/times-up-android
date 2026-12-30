@@ -64,7 +64,6 @@ Barista
 Maçon
 Plombier
 Électricien
-Peintre en bâtiment
 Serrurier
 Mécanicien
 Garagiste
@@ -119,7 +118,6 @@ Gondolier
 Guide touristique
 Prêtre
 Moine
-Religieuse
 Voyante
 La Faucheuse
 
@@ -173,8 +171,6 @@ Escalade
 Alpinisme
 Randonnée
 Cyclisme
-VTT
-BMX
 Ski alpin
 Saut à ski
 Patinage artistique
@@ -191,7 +187,6 @@ MMA
 Escrime
 Tir à l'arc
 Équitation
-Polo
 Rodéo
 Haltérophilie
 CrossFit
@@ -209,14 +204,12 @@ Flamenco
 Capoeira
 Cheerleading
 Parkour
-Ultimate frisbee
 Balle au prisonnier
 Tir à la corde
 Course en sac
 Parachutisme
 Parapente
 Saut à l'élastique
-Formule 1
 Rallye
 MotoGP
 Karting
@@ -225,7 +218,6 @@ Poker
 Scrabble
 Monopoly
 Uno
-Cluedo
 Trivial Pursuit
 Time's Up
 Pictionary
@@ -245,7 +237,6 @@ Escape game
 Faire du vélo
 Faire du skate
 Faire du ski
-Faire du surf
 Faire du patin à glace
 Faire du cheval
 Faire de la moto
@@ -280,12 +271,11 @@ Faire du hula hoop
 Sauter à la corde
 Tirer un penalty
 Marquer un panier
-Servir au tennis
 Faire un strike
 Taper dans une piñata
 Gonfler un ballon
 Éclater un ballon
-Jongler avec des œufs
+Jongler
 Marcher sur un fil
 Sortir un lapin du chapeau
 Faire un tour de magie
@@ -374,7 +364,7 @@ Donner le biberon
 Promener son chien
 Ramasser une crotte
 Caresser un chat
-Donner à manger aux canards
+Nourrir les canards
 Traire une vache
 Tondre un mouton
 Monter une tente
@@ -415,7 +405,6 @@ Jouer de la flûte
 Jouer du triangle
 Diriger un orchestre
 Chanter sous la douche
-Chanter faux
 Faire du play-back
 Faire du stop
 Faire un créneau
