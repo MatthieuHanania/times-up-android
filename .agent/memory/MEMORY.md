@@ -2,23 +2,24 @@
 
 - **Project:** *Time's Up!* Android App (French single-phone pass-and-play party game)
 - **Repository:** `https://github.com/MatthieuHanania/times-up-android` (Public, MIT License)
-- **Current Milestone:** Milestones 0, 1, 2, 3 & 4 complete (`[x]`); **Milestone 5 (Tasks 7 & 8: Audio/Haptics, R8 & E2E Walkthrough)** is NEXT.
+- **Status:** **v1.0.0 COMPLETE** — Milestones 0–5 ALL `[x]`, R8 `minifiedDebug` verified live on `emulator-5554`, `FullGameFlowTest` passing.
 
 ## Local Environment
 
 - **OS:** Windows (PowerShell 5.1)
 - **Android SDK:** `C:\Users\Matthieu\AppData\Local\Android\Sdk` (API 35, `build-tools 35.0.0` / `35.0.1`)
-- **AVD:** `Medium_Phone_API_35`
+- **AVD:** `Medium_Phone_API_35` (note: launch headless with `-no-snapshot-load -gpu swiftshader_indirect` on NVIDIA hosts to avoid stale GL snapshot black frames)
 - **JDK:** Java 21 LTS (`21.0.2`)
-- **Android CLI:** `C:\Users\Matthieu\AppData\AndroidCLI` (see `SESSION_HANDOFF.md` for exact version & installed skills)
+- **Android CLI:** `C:\Users\Matthieu\AppData\AndroidCLI` (`1.1.17205650`)
 
 ## Toolchain Snapshot
 
 - **Gradle:** `8.11.1` (SHA-256 pinned in `gradle-wrapper.properties`, `gradlew` mode `100755`)
 - **AGP / Kotlin:** `8.8.2` / `2.1.20` (`compileSdk = 35`, `targetSdk = 35`, `minSdk = 26`, JDK 21)
 - **Key libs:** Compose BOM `2025.04.01`, `core-ktx` `1.15.0`, `activity-compose` `1.10.1`, `lifecycle` `2.8.7`, `navigation-compose` `2.8.9`, `datastore-preferences` `1.1.4`, `kotlinx-serialization-json` `1.8.0`, `kotlinx-coroutines` `1.10.1`, `material-icons-extended`
-- **Build types:** `debug`, `minifiedDebug` (R8 + resource shrinking, debug-signed), `release` (optional gitignored `keystore.properties`)
+- **Build types:** `debug` (17.90 MB), `minifiedDebug` (R8 + resource shrinking, debug-signed, 1.44 MB), `release` (optional gitignored `keystore.properties`)
 - **Word bank:** `app/src/main/assets/words_fr.json` — **5,176** unique curated French cards (MIT, original seed packs under `tools/wordbank/seeds/`, ligature-folded sort/dedup, deterministic SHA-256 `b7bf78b4192929dc5e18adcb615a76c7ce0cfd284fcd7d348891dc19ed5b2cc0`)
+- **Audio SFX:** 6 synthesized CC0 WAV files in `app/src/main/res/raw/sfx_*.wav` generated via `tools/audio/generate_sfx.py` (`guessed`, `passed`, `tick`, `buzzer`, `round_win`, `victory`)
 
 ## Architecture Snapshot
 
@@ -26,14 +27,14 @@
 - Strict package Clean Architecture:
   - `domain` (pure Kotlin, ZERO `android.*` imports)
   - `data` (asset word bank + DataStore preferences/snapshot recovery)
-  - `audio` (`SoundFeedbackManager` + `SoundPool` impl)
+  - `audio` (`SoundFeedbackManager` + `AndroidSoundFeedbackManager` `SoundPool`/haptics impl)
   - `di` (`AppContainer`)
-  - `ui` (`GameViewModel` + 7 stateless French Compose screens + `@Preview`s)
+  - `ui` (`GameViewModel` + 7 stateless French Compose screens + 10 `@Preview`s)
 
 ## Core Non-Negotiable Invariants
 
 1. `minSdk = 26`, `compileSdk = 35`, `targetSdk = 35`, JDK 21, `portrait` orientation locked.
-2. Zero `android.permission.INTERNET` in `AndroidManifest.xml` (100% offline).
+2. Zero `android.permission.INTERNET` in `AndroidManifest.xml` (only `VIBRATE` + AndroidX signature permission; 100% offline).
 3. All user-facing strings, accessibility labels, and card words are **French**; code, comments, docs, and memory are **English**.
 4. Zero `android.*` imports in `com.timesup.app.domain`.
 5. Swipe card `translationX`, `rotationZ`, and stamp alpha read `Animatable.value` strictly inside `Modifier.graphicsLayer { ... }`.

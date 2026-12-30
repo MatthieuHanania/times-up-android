@@ -1,42 +1,43 @@
-# SESSION_HANDOFF.md — Milestone 4 -> Milestone 5
+# SESSION_HANDOFF.md — v1.0.0 Complete (Milestones 0–5 Shipped)
 
 - **Date:** 2026-12-30
-- **Completed Milestone:** Milestone 4 — Playful Compose UI & Swipe Physics (Task 6)
+- **Status:** **v1.0.0 COMPLETE** (Milestones 0, 1, 2, 3, 4 & 5 ALL `[x]`)
 - **Repository:** `https://github.com/MatthieuHanania/times-up-android` (`main` branch, Public, MIT License)
 
-## What Shipped in Milestone 4
+## What Shipped in v1.0.0 (Including Milestone 5)
 
-1. **Playful Party Theme (`ui/theme/`):**
-   - `Color.kt`, `Type.kt`, `Shape.kt`, `Theme.kt`: warm cream canvas (`#FFF8F0`), crisp white cards (`#FFFFFF`), deep indigo ink (`#1F1D36`), Coral (`#FF5A36`) Team 1 vs Electric Teal (`#00A896`) Team 2, Sunshine Gold (`#FFB703`) highlights, Emerald guessed (`#16A34A`), Amber pass (`#F59E0B`), urgent rose timer (`#E11D48`), bold rounded display type with tabular numerals (`tnum`), and pill/24–28dp card shapes.
-2. **Reusable Components (`ui/components/`):**
-   - `SwipeableWordCard.kt`: physics drag card using `Animatable(0f)` + `detectDragGestures` + velocity fling check, ~180ms exit animation with anti-double-swipe lock (`SwipeGestureLock`), deck depth silhouettes, auto-scaling word text (`36.sp` -> `22.sp`), single-card bounce feedback with `"Dernière carte de la manche !"`, and **zero reads of `offsetX.value` during composition** (strictly inside `Modifier.graphicsLayer { ... }` and pointer gesture lambdas).
-   - `ScoreHeader.kt`, `CountdownTimer.kt` (urgent red pulse at `<= 5 s`), `RoundButtonCard.kt` (active / locked / completed + `RoundDisplayMeta` French labels), `ConfettiOverlay.kt` (smooth looping `Canvas` confetti).
-3. **All 7 Stateless French Screens + 10 `@Preview`s (`ui/screens/`):**
-   - `HomeScreen` (`HomeScreenPreview`) — tilted card stack, sound toggle, conditional resume CTA, `home_start_button`.
-   - `SetupScreen` (`SetupScreenPreview`) — word count presets `20/30/40/60` + `-`/`+` stepper (`10..100` step 5), team names clamped to 20 chars, duration chips `30/45/60 s`, IME-safe scroll, `setup_word_count_minus`, `setup_word_count_plus`, `setup_word_count_20..60`, `setup_start_button`.
-   - `RoundHubScreen` (`RoundHubScreenPreview`, `RoundHubScreenRound2Preview`) — quit confirmation dialog, sound toggle, cumulative scoreboard, 3 vertical `RoundButtonCard`s (`round_button_1..3`).
-   - `TurnHandoffScreen` (`TurnHandoffScreenPreview`) — vibrant team banner with hidden card-back motif, never exposes any word, previous turn summary pill, `handoff_start_button`.
-   - `TurnPlayScreen` (`TurnPlayScreenPreview`, `TurnPlayScreenPausedPreview`) — `BackHandler` + `LifecycleEventEffect(ON_PAUSE)` auto-pause, replaces active word card with blank placeholder when paused, touch-blocking `pause_overlay`, bottom `Passer`/`Trouvé` buttons triggering the same animated swipe exit.
-   - `RoundSummaryScreen` (`RoundSummaryScreenPreview`) — round points + updated totals + next round teaser + `summary_continue_button`.
-   - `WinnerScreen` (`WinnerScreenPreview`, `WinnerScreenTiePreview`) — confetti overlay, trophy/tie banner (`winner_banner`), round-by-round breakdown table, `winner_replay_button`.
-4. **Navigation & Entry:**
-   - `TimesUpNavHost.kt` drives all 7 `AppScreen` values from `GameViewModel.uiState` via `collectAsStateWithLifecycle()` and `AnimatedContent`.
-   - `MainActivity.kt` enables edge-to-edge and wires `app.container.gameViewModelFactory()`.
-5. **Cleanup:**
-   - Migrated `VolumeUp`/`VolumeOff` to `Icons.AutoMirrored.Rounded.*` (0 Kotlin compiler warnings) and removed 2 unused placeholder strings from `strings.xml` (Lint returned to 34 baseline warnings, 0 errors).
+- **Pure Kotlin Game Engine (`domain/`):** Zero `android.*` imports; deterministic 3-round state machine (`Description libre`, `Un seul mot`, `Mime`), unlimited swipe-left passing with single-card bounce, trailing-team-starts rule (opponent of last-turn team on ties), unseen-first `WordSelector`.
+- **Offline French Word Bank (`assets/words_fr.json`):** **5,176** unique curated French cards (MIT, original seed packs in `tools/wordbank/seeds/`, ligature-folded dedup/sorting, deterministic SHA-256 `b7bf78b4192929dc5e18adcb615a76c7ce0cfd284fcd7d348891dc19ed5b2cc0`).
+- **Persistence (`data/`):** `GamePreferencesRepository` via Jetpack DataStore Preferences (`times_up_prefs`) with JSON match snapshot recovery and corrupt-snapshot auto-clear.
+- **Playful French Compose UI (`ui/`):** Custom Material 3 `TimesUpTheme`, `SwipeableWordCard` (`Animatable` strictly read inside `Modifier.graphicsLayer { ... }`), reusable components (`ScoreHeader`, `CountdownTimer`, `RoundButtonCard`, `ConfettiOverlay`), 7 stateless screens + 10 `@Preview`s, edge-to-edge `WindowInsets.safeDrawing`.
+- **Audio, Haptics & R8 (Task 7):** 6 synthesized CC0 WAV SFX in `app/src/main/res/raw/sfx_*.wav` (`tools/audio/generate_sfx.py`), `AndroidSoundFeedbackManager` (`SoundPool` + `Vibrator`/`VibratorManager` using `android.permission.VIBRATE`), tightened `proguard-rules.pro` serialization keep rules, `SfxAssetsIntegrityTest`.
+- **E2E Instrumented Test & Live R8 Emulator Walkthrough (Task 8):**
+  - `app/src/androidTest/java/com/timesup/app/FullGameFlowTest.kt`: Clears DataStore via `RuleChain`, drives full 3-round / 10-card match (`Home` -> `Setup` -> `RoundHub` locks -> `TurnHandoff` hidden word -> `TurnPlay` pause/resume/pass/10 guesses -> `RoundSummary` -> M2 -> M3 -> `Winner`).
+  - Live R8 `minifiedDebug` walkthrough executed on `emulator-5554` (`Medium_Phone_API_35`) with real touch swipes left (pass) and right (guess), pause/resume, trailing-team rule (Équipe 2 started M2 after trailing 10–0, tie 10–10 after M2, Équipe 1 started M3 -> won 20–10), and all 9 screenshots visually inspected.
 
-## Verification State
+## Verification Snapshot (Verified 2026-12-30)
 
-- Static audit: ALL `offsetX.value` reads in `SwipeableWordCard.kt` strictly inside `Modifier.graphicsLayer { ... }` or `pointerInput` gesture callbacks; ALL 7 screens use `contentWindowInsets = WindowInsets.safeDrawing` once (zero `.safeDrawingPadding()` / `.imePadding()` chains); ALL required `testTag`s verified.
-- `.\gradlew.bat testDebugUnitTest lintDebug assembleDebug assembleMinifiedDebug` -> `BUILD SUCCESSFUL` (**0 Kotlin warnings**, **27/27 unit tests pass**, **0 Lint errors**, both debug & R8 `minifiedDebug` APKs built).
-- Committed & pushed to `origin/main` (Milestone 4 complete).
+- **JVM Unit Tests (`.\gradlew.bat testDebugUnitTest`):** **28/28 PASS** (`0` failures, `0` errors, `0` skipped)
+  - `SfxAssetsIntegrityTest` (1), `GamePreferencesSnapshotTest` (3), `WordBankIntegrityTest` (3), `GameEngineTest` (10), `WordSelectorTest` (3), `GameViewModelTest` (8)
+- **Instrumented UI Test (`.\gradlew.bat connectedDebugAndroidTest`):** **1/1 PASS** (`FullGameFlowTest` on `Medium_Phone_API_35`)
+- **Lint (`lintDebug`):** **0 errors, 0 fatal**, 34 baseline warnings
+- **APKs (`assembleDebug`, `assembleMinifiedDebug`):**
+  - `app/build/outputs/apk/debug/app-debug.apk` — **17.90 MB** (`18,773,417` bytes)
+  - `app/build/outputs/apk/minifiedDebug/app-minifiedDebug.apk` — **1.44 MB** (`1,511,471` bytes, R8 + resource shrinking, 92% smaller)
+- **Merged `minifiedDebug` Manifest:** ZERO `android.permission.INTERNET` — only `android.permission.VIBRATE` + `com.timesup.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION`.
+- **Live R8 Logcat (`--pid=<app_pid> *:E`):** ZERO app exceptions, ZERO `SerializationException`, ZERO `SecurityException`, ZERO `FATAL EXCEPTION`.
 
-## Gotchas & Notes
+## Gotchas & Minor Follow-Up Ideas
 
-- `TurnPlayScreen` launches `swipeTrigger` animations inside `scope.launch` gated by `!gestureLock.isAnimatingOut` so rapid double-taps on bottom buttons never cancel an in-flight card exit animation.
-- Previews have not yet been visually rendered in this subagent run — coordinator can render all 10 `@Preview` FQNs in Android Compose Preview (listed in `.superpowers/sdd/times-up/task-6-report.md`).
+- **Headless emulator GPU snapshot quirk (Windows NVIDIA hosts):** If `Medium_Phone_API_35` restores an older NVIDIA GL snapshot while running headless under SwiftShader, `screencap` returns black frames (`glUniformMatrix3fv error 0x502`). Start cleanly with:
+  `emulator.exe -avd Medium_Phone_API_35 -no-window -no-snapshot-load -no-boot-anim -gpu swiftshader_indirect`
+- **Minor UI polish candidate for v1.1:** On `SetupScreen`, while `isLoading == true` (`C'est parti !` tapped), the disabled button container switches to M3 gray with a Coral border and white spinner; using a Coral `disabledContainerColor` when loading will look even cleaner.
 
-## Exact Next Step
+## How to Open & Continue on Another Computer
 
-Execute **Task 7 (Milestone 5a — Audio, Haptics & R8 Rules)** from `docs/superpowers/plans/2026-12-30-times-up-implementation.md`:
-- Generate CC0 WAV SFX (`tools/audio/generate_sfx.py`), implement `AndroidSoundFeedbackManager` (`SoundPool` + haptics), wire it into `AppContainer`, add ProGuard/R8 keep rules if needed, and verify `assembleMinifiedDebug`.
+1. Clone & enter repo: `git clone https://github.com/MatthieuHanania/times-up-android.git && cd times-up-android`
+2. Ensure **JDK 21** + **Android SDK API 35** (`local.properties` or `ANDROID_HOME`).
+3. Verify everything: `.\gradlew.bat testDebugUnitTest lintDebug assembleDebug assembleMinifiedDebug`
+4. Optional word bank check: `python tools/wordbank/build_wordbank.py --verify`
+5. Run on device/emulator: `.\gradlew.bat installMinifiedDebug` (or open in Android Studio / Android Device Hub -> Mirror).
+6. For future features (e.g., v1.1 custom card packs, team avatars, dark mode, or Play Store release signing via gitignored `keystore.properties`), read `AGENTS.md`, `MEMORY.md`, and `ARCHITECTURE.md` first.
