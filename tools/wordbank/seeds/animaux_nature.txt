@@ -5,9 +5,9 @@
 Lion
 Tigre
 Panthère noire
-Loup
+# Loup removed (keep Loup-garou)
 Ours
-Ours polaire
+# Ours polaire removed (keep Ours)
 Panda géant
 Koala
 Kangourou
@@ -34,7 +34,7 @@ Paresseux
 Hérisson
 Taupe
 Chauve-souris
-Souris
+# Souris removed (keep Chauve-souris & La Petite Souris)
 Lapin
 Raton laveur
 Chien
@@ -123,7 +123,7 @@ Diable
 Sapin
 Palmier
 Cactus
-Rose
+Offrir une rose
 Tournesol
 Plante carnivore
 Champignon
@@ -147,9 +147,9 @@ Tremblement de terre
 # Soleil removed (covered by Brûler au soleil)
 Lune
 Étoile filante
-Trou noir
+# Trou noir removed (weak silent mime)
 Saturne
-Geyser
+# Geyser removed (too slow in 10s)
 Sables mouvants
 Plume
 Coquillage

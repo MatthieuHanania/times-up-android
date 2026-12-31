@@ -18,13 +18,13 @@ only) from **original curated French seed packs** committed directly under
 
 | File | Category | Unique Kept Entries |
 | --- | --- | ---: |
-| `metiers_actions_sports.txt` | Professions, sports, board games, hobbies & concrete mimeable everyday actions | 363 |
-| `objets_quotidien.txt` | Mime-first everyday objects (verbified actions + unmistakable concrete nouns): kitchen, bathroom, house/garden, clothing/accessories, tools, tech/office, toys & sports gear | 240 |
+| `metiers_actions_sports.txt` | Professions, sports, board games, hobbies & concrete mimeable everyday actions | 359 |
+| `objets_quotidien.txt` | Mime-first everyday objects (verbified actions + unmistakable concrete nouns): kitchen, bathroom, house/garden, clothing/accessories, tools, tech/office, toys & sports gear | 235 |
 | `cinema_series_fictions.txt` | Movies, TV series, Disney/Pixar/DreamWorks, anime/manga, comics/BD, superheroes, video games, fairy tales & fictional characters passing the 10-second silent mime test | 169 |
-| `lieux_nourriture_culture.txt` | Mega-visual landmarks, countries/places, verbified foods/drinks & distinct nouns, instruments, music styles, vehicles & holidays | 157 |
-| `animaux_nature.txt` | Distinct mammals, birds, sea life, reptiles, insects, dinosaurs, mythical creatures, plants, landscapes, weather & space (look-alike groups collapsed) | 129 |
-| `personnalites.txt` | Iconic historical figures, artists, musicians, actors, athletes, scientists & TV/web icons with instant signature gestures/poses | 95 |
-| **Total** | **Deduplicated (case-, accent- & ligature-insensitive)** | **1,153** |
+| `lieux_nourriture_culture.txt` | Mega-visual landmarks, countries/places, verbified foods/drinks & distinct nouns, instruments, music styles, vehicles & holidays | 148 |
+| `animaux_nature.txt` | Distinct mammals, birds, sea life, reptiles, insects, dinosaurs, mythical creatures, plants, landscapes, weather & space (look-alike groups collapsed) | 124 |
+| `personnalites.txt` | Iconic historical figures, artists, musicians, actors, athletes, scientists & TV/web icons with instant signature gestures/poses | 86 |
+| **Total** | **Deduplicated (case-, accent- & ligature-insensitive)** | **1,121** |
 
 ## Quality & Determinism Rules
 
@@ -38,7 +38,7 @@ only) from **original curated French seed packs** committed directly under
   safe-phrase allowlist for harmless French terms `"chili con carne"` and
   `"pique-nique"`), and no abstract bureaucratic terms.
 - Deterministic sort by `(normalized_key, display_text)` with sequential IDs
-  `w_0001`..`w_1153`.
+  `w_0001`..`w_1121`.
 - Curated with a **mime-first overhaul** for ~26-year-old French party-game
   players (verbified everyday objects/foods, look-alike species/dishes/jobs
   collapsed, zero cross-file `noun` vs `verb + noun` collisions, 10-second
@@ -51,4 +51,4 @@ python tools/wordbank/build_wordbank.py --verify
 ```
 
 Re-running `build_wordbank.py` produces a byte-for-byte identical JSON file
-(verified SHA-256: `8cbb755e203710df51f64549294571c66aae216a4a82b67e37a765594079e5a6`).
+(verified SHA-256: `30f907ee6def39dc3cedcf5fc577acff36d27fb8f2773703721d469699cef178`).

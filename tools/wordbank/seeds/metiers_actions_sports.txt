@@ -16,7 +16,7 @@ Espion
 Plongeur
 Funambule
 Astronaute
-Pilote d'avion
+# Pilote d'avion removed (keep Avion)
 Hôtesse de l'air
 # Chauffeur de taxi removed (covered by Siffler un taxi)
 Livreur
@@ -78,13 +78,13 @@ Rugby
 Football américain
 Hockey sur glace
 Tennis
-Tennis de table
+Ping-pong
 Badminton
 Golf
 Billard
 Plongeon
 Natation synchronisée
-Water-polo
+# Water-polo removed (too slow in 10s)
 Planche à voile
 Kitesurf
 Rafting
@@ -341,7 +341,7 @@ Faire semblant de travailler
 Se cacher sous le lit
 Manger de la barbe à papa
 # Secouer un cadeau removed (keep Ouvrir un cadeau)
-Gonfler un matelas
+# Gonfler un matelas removed (keep Gonfler un pneu)
 # Se battre avec un parasol removed (close to Ouvrir un parapluie cassé)
 Tomber d'un hamac
 Marcher avec des palmes
@@ -388,7 +388,7 @@ Faire du air guitar
 Faire du beatbox
 Faire la révérence
 Saluer militairement
-Faire la statue
+# Faire la statue removed (keep Statue de la Liberté)
 Ne plus sentir ses jambes
 Tirer sur un tiroir bloqué
 Se tordre la cheville

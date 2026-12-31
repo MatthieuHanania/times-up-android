@@ -14,7 +14,7 @@ Grande Muraille
 Big Ben
 Chutes du Niagara
 Taj Mahal
-Île de Pâques
+# Île de Pâques removed (keep Chasse aux œufs)
 Fort Boyard
 Disneyland
 Zone 51
@@ -26,10 +26,10 @@ Venise
 # Pays & lieux du quotidien
 # Égypte removed (covered by Pyramides d'Égypte)
 Japon
-Chine
+# Chine removed (weak silent mime)
 Brésil
 États-Unis
-Italie
+# Italie removed (weak silent mime)
 Espagne
 Inde
 Mexique
@@ -92,7 +92,7 @@ Nutella
 # Instruments & musique
 Harpe
 Saxophone
-Cornemuse
+Jouer de la cornemuse
 Harmonica
 Maracas
 Castagnettes
@@ -102,7 +102,7 @@ Ukulélé
 Djembé
 Xylophone
 Rock'n'roll
-Reggae
+# Reggae removed (keep Bob Marley)
 Disco
 Concert
 # Festival removed (covered by Festival de Cannes)
@@ -146,7 +146,7 @@ Traîneau
 Segway
 Radeau
 Yacht
-Avion de chasse
+# Avion de chasse removed (keep Avion)
 
 # Fêtes, traditions & événements
 # Noël removed (covered by Le Père Noël & Bûche de Noël)
@@ -160,15 +160,15 @@ Tour de France
 Pique-nique
 Apéro
 Saint-Valentin
-Pâques
+# Pâques removed (keep Chasse aux œufs)
 Chasse aux œufs
 Poisson d'avril
 Festival de Cannes
-Chandeleur
+# Chandeleur removed (covered by Faire sauter une crêpe)
 Crémaillère
-Fête de la Musique
+# Fête de la Musique removed (weak silent mime)
 Coupe du monde
-Oktoberfest
+# Oktoberfest removed (too slow in 10s)
 Nouvel An chinois
 Louvre
 Mont-Saint-Michel

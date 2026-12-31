@@ -8,12 +8,12 @@ Cléopâtre
 Jules César
 Charles de Gaulle
 Mahatma Gandhi
-Barack Obama
+# Barack Obama removed (voiceless mime)
 Élisabeth II
 Donald Trump
 Vladimir Poutine
-Emmanuel Macron
-Jacques Chirac
+# Emmanuel Macron removed (voiceless mime)
+# Jacques Chirac removed (voiceless mime)
 Nicolas Sarkozy
 Jeanne d'Arc
 Marie-Antoinette
@@ -24,15 +24,15 @@ Winston Churchill
 Albert Einstein
 Stephen Hawking
 Neil Armstrong
-Thomas Pesquet
+# Thomas Pesquet removed (keep Neil Armstrong)
 Commandant Cousteau
-Elon Musk
+# Elon Musk removed (voiceless mime)
 Steve Jobs
 Pablo Picasso
 Vincent van Gogh
 Salvador Dalí
 Léonard de Vinci
-Mozart
+# Mozart removed (keep Beethoven)
 Beethoven
 Frida Kahlo
 Isaac Newton
@@ -71,7 +71,7 @@ Louis de Funès
 Jean Dujardin
 Omar Sy
 Jamel Debbouze
-Gad Elmaleh
+# Gad Elmaleh removed (voiceless mime)
 Coluche
 Charlie Chaplin
 Marilyn Monroe
@@ -93,7 +93,7 @@ Diego Maradona
 Neymar
 Usain Bolt
 Michael Jordan
-Michael Phelps
+# Michael Phelps removed (keep Léon Marchand)
 Léon Marchand
 Teddy Riner
 Rafael Nadal
@@ -108,4 +108,4 @@ Philippe Etchebest
 Denis Brogniart
 Karl Lagerfeld
 Cristina Córdula
-Tibo InShape
+# Tibo InShape removed (voiceless mime)

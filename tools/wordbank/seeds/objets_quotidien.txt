@@ -5,7 +5,7 @@
 Râper du fromage
 # Éplucher une carotte removed (keep Éplucher une clémentine)
 Étaler de la pâte
-Ouvrir une boîte
+Ouvrir une boîte de conserve
 Ouvrir une bouteille
 # Casser des noix removed (covered by Casser une noix de coco in lieux_nourriture_culture)
 Presser une orange
@@ -35,7 +35,7 @@ Servir du thé
 Passer du fil dentaire
 Se laver les mains
 # Prendre une douche removed (covered by Chanter sous la douche in metiers_actions_sports)
-Tirer le rideau de douche
+# Tirer le rideau de douche removed (weak silent mime)
 Prendre un bain
 Peignoir
 Se regarder dans le miroir
@@ -74,7 +74,7 @@ Plumeau
 Sortir la poubelle
 Sonner à la porte
 Fermer un cadenas
-Coffre-fort
+Ouvrir un coffre-fort
 Éteindre un feu
 Monter à l'échelle
 Regarder au télescope
@@ -91,7 +91,7 @@ Lancer une machine
 Bataille d'oreillers
 Mettre sur un cintre
 Secouer un tapis
-Allumer la cheminée
+# Allumer la cheminée removed (covered by Allumer un feu de camp)
 # Se réchauffer au radiateur removed (close to Avoir froid)
 Éteindre la lampe
 Relever le courrier
@@ -104,14 +104,14 @@ Coudre un bouton
 
 # Vêtements, chaussures & accessoires
 Mettre un manteau
-Robe de mariée
+Mettre une robe de mariée
 # Salopette removed (tighten to 240)
 Pyjama
 Maillot de bain
 Marcher en talons
 Tongs
 Faire du roller
-Chapeau
+Mettre un chapeau
 Béret
 Mettre une écharpe
 Boucler sa ceinture
@@ -129,7 +129,7 @@ Masque de plongée
 Bouée
 Brassards
 Bretelles
-Capuche
+Mettre sa capuche
 Boutonner une chemise
 Enfiler un pull
 Enfiler des chaussettes
@@ -151,11 +151,11 @@ Mètre ruban
 Niveau à bulle
 Dérouler du scotch
 Couper aux ciseaux
-Hache
+Couper du bois à la hache
 Mettre des menottes
 Allumer une lampe torche
 Souffler dans un sifflet
-Gilet jaune
+Enfiler un gilet jaune
 Casque de chantier
 Gonfler un pneu
 Marteau-piqueur
@@ -167,7 +167,7 @@ Talkie-walkie
 Microphone
 Écouter de la musique
 Zapper à la télé
-Manette de jeu
+Jouer à la manette
 Mettre un casque VR
 Imprimer un document
 Prendre une photo
@@ -189,17 +189,17 @@ Prendre des notes
 Surligner un texte
 Lécher un timbre
 Utiliser une calculatrice
-Compter sa monnaie
+# Compter sa monnaie removed (covered by Compter des billets)
 Passer un badge
 Coller un post-it
 Rembobiner une cassette
 
 # Jouets, jeux & loisirs
-Poupée
+Jouer à la poupée
 Doudou
 Toupie
 Faire du yo-yo
-Rubik's Cube
+Résoudre un Rubik's Cube
 Puzzle
 # Lego removed (covered by Marcher pieds nus sur des Lego)
 Mélanger des cartes
@@ -250,11 +250,11 @@ Secouer une bombe de peinture
 Enlever un chewing-gum
 Placer des dominos
 Éplucher une clémentine
-Souffler des confettis
+# Souffler des confettis removed (keep Souffler sur un pissenlit)
 Grimper à la corde
 Tourner un cadran
 Plier un carton
-Siffler dans ses doigts
+# Siffler dans ses doigts removed (keep Siffler un taxi)
 Replier une table de camping
 Presser du dentifrice
 Mettre des patins
@@ -266,7 +266,7 @@ Coller du papier peint
 Jouer avec un ressort
 # Coller une étiquette removed (tighten to 240)
 Boussole
-Batte de baseball
+Frapper avec une batte
 Lancer une boule de pétanque
 Soulever des haltères
 Rouler en trottinette
