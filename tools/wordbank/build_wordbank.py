@@ -24,7 +24,7 @@ REPO_ROOT = Path(__file__).resolve().parents[2]
 DEFAULT_SEEDS_DIR = Path(__file__).resolve().parent / "seeds"
 DEFAULT_OUTPUT_PATH = REPO_ROOT / "app" / "src" / "main" / "assets" / "words_fr.json"
 
-MIN_WORDS_REQUIRED = 1800
+MIN_WORDS_REQUIRED = 1000
 MIN_TEXT_LEN = 2
 MAX_TEXT_LEN = 32
 SAMPLE_SEED = 20261230

@@ -1,192 +1,111 @@
-# Personnalités célèbres (curated for ~26yo French Time's Up! players — Round 3 mimeable icons)
+# Personnalités célèbres (Mime-First Overhaul — instant signature gesture, pose, or meme)
 # One entry per line, UTF-8, proper French accents & capitalization, max 32 chars.
 
 # Histoire & figures mondiales
 Napoléon Bonaparte
-Jeanne d'Arc
 Louis XIV
 Cléopâtre
 Jules César
-Marie-Antoinette
 Charles de Gaulle
-Nelson Mandela
-Martin Luther King
 Mahatma Gandhi
 Barack Obama
 Élisabeth II
-Che Guevara
-Abraham Lincoln
-Winston Churchill
-John F. Kennedy
-Vercingétorix
-Christophe Colomb
-Pape François
 Donald Trump
 Vladimir Poutine
 Emmanuel Macron
 Jacques Chirac
 Nicolas Sarkozy
-Lady Diana
+Jeanne d'Arc
+Marie-Antoinette
+Pape François
+Winston Churchill
 
 # Sciences, arts & littérature
 Albert Einstein
-Marie Curie
-Léonard de Vinci
 Stephen Hawking
 Neil Armstrong
 Thomas Pesquet
 Commandant Cousteau
-Steve Jobs
-Mark Zuckerberg
 Elon Musk
+Steve Jobs
 Pablo Picasso
 Vincent van Gogh
 Salvador Dalí
-Victor Hugo
-Molière
-J.K. Rowling
+Léonard de Vinci
 Mozart
 Beethoven
-Isaac Newton
 Frida Kahlo
-Gustave Eiffel
+Isaac Newton
 
 # Musique française & francophone
 Édith Piaf
 Johnny Hallyday
-Charles Aznavour
-Jacques Brel
-Serge Gainsbourg
 Claude François
-Mylène Farmer
 Céline Dion
 Stromae
-Angèle
 Aya Nakamura
-Orelsan
 Jul
-Soprano
-Bigflo et Oli
 Gims
 Daft Punk
 David Guetta
-DJ Snake
-Booba
-Kaaris
-Renaud
-Florent Pagny
-Louane
-Julien Doré
+Serge Gainsbourg
 
 # Musique internationale
 Michael Jackson
-Madonna
-Elvis Presley
 Freddie Mercury
-Elton John
-John Lennon
+Elvis Presley
 Bob Marley
 Stevie Wonder
 Beyoncé
-Rihanna
-Taylor Swift
+Shakira
+PSY
+Snoop Dogg
 Lady Gaga
 Britney Spears
-Shakira
-Billie Eilish
-Bruno Mars
-Ed Sheeran
-Drake
-Eminem
-Snoop Dogg
-Kanye West
-BTS
-PSY
-Ariana Grande
-Miley Cyrus
-The Weeknd
+Madonna
 Amy Winehouse
-David Bowie
+Eminem
 
-# Cinéma, humour & réalisation
+# Cinéma & humour
 Louis de Funès
-Jean Reno
-Christian Clavier
 Jean Dujardin
 Omar Sy
-Dany Boon
-Franck Dubosc
-Kev Adams
-Michaël Youn
 Jamel Debbouze
 Gad Elmaleh
-Alain Chabat
-Jonathan Cohen
 Coluche
-Paul Mirabel
-Steven Spielberg
 Charlie Chaplin
-Leonardo DiCaprio
-Tom Cruise
-Johnny Depp
-Will Smith
-Ryan Gosling
-Angelina Jolie
-Emma Watson
-Margot Robbie
 Marilyn Monroe
-Keanu Reeves
+Tom Cruise
 Arnold Schwarzenegger
 Jackie Chan
 Bruce Lee
-Chuck Norris
-Dwayne Johnson
 Jean-Claude Van Damme
 Jim Carrey
+Dwayne Johnson
+Keanu Reeves
 
 # Sportifs & championnes
 Zinédine Zidane
 Kylian Mbappé
-Antoine Griezmann
-Karim Benzema
-Lionel Messi
 Cristiano Ronaldo
+Lionel Messi
 Diego Maradona
 Neymar
-Zlatan Ibrahimović
-Teddy Riner
-Léon Marchand
-Michael Phelps
 Usain Bolt
-Simone Biles
-Victor Wembanyama
 Michael Jordan
-LeBron James
-Stephen Curry
-Roger Federer
+Michael Phelps
+Léon Marchand
+Teddy Riner
 Rafael Nadal
-Novak Djokovic
-Serena Williams
-Lewis Hamilton
-Antoine Dupont
-Sébastien Chabal
 Mohamed Ali
 Mike Tyson
 Conor McGregor
-Tiger Woods
+Sébastien Chabal
+Victor Wembanyama
 
-# Gastronomie, TV, mode & web
+# TV, mode & web
 Philippe Etchebest
 Denis Brogniart
-Cyril Hanouna
-Cristina Córdula
-Fred et Jamy
 Karl Lagerfeld
-Squeezie
-Cyprien
+Cristina Córdula
 Tibo InShape
-Léna Situations
-Inoxtag
-McFly et Carlito
-HugoDécrypte
-Joueur du Grenier

@@ -1,373 +1,181 @@
-# Lieux, monuments, nourriture, boissons, musique, véhicules & fêtes (curated for ~26yo FR)
+# Lieux, monuments, nourriture, musique, véhicules & fêtes (Mime-First Overhaul)
 # One entry per line, UTF-8, proper French accents & capitalization, max 32 chars.
 
 # Monuments & sites célèbres
 Tour Eiffel
 Arc de Triomphe
-Musée du Louvre
-Notre-Dame de Paris
-Château de Versailles
-Mont-Saint-Michel
-Mont Blanc
-Fort Boyard
-Puy du Fou
-Disneyland Paris
-Parc Astérix
-Futuroscope
-Stade de France
-Roland-Garros
-Moulin Rouge
 Statue de la Liberté
-Times Square
-Golden Gate Bridge
-Grand Canyon
+Pyramides d'Égypte
+Sphinx
+Tour de Pise
+Colisée
+Christ Rédempteur
+Grande Muraille
+Big Ben
 Chutes du Niagara
-Mont Rushmore
-Maison Blanche
+Taj Mahal
+Île de Pâques
+Fort Boyard
+Disneyland
+Zone 51
+Pôle Nord
 Hollywood
 Las Vegas
-Big Ben
-Tower Bridge
-Stonehenge
-Colisée
-Tour de Pise
-Vatican
 Venise
-Sagrada Família
-Pyramides de Gizeh
-Sphinx de Gizeh
-Taj Mahal
-Grande Muraille de Chine
-Mont Fuji
-Opéra de Sydney
-Christ Rédempteur
-Machu Picchu
-Île de Pâques
-Burj Khalifa
-Zone 51
-Triangle des Bermudes
-Pôle Nord
-Mur de Berlin
 
-# Pays, villes emblématiques & lieux du quotidien
-Paris
-Corse
-Bretagne
-Londres
-New York
-Tokyo
-Dubaï
+# Pays & lieux du quotidien
+# Égypte removed (covered by Pyramides d'Égypte)
 Japon
 Chine
-Inde
-Australie
 Brésil
-Mexique
-Canada
 États-Unis
-Égypte
-Maroc
-Grèce
 Italie
 Espagne
-Suisse
-Belgique
-Allemagne
+Inde
+Mexique
+Australie
 Écosse
 Russie
-Thaïlande
-Aéroport
-Gare
-Métro
-Station-service
-Supermarché
-Boulangerie
-Pharmacie
+Maroc
+Grèce
+# Prison removed (covered by S'évader de prison)
 Hôpital
-Commissariat
-École
-Bibliothèque
-Musée
-Cinéma
-Théâtre
-Stade
-Piscine
-Patinoire
-Salle de sport
-Parc d'attractions
-Fête foraine
 Zoo
 Cirque
 Plage
-Phare
-Restaurant
-Pizzeria
-Kebab
+# Cinéma removed (covered by Pleurer / S'endormir au cinéma)
 Boîte de nuit
-Prison
-Château fort
-Église
-Mosquée
-Cimetière
-Égouts
-Grenier
 Ascenseur
-Escalator
 Igloo
 Tipi
+Aéroport
+Métro
+Supermarché
+Boulangerie
+Théâtre
+# Piscine removed (covered by swimming/diving cards)
+Patinoire
+Église
+Cimetière
+Égouts
+Château fort
+Phare
+Station-service
+Salle de sport
 
-# Plats, desserts & snacks
+# Nourriture & boissons (verbifiées + incontournables)
+Manger des sushis
+Manger une pastèque
+Manger un burger
+Croquer une pomme
+Couper une pizza
+Manger du pop-corn
+Boire une bière
+Trinquer au champagne
+Manger des frites
+Boire un café brûlant
+Faire une raclette
+Manger un kebab
+Casser une noix de coco
+Manger un hot-dog
+Manger de la fondue
 Baguette
 Croissant
-Pain au chocolat
-Chocolatine
-Brioche
-Madeleine
-Canelé
-Tarte Tatin
-Éclair au chocolat
-Mille-feuille
-Macaron
-Flan pâtissier
-Profiterole
-Meringue
-Île flottante
-Crème brûlée
-Mousse au chocolat
-Tiramisu
-Cheesecake
-Cookie
-Donut
-Gaufre
-Pancake
-Churro
-Barbe à papa
-Pomme d'amour
-Marshmallow
-Bonbon
-Réglisse
-Nutella
-Miel
+# Banane removed (covered by Glisser sur une banane)
+Piment
 Camembert
-Raclette
-Fondue savoyarde
-Tartiflette
-Choucroute
-Bœuf bourguignon
-Foie gras
-Escargots au beurre
-Cuisses de grenouille
-Quiche lorraine
-Croque-monsieur
-Steak-frites
-Frites
-Moules-frites
-Saucisson
-Merguez
-Couscous
-Tajine
-Paella
-Chili con carne
-Tacos
-Guacamole
-Nachos
-Pizza
-Spaghetti bolognaise
-Lasagnes
-Carbonara
-Sushi
-Ramen
-Nems
-Pad thaï
-Hamburger
-Hot-dog
-Nuggets
-Pop-corn
-Chips
-Bretzel
-Sandwich
-Panini
-Omelette
-Œuf au plat
-Banana split
 Bûche de Noël
 Galette des rois
-
-# Fruits, légumes & ingrédients
-Pomme
-Poire
-Banane
-Orange
-Citron
-Fraise
-Cerise
-Raisin
-Mangue
-Ananas
-Noix de coco
-Melon
-Pastèque
-Tomate
-Carotte
-Pomme de terre
-Oignon
-Ail
-Cornichon
-Aubergine
-Piment
-Brocoli
-Beurre
-Yaourt
-Lait
-Œuf
-Ketchup
-Mayonnaise
-
-# Boissons
-Limonade
 Coca-Cola
-Milk-shake
-Thé
-Café
-Chocolat chaud
-Bière
-Vin rouge
-Champagne
-Mojito
-Piña colada
-Spritz
-Vin chaud
+Nutella
 
-# Instruments & genres musicaux
-Piano
-Accordéon
-Guitare acoustique
-Guitare électrique
-Guitare basse
-Ukulélé
-Banjo
+# Instruments & musique
 Harpe
-Violon
-Violoncelle
-Flûte traversière
-Clarinette
 Saxophone
-Trompette
-Trombone
 Cornemuse
 Harmonica
-Batterie
-Tambour
-Djembé
 Maracas
-Tambourin
 Castagnettes
-Triangle
 Cymbales
 Gong
+Ukulélé
+Djembé
 Xylophone
 Rock'n'roll
-Jazz
 Reggae
 Disco
-Techno
-K-pop
 Concert
-Festival
+# Festival removed (covered by Festival de Cannes)
 
-# Véhicules & transports
-Voiture
-Décapotable
-Limousine
-Camion
-Camion de pompiers
-Ambulance
-Voiture de police
-Camping-car
-Bus
-Tramway
-TGV
-Téléphérique
-Télésiège
-Vélo
-Tandem
-Monocycle
-Trottinette électrique
-Scooter
-Moto
-Side-car
-Quad
-Motoneige
-Tracteur
-Pelleteuse
-Bulldozer
-Rouleau compresseur
-Chasse-neige
-Dépanneuse
+# Véhicules & attractions
+Montagnes russes
+Maison hantée
+Fête foraine
+Grande roue
+Auto-tamponneuse
+Train fantôme
+Pêche aux canards
 Avion
-Avion de chasse
 Hélicoptère
-Montgolfière
 Fusée
-Navette spatiale
-Soucoupe volante
-Paquebot
-Voilier
-Yacht
-Bateau pirate
-Barque
-Canoë
-Kayak
+Sous-marin
+# Bateau pirate removed (covered by Pirate)
+Montgolfière
+TGV
+# Camion de pompiers removed (covered by Pompier)
+Ambulance
+Tracteur
 Pédalo
 Jet-ski
-Radeau
-Gondole
-Sous-marin
+Soucoupe volante
+Télésiège
+Limousine
+Décapotable
+Téléphérique
+Camping-car
+Motoneige
+Pelleteuse
+Rouleau compresseur
+Chasse-neige
+Voiture de police
+Tandem
+Monocycle
+Char d'assaut
 Carrosse
 Traîneau
-Tuk-tuk
 Segway
-Hoverboard
-Char d'assaut
+Radeau
+Yacht
+Avion de chasse
 
-# Fêtes, traditions & culture populaire
-Noël
-Sapin de Noël
-Calendrier de l'Avent
-Jour de l'An
-Chandeleur
-Mardi Gras
+# Fêtes, traditions & événements
+# Noël removed (covered by Le Père Noël & Bûche de Noël)
+Halloween
+# Mariage removed (covered by Demander en mariage & Robe de mariée)
+Anniversaire
 Carnaval
+14 Juillet
+Jeux Olympiques
+Tour de France
+Pique-nique
+Apéro
 Saint-Valentin
 Pâques
 Chasse aux œufs
 Poisson d'avril
-Fête de la Musique
-14 Juillet
-Tour de France
-Halloween
-Anniversaire
-Mariage
-Lune de miel
-Crémaillère
-Oscars
 Festival de Cannes
-Jeux Olympiques
+Chandeleur
+Crémaillère
+Fête de la Musique
 Coupe du monde
-Eurovision
-Pique-nique
-Soirée pyjama
-Soirée déguisée
-Bal masqué
-Apéro
-Saint-Patrick
 Oktoberfest
 Nouvel An chinois
+Louvre
+Mont-Saint-Michel
+Moulin Rouge
+Salle d'attente
+Sauna
+Cabine téléphonique
+Bateau-mouche
+Pousse-pousse
 Dia de los Muertos
-Thanksgiving
-Grande roue
-Auto-tamponneuse
-Montagnes russes
-Maison hantée
-Train fantôme
-Pêche aux canards

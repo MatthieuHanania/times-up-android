@@ -140,6 +140,6 @@ class WordBankIntegrityTest {
     }
 
     private companion object {
-        const val MIN_WORD_COUNT = 1800
+        const val MIN_WORD_COUNT = 1000
     }
 }

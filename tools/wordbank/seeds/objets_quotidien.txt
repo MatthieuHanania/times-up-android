@@ -1,398 +1,273 @@
-# Objets du quotidien (curated for ~26yo FR — Round 3 mimeable everyday items)
+# Objets du quotidien (Mime-First Overhaul — vivid actions & unmistakable bare nouns)
 # One entry per line, UTF-8, proper French accents & capitalization, max 32 chars.
 
 # Cuisine & arts de la table
-Casserole
-Poêle à frire
-Louche
-Passoire
-Râpe à fromage
-Économe
-Couteau
-Planche à découper
-Rouleau à pâtisserie
-Ouvre-boîte
-Tire-bouchon
-Décapsuleur
-Casse-noix
-Presse-agrumes
-Mixeur
-Grille-pain
-Bouilloire
-Cafetière
-Théière
-Gaufrier
-Crêpière
-Appareil à raclette
-Appareil à fondue
-Barbecue
-Four micro-ondes
-Réfrigérateur
-Congélateur
-Lave-vaisselle
-Évier
-Robinet
-Éponge
-Torchon
-Tablier
-Saladier
-Assiette
-Bol
-Tasse
-Mug
-Verre à vin
-Flûte à champagne
-Chope de bière
-Carafe
-Gourde
-Thermos
-Fourchette
-Cuillère
-Baguettes chinoises
-Paille
-Nappe
-Salière
-Poivrière
-Bocal
-Papier aluminium
-Glacière
-Plateau
-Shaker
-Allumette
-Briquet
+Râper du fromage
+# Éplucher une carotte removed (keep Éplucher une clémentine)
+Étaler de la pâte
+Ouvrir une boîte
+Ouvrir une bouteille
+# Casser des noix removed (covered by Casser une noix de coco in lieux_nourriture_culture)
+Presser une orange
+Mixer une soupe
+Faire griller du pain
+Faire un barbecue
+Chauffer au micro-ondes
+Ouvrir le frigo
+Mettre un tablier
+Égoutter des pâtes
+Servir à la louche
+Saler son plat
+Ouvrir un bocal
+Secouer un shaker
+Craquer une allumette
+Mettre la nappe
+Porter un plateau
+Fermer un robinet
+Ouvrir une canette
+Beurrer une tartine
+Ouvrir un sachet de chips
+Servir du thé
+# Boire dans une gourde removed (tighten to 240)
+# Glacière removed (tighten to 240)
 
 # Salle de bain, hygiène & beauté
-Brosse à dents
-Dentifrice
-Fil dentaire
-Savon
-Gel douche
-Shampoing
-Gant de toilette
-Serviette de bain
+Passer du fil dentaire
+Se laver les mains
+# Prendre une douche removed (covered by Chanter sous la douche in metiers_actions_sports)
+Tirer le rideau de douche
+Prendre un bain
 Peignoir
-Rideau de douche
-Pommeau de douche
-Baignoire
-Lavabo
-Miroir
-Sèche-cheveux
-Fer à lisser
-Brosse à cheveux
-Peigne
-Élastique à cheveux
-Rasoir
-Mousse à raser
-Tondeuse à barbe
-Pince à épiler
-Coupe-ongles
-Lime à ongles
-Vernis à ongles
-Rouge à lèvres
-Mascara
-Pinceau de maquillage
-Coton-tige
-Mouchoir
+Se regarder dans le miroir
+Se lisser les cheveux
+# Se coiffer removed (keep Se laver les cheveux & Se lisser les cheveux)
+Se faire une queue de cheval
+S'épiler les sourcils
+Se limer les ongles
+Mettre du vernis
+Mettre du rouge à lèvres
+Mettre du mascara
+Nettoyer ses oreilles
 Papier toilette
-Brosse WC
-Ventouse
-Pèse-personne
-Thermomètre
-Pansement
-Béquille
-Stéthoscope
-Biberon
-Tétine
-Couche
-Parfum
-Déodorant
-Crème solaire
-Baume à lèvres
-Bouillotte
-Bouchon d'oreille
-Masque de nuit
+Déboucher les toilettes
+Se peser
+Coller un pansement
+# Sucer une tétine removed (profanity filter 'sucer'; covered by Donner le biberon)
+Mettre du déodorant
+Mettre de la crème solaire
+Mettre un masque de nuit
+Mettre du gel
+Se sécher avec une serviette
+Se sécher avec un sèche-mains
+Tirer la chasse d'eau
+Se mettre de la laque
 
 # Maison, mobilier & jardin
 Canapé
-Fauteuil
-Chaise
-Tabouret
-Banc
-Bureau
-Commode
-Armoire
-Cintre
 Lit superposé
-Berceau
-Matelas
-Oreiller
-Couette
-Hamac
-Tapis
-Paillasson
-Rideaux
-Volets
-Lampe de chevet
-Lampadaire
-Lustre
-Ampoule
-Guirlande lumineuse
-Bougie
-Horloge
-Réveil
 Pendule à coucou
 Sablier
-Cadre photo
-Vase
-Pot de fleurs
-Arrosoir
-Cendrier
 Tirelire
 Globe terrestre
-Cheminée
-Radiateur
 Ventilateur
-Climatiseur
-Aspirateur
-Robot aspirateur
-Balai
-Serpillière
 Plumeau
-Seau
-Fer à repasser
-Table à repasser
-Étendoir
-Pince à linge
-Machine à laver
-Sèche-linge
-Panier à linge
-Poubelle
-Boîte aux lettres
-Sonnette
-Poignée de porte
-Serrure
-Clé
-Porte-clés
-Cadenas
-Interrupteur
-Prise électrique
-Multiprise
+Sortir la poubelle
+Sonner à la porte
+Fermer un cadenas
 Coffre-fort
-Détecteur de fumée
-Extincteur
-Échelle
-Escabeau
-Parapluie
-Parasol
-Télescope
-Jumelles
-Loupe
+Éteindre un feu
+Monter à l'échelle
+Regarder au télescope
 Aimant
 Nain de jardin
 Transat
-Balançoire
-Tondeuse à gazon
-Tuyau d'arrosage
-Râteau
-Brouette
-Sécateur
-Pelle
-Pioche
+Faire de la balançoire
+Ratisser des feuilles
+Pousser une brouette
 Aquarium
+Ouvrir les rideaux
+Fermer les volets
+Lancer une machine
+Bataille d'oreillers
+Mettre sur un cintre
+Secouer un tapis
+Allumer la cheminée
+# Se réchauffer au radiateur removed (close to Avoir froid)
+Éteindre la lampe
+Relever le courrier
+Accrocher un cadre
+# Casser un vase removed (covered by Casser un verre in metiers_actions_sports)
+Examiner à la loupe
+Tailler une haie
+Secouer une boule à neige
+Coudre un bouton
 
 # Vêtements, chaussures & accessoires
-T-shirt
-Chemise
-Pull
-Sweat à capuche
-Manteau
-Doudoune
-Smoking
+Mettre un manteau
 Robe de mariée
-Jupe
-Short
-Jean
-Salopette
+# Salopette removed (tighten to 240)
 Pyjama
 Maillot de bain
-Soutien-gorge
-Baskets
-Escarpins
+Marcher en talons
 Tongs
-Claquettes
-Pantoufles
-Palmes
-Rollers
+Faire du roller
 Chapeau
-Casquette
-Bonnet
 Béret
-Écharpe
-Cravate
-Nœud papillon
-Bretelles
-Ceinture
-Gants
-Lunettes de vue
-Lunettes de soleil
-Montre
+Mettre une écharpe
+Boucler sa ceinture
+Mettre des gants
+Mettre ses lunettes
 Bague
 Couronne
-Sac à main
 Sac à dos
-Portefeuille
+Sac à main
 Valise à roulettes
-Cartable
-Éventail
+S'éventer
 Perruque
-Nez de clown
-Cape
+Mettre un nez rouge
 Masque de plongée
 Bouée
 Brassards
+Bretelles
+Capuche
+Boutonner une chemise
+Enfiler un pull
+Enfiler des chaussettes
+Mettre ses chaussons
+Mettre sa casquette
+Mettre un bonnet
+Mettre un jean trop serré
+Regarder sa montre
+# Ouvrir un portefeuille removed (tighten to 240)
+Cape
+Mettre un collier
 
 # Outils & bricolage
-Marteau
-Tournevis
-Clé anglaise
-Tronçonneuse
-Perceuse
+Visser une vis
+Serrer un boulon
+Couper à la tronçonneuse
+Percer un mur
 Mètre ruban
 Niveau à bulle
-Vis
-Scotch
-Pinceau
-Rouleau à peinture
-Pot de peinture
-Ciseaux
+Dérouler du scotch
+Couper aux ciseaux
 Hache
-Corde
-Menottes
-Lampe torche
-Sifflet
+Mettre des menottes
+Allumer une lampe torche
+Souffler dans un sifflet
 Gilet jaune
 Casque de chantier
-Pompe à vélo
+Gonfler un pneu
+Marteau-piqueur
 
 # Technologie, bureau & école
-Smartphone
-Tablette
+Scroller sur son téléphone
 Talkie-walkie
-Ordinateur portable
-Clavier
-Souris d'ordinateur
-Webcam
+# Webcam removed (tighten to 240)
 Microphone
-Casque audio
-Écouteurs
-Enceinte Bluetooth
-Télécommande
-Télévision
-Vidéoprojecteur
-Console de jeux
+Écouter de la musique
+Zapper à la télé
 Manette de jeu
-Casque de réalité virtuelle
-Imprimante
-Clé USB
-Chargeur
-Appareil photo
-Trépied
-Drone
-Platine vinyle
-Disque vinyle
-Cassette audio
-CD
-Walkman
+Mettre un casque VR
+Imprimer un document
+Prendre une photo
+Piloter un drone
+Mettre un disque vinyle
 Jukebox
 Mégaphone
-Calculatrice
 Caisse enregistreuse
-Carte bancaire
-Billet de banque
-Pièce de monnaie
-Passeport
-Permis de conduire
-Timbre-poste
-Enveloppe
-Crayon à papier
-Feutre
-Surligneur
-Stylo bille
-Gomme
-Taille-crayon
-Règle
-Compas
-Trousse scolaire
-Cahier
-Agenda
-Calendrier
-Dictionnaire
-Bande dessinée
-Journal
-Agrafeuse
-Tableau blanc
-Craie
-GPS
+Sortir son passeport
+Agrafer des feuilles
+Effacer le tableau
+Tailler un crayon
+Gommer une erreur
+Tracer au compas
+Recharger son téléphone
+Brancher une prise
+Brancher une clé USB
+Prendre des notes
+Surligner un texte
+Lécher un timbre
+Utiliser une calculatrice
+Compter sa monnaie
+Passer un badge
+Coller un post-it
+Rembobiner une cassette
 
 # Jouets, jeux & loisirs
 Poupée
 Doudou
 Toupie
-Yo-yo
+Faire du yo-yo
 Rubik's Cube
 Puzzle
-Lego
-Jeu de cartes
+# Lego removed (covered by Marcher pieds nus sur des Lego)
+Mélanger des cartes
 Échiquier
-Ballon de baudruche
-Bulles de savon
-Cerf-volant
-Boomerang
-Frisbee
+Faire des bulles de savon
+Faire voler un cerf-volant
+Lancer un boomerang
+Lancer un frisbee
 Bilboquet
 Diabolo
-Corde à sauter
-Hula hoop
 Trampoline
-Pistolet à eau
-Château de sable
+Tirer au pistolet à eau
 Toboggan
 Boule à facettes
-Piñata
-Cadeau
 Feu d'artifice
-Baguette magique
-Fléchettes
+Jouer aux fléchettes
 Baby-foot
 Flipper
 Borne d'arcade
 Roulette de casino
+Lancer un dé
+Lancer une pièce
+Gratter un ticket
+Plier un avion en papier
+Étirer un élastique
 
 # Camping, voyage & sport
-Tente
+Déballer un colis
+Déplier une carte routière
+Faire des ricochets
+Déchiqueter un papier
+Brancher un câble HDMI
+Souffler sur un pissenlit
+Tourner une manivelle
+Tamponner un document
+Poinçonner un billet
+Agiter un drapeau
+Pétrir de l'argile
+Enrouler un tuyau
+Accrocher une guirlande
+Tremper un biscuit
+Frotter une tache
+Essorer un tee-shirt
+Décoller un autocollant
+Écrire à la machine
+Appuyer sur l'interphone
+Secouer une bombe de peinture
+Enlever un chewing-gum
+Placer des dominos
+Éplucher une clémentine
+Souffler des confettis
+Grimper à la corde
+Tourner un cadran
+Plier un carton
+Siffler dans ses doigts
+Replier une table de camping
+Presser du dentifrice
+Mettre des patins
+Faire tourner un ballon
+Étendre de la colle
+Couper avec un cutter
+Coller du papier peint
+# Secouer un jus d'orange removed (keep Presser une orange)
+Jouer avec un ressort
+# Coller une étiquette removed (tighten to 240)
 Boussole
-Raquette de tennis
-Raquette de ping-pong
-Raquette de badminton
-Club de golf
-Ballon de foot
-Ballon de basket
-Ballon de rugby
 Batte de baseball
-Boule de pétanque
-Boule de bowling
-Gants de boxe
-Sac de frappe
-Tapis de yoga
-Haltère
-Planche de surf
-Skateboard
-Trottinette
-Ski
-Snowboard
-Luge
-Casque de moto
-Canne à pêche
-Arc
-Trophée
-Médaille
+Lancer une boule de pétanque
+Soulever des haltères
+Rouler en trottinette
+Faire de la luge

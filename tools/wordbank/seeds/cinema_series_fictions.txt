@@ -1,31 +1,18 @@
-# Cinéma, séries, animation, anime, BD, super-héros, jeux vidéo & contes (curated for ~26yo FR)
+# Cinéma, séries, animation, anime, BD, super-héros, jeux vidéo & contes (Mime-First Overhaul)
 # One entry per line, UTF-8, proper French accents & capitalization, max 32 chars.
 
 # Cinéma français culte
 La Grande Vadrouille
-Le Dîner de cons
 Les Bronzés font du ski
 Les Visiteurs
-Intouchables
 Bienvenue chez les Ch'tis
-Amélie Poulain
 La Cité de la peur
-OSS 117
 Le Cinquième Élément
-La Haine
-Les Choristes
 Le Gendarme de Saint-Tropez
 Rabbi Jacob
-Les Tuche
-Camping
 Brice de Nice
-La Famille Bélier
 Kirikou
-Le Petit Nicolas
 La Soupe aux choux
-L'Aile ou la Cuisse
-Babysitting
-Alibi.com
 
 # Cinéma international culte
 Star Wars
@@ -37,14 +24,8 @@ Retour vers le futur
 Matrix
 Titanic
 Avatar
-Pulp Fiction
-Fight Club
 Forrest Gump
-Inception
-Interstellar
 Gladiator
-Le Parrain
-Scarface
 Shining
 E.T. l'extraterrestre
 Les Dents de la mer
@@ -57,12 +38,6 @@ Mission Impossible
 Fast and Furious
 John Wick
 Kill Bill
-Django Unchained
-Inglourious Basterds
-La Ligne verte
-Shutter Island
-Le Loup de Wall Street
-Oppenheimer
 Barbie
 La La Land
 The Mask
@@ -70,40 +45,25 @@ Maman j'ai raté l'avion
 SOS Fantômes
 Gremlins
 Charlie et la Chocolaterie
-L'Étrange Noël de M. Jack
 Pirates des Caraïbes
 Hunger Games
 Twilight
-Le Silence des agneaux
 L'Exorciste
 Scream
 Saw
 Very Bad Trip
-Le Diable s'habille en Prada
 Dirty Dancing
 Grease
-Seul au monde
 Top Gun
 Jumanji
 Men in Black
 King Kong
 Godzilla
 Deadpool
-Avengers
 Les Gardiens de la Galaxie
 Transformers
-Bohemian Rhapsody
 Mamma Mia
-Pretty Woman
-Parasite
-Ted
-Je suis une légende
-Conjuring
-Sixième Sens
-Narnia
 Edward aux mains d'argent
-The Truman Show
-Black Swan
 
 # Disney, Pixar, DreamWorks & Ghibli
 Le Roi Lion
@@ -117,9 +77,6 @@ Mulan
 Pocahontas
 Raiponce
 Vaiana
-Encanto
-Zootopie
-Vice-Versa
 Ratatouille
 Toy Story
 Monstres et Cie
@@ -128,7 +85,6 @@ Les Indestructibles
 Là-haut
 WALL-E
 Cars
-Hercule
 Tarzan
 Lilo et Stitch
 Les 101 Dalmatiens
@@ -143,180 +99,74 @@ Shrek
 Madagascar
 Kung Fu Panda
 Dragons
-Moi moche et méchant
 Les Minions
 L'Âge de glace
-Baby Boss
-Le Voyage de Chihiro
 Mon voisin Totoro
-Princesse Mononoké
-Kuzco
-Les Aristochats
 Chicken Run
-Le Chat potté
-Rebelle
 
-# Séries TV & sitcoms
+# Séries TV & dessins animés
 Game of Thrones
-Breaking Bad
 Stranger Things
 La Casa de Papel
 Squid Game
 The Walking Dead
-Prison Break
 Peaky Blinders
 Vikings
-Black Mirror
-The Last of Us
-The Boys
-The Witcher
-Narcos
-Grey's Anatomy
-Les Experts
 Mercredi
 Kaamelott
-Scènes de ménages
-La Flamme
-Friends
-How I Met Your Mother
-The Office
-Brooklyn Nine-Nine
-Malcolm
-Ma famille d'abord
-Le Prince de Bel-Air
 South Park
 Les Simpson
-Rick et Morty
-Desperate Housewives
-Élite
-Dr House
-Columbo
-Lucifer
-Dexter
-The Big Bang Theory
-Modern Family
-Emily in Paris
-Dix pour cent
-Plus belle la vie
-
-# Manga, anime & dessins animés jeunesse
 Dragon Ball Z
 One Piece
 Naruto
 L'Attaque des Titans
 Death Note
-Demon Slayer
-Jujutsu Kaisen
-My Hero Academia
 One Punch Man
 Olive et Tom
 Pokémon
-Yu-Gi-Oh!
 Inspecteur Gadget
 Scooby-Doo
 Tom et Jerry
 Bugs Bunny
-Titi et Grosminet
 Bip Bip et Coyote
 Bob l'éponge
 Dora l'exploratrice
 Peppa Pig
-Pat' Patrouille
-Les Bisounours
-Totally Spies
-Miraculous Ladybug
-Oggy et les Cafards
 Les Schtroumpfs
 
 # Personnages, BD, super-héros & contes
 Astérix
 Obélix
-Idéfix
 Tintin
-Milou
-Capitaine Haddock
 Marsupilami
-Gaston Lagaffe
 Lucky Luke
-Les Dalton
-Titeuf
-Boule et Bill
-Gargamel
 Dark Vador
-Chewbacca
-Yoda
-R2-D2
-Hermione Granger
-Voldemort
-Dobby
-Gandalf
 Gollum
 Batman
 Superman
 Wonder Woman
-Aquaman
-Flash
 Joker
-Harley Quinn
 Catwoman
 Iron Man
 Captain America
 Thor
 Hulk
-Thanos
 Spider-Man
 Wolverine
-Groot
 Sherlock Holmes
-Arsène Lupin
 Dracula
 Frankenstein
 Quasimodo
-Les Trois Mousquetaires
-D'Artagnan
-Le Roi Arthur
-Merlin
-Robin des Bois
 Zorro
-Simba
-Mufasa
-Scar
-Timon et Pumbaa
-Elsa
-Cruella d'Enfer
-Maléfique
 Capitaine Crochet
-Fée Clochette
-Woody
-Buzz l'Éclair
-Sulli
 Le Petit Chaperon rouge
-Le Grand Méchant Loup
 Les Trois Petits Cochons
-La Belle et la Bête
-Boucle d'or
 Le Père Noël
 La Petite Souris
-Jack Sparrow
 Lara Croft
 Mickey Mouse
-Minnie Mouse
-Donald Duck
-Dingo
-Picsou
-Snoopy
-Garfield
 Popeye
-Babar
-Ghostface
 Mr. Bean
-Pikachu
-Ronflex
-Dracaufeu
-Son Goku
-Monkey D. Luffy
-Sauron
-La Famille Addams
 
 # Jeux vidéo
 Super Mario
@@ -327,21 +177,8 @@ Tetris
 Minecraft
 Fortnite
 Among Us
-League of Legends
-FIFA
-Mario Kart
-Animal Crossing
-Grand Theft Auto
-Candy Crush
-Clash Royale
-Just Dance
-Les Sims
-Roblox
-Rocket League
+# Mario Kart removed (covered by Super Mario)
 Angry Birds
-Subway Surfers
-Brawl Stars
-Clash of Clans
-Rayman
+Just Dance
 Les Lapins Crétins
 Wii Sports

@@ -18,13 +18,13 @@ only) from **original curated French seed packs** committed directly under
 
 | File | Category | Unique Kept Entries |
 | --- | --- | ---: |
-| `metiers_actions_sports.txt` | Professions, sports, board games, hobbies & concrete mimeable everyday actions | 460 |
-| `objets_quotidien.txt` | Concrete everyday objects: kitchen, bathroom, house/furniture, clothing/accessories, tools, tech/office, toys, camping & sports gear | 380 |
-| `lieux_nourriture_culture.txt` | French & world landmarks, cities/countries/places, dishes, desserts, fruits/veggies, drinks, instruments, music styles, vehicles & holidays | 355 |
-| `cinema_series_fictions.txt` | Movies, TV series, Disney/Pixar/DreamWorks, anime/manga, comics/BD, superheroes, video games, fairy tales & fictional characters | 331 |
-| `animaux_nature.txt` | Mammals, birds, sea life, reptiles, insects, dinosaurs, mythical creatures, trees, flowers, plants, landscapes, weather & space | 231 |
-| `personnalites.txt` | Iconic historical figures, artists, musicians, actors, directors, athletes, scientists, writers, TV & web icons | 176 |
-| **Total** | **Deduplicated (case-, accent- & ligature-insensitive)** | **1,933** |
+| `metiers_actions_sports.txt` | Professions, sports, board games, hobbies & concrete mimeable everyday actions | 363 |
+| `objets_quotidien.txt` | Mime-first everyday objects (verbified actions + unmistakable concrete nouns): kitchen, bathroom, house/garden, clothing/accessories, tools, tech/office, toys & sports gear | 240 |
+| `cinema_series_fictions.txt` | Movies, TV series, Disney/Pixar/DreamWorks, anime/manga, comics/BD, superheroes, video games, fairy tales & fictional characters passing the 10-second silent mime test | 169 |
+| `lieux_nourriture_culture.txt` | Mega-visual landmarks, countries/places, verbified foods/drinks & distinct nouns, instruments, music styles, vehicles & holidays | 157 |
+| `animaux_nature.txt` | Distinct mammals, birds, sea life, reptiles, insects, dinosaurs, mythical creatures, plants, landscapes, weather & space (look-alike groups collapsed) | 129 |
+| `personnalites.txt` | Iconic historical figures, artists, musicians, actors, athletes, scientists & TV/web icons with instant signature gestures/poses | 95 |
+| **Total** | **Deduplicated (case-, accent- & ligature-insensitive)** | **1,153** |
 
 ## Quality & Determinism Rules
 
@@ -38,9 +38,11 @@ only) from **original curated French seed packs** committed directly under
   safe-phrase allowlist for harmless French terms `"chili con carne"` and
   `"pique-nique"`), and no abstract bureaucratic terms.
 - Deterministic sort by `(normalized_key, display_text)` with sequential IDs
-  `w_0001`..`w_1933`.
-- Curated specifically for ~26-year-old French party-game players (9/12 instant
-  recognition + Round 3 mimeability; zero FR/EN duplicates or cut-off phrases).
+  `w_0001`..`w_1153`.
+- Curated with a **mime-first overhaul** for ~26-year-old French party-game
+  players (verbified everyday objects/foods, look-alike species/dishes/jobs
+  collapsed, zero cross-file `noun` vs `verb + noun` collisions, 10-second
+  silent mime test for fictions & personalities).
 
 ## Rebuilding & Auditing
 
@@ -49,4 +51,4 @@ python tools/wordbank/build_wordbank.py --verify
 ```
 
 Re-running `build_wordbank.py` produces a byte-for-byte identical JSON file
-(verified SHA-256: `18020faecbda3621822a73e1bf96447d94e8e3adc215d9d25fe4fed32e8d3fa9`).
+(verified SHA-256: `8cbb755e203710df51f64549294571c66aae216a4a82b67e37a765594079e5a6`).

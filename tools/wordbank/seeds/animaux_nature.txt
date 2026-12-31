@@ -1,251 +1,156 @@
-# Animaux, créatures mythiques, plantes & nature (curated for ~26yo FR — Round 3 mimeable)
+# Animaux, créatures mythiques, plantes & nature (Mime-First Overhaul)
 # One entry per line, UTF-8, proper French accents & capitalization, max 32 chars.
 
 # Mammifères
 Lion
 Tigre
-Guépard
+Panthère noire
 Loup
-Renard
-Hyène
 Ours
 Ours polaire
 Panda géant
 Koala
 Kangourou
-Ornithorynque
 Éléphant
 Rhinocéros
 Hippopotame
 Girafe
 Zèbre
-Dromadaire
 Chameau
 Lama
 Sanglier
-Phacochère
 Cerf
 Renne
 Mouton
-Agneau
 Chèvre
-Bouc
 Vache
 Taureau
 Cochon
-Cochon d'Inde
 Cheval
-Poney
 Âne
 Singe
-Chimpanzé
 Gorille
-Orang-outan
-Babouin
-Lémurien
 Paresseux
-Fourmilier
-Tatou
 Hérisson
-Porc-épic
 Taupe
 Chauve-souris
-Écureuil
-Marmotte
-Castor
-Hamster
 Souris
-Rat
 Lapin
-Lièvre
-Mouffette
-Loutre
-Suricate
 Raton laveur
 Chien
-Chiot
-Caniche
 Chihuahua
-Bouledogue
-Husky
-Dalmatien
-Teckel
-Saint-Bernard
 Chat
-Chaton
-Panthère noire
-Bison
-Gazelle
 
 # Oiseaux
 Aigle
-Faucon
 Vautour
 Hibou
-Chouette
 Autruche
-Kiwi
-Manchot
 Pingouin
 Mouette
 Pélican
 Cigogne
 Flamant rose
 Cygne
-Oie
 Canard
 Paon
 Dindon
 Coq
 Poussin
 Pigeon
-Colombe
-Corbeau
-Hirondelle
 Pic-vert
 Perroquet
 Toucan
 Colibri
 
-# Vie marine & eau douce
+# Vie marine
 Baleine
-Orque
-Narval
 Dauphin
 Phoque
-Otarie
 Morse
 Requin
-Requin-marteau
-Raie manta
-Poisson-clown
-Poisson-globe
-Espadon
+# Requin-marteau removed (look-alike with Requin)
 Hippocampe
-Piranha
-Poisson rouge
 Méduse
-Étoile de mer
 Pieuvre
-Calmar
 Crabe
-Homard
-Crevette
-Moule
-Huître
-Coquille Saint-Jacques
-Oursin
-Saumon
-Anguille
-Sardine
 
 # Reptiles & amphibiens
 Crocodile
 Tortue
 Serpent
-Cobra
-Vipère
-Boa
 Caméléon
-Iguane
-Lézard
 Grenouille
-Crapaud
-Axolotl
 
 # Insectes, arachnides & petites bêtes
 Abeille
-Guêpe
-Frelon
-Bourdon
 Fourmi
 Papillon
 Chenille
-Moustique
-Mouche
 Libellule
 Sauterelle
-Cigale
-Mante religieuse
 Coccinelle
 Cafard
 Puce
-Pou
 Araignée
 Scorpion
-Mille-pattes
 Ver de terre
 Escargot
-Limace
-Sangsue
 
 # Dinosaures & préhistoire
 T-Rex
 Tricératops
-Vélociraptor
 Diplodocus
 Ptérodactyle
 Mammouth
-Dodo
 
 # Créatures mythiques & fantastiques
 Dragon
 Licorne
-Pégase
-Phénix
-Minotaure
-Centaure
-Sirène
-Kraken
+# Sirène removed (covered by La Petite Sirène in cinema_series_fictions)
 Cyclope
 Loup-garou
 Vampire
 Zombie
 Fantôme
 Momie
-Troll
-Elfe
-Fée
 Yéti
 Sorcière
 Ange
 Diable
 
 # Arbres, fleurs & plantes
-Chêne
 Sapin
-Baobab
 Palmier
-Cocotier
 Cactus
 Rose
 Tournesol
-Lavande
-Trèfle à quatre feuilles
 Plante carnivore
 Champignon
-Maïs
+# Maïs removed (covered by Manger du maïs in metiers_actions_sports)
 
 # Nature, météo & espace
-Montagne
+# Montagne removed (covered by Grimper une montagne in metiers_actions_sports)
 Volcan
 Grotte
 Iceberg
 Avalanche
 Désert
-Jungle
 Cascade
 Tsunami
 Arc-en-ciel
-Aurore boréale
 Orage
-Éclair
-Neige
+# Éclair removed (look-alike with Orage)
+# Neige removed (covered by Bonhomme de neige / Bataille de neige)
 Tornade
 Tremblement de terre
-Soleil
+# Soleil removed (covered by Brûler au soleil)
 Lune
 Étoile filante
 Trou noir
 Saturne
-Feu de camp
+Geyser
+Sables mouvants
+Plume
+Coquillage
+Météorite

@@ -1,203 +1,121 @@
-# Métiers, sports, jeux de société & actions concrètes à mimer (curated for ~26yo FR)
+# Métiers, sports, jeux & actions concrètes à mimer (Mime-First Overhaul)
 # One entry per line, UTF-8, proper French accents & capitalization, max 32 chars.
 
 # Métiers & professions
 Médecin
-Chirurgien
-Infirmier
 Dentiste
+Chirurgien
 Vétérinaire
-Pharmacien
-Kinésithérapeute
-Sage-femme
-Ambulancier
-Pompier
 Policier
-Gendarme
-Détective privé
-Agent secret
+Pompier
+Boulanger
+Cuisinier
+Serveur
+Barman
 Espion
-Garde du corps
-Juge
-Avocat
-Maire
-Président
-Professeur
-Bibliothécaire
-Archéologue
+Plongeur
+Funambule
 Astronaute
-Chimiste
-Météorologue
 Pilote d'avion
 Hôtesse de l'air
-Marin
-Capitaine de bateau
-Pêcheur
-Gardien de phare
-Plongeur
-Maître-nageur
-Sauveteur en mer
-Chauffeur de taxi
-Chauffeur de bus
+# Chauffeur de taxi removed (covered by Siffler un taxi)
 Livreur
 Facteur
 Déménageur
 Éboueur
 Jardinier
 Agriculteur
-Vigneron
-Apiculteur
-Berger
 Bûcheron
 Fleuriste
-Boulanger
-Pâtissier
-Chocolatier
-Boucher
-Poissonnier
-Fromager
-Cuisinier
-Chef étoilé
-Serveur
-Barman
-Barista
-Maçon
-Plombier
-Électricien
-Serrurier
-Mécanicien
-Garagiste
 Coiffeur
-Barbier
 Tatoueur
 Masseur
-Sculpteur
-Peintre
 Photographe
-Acteur
-Cascadeur
+Peintre
+Sculpteur
 Ventriloque
 Magicien
 Clown
 Jongleur
-Acrobate
-Funambule
-Trapéziste
 Dompteur
 Chanteur
-Musicien
 Chef d'orchestre
 DJ
-Danseur
 Ballerine
-Écrivain
-Journaliste
-Présentateur météo
-Influenceur
-Streamer
-Vendeur
-Caissier
+Avocat
+Juge
+Professeur
+Maçon
+Plombier
+Électricien
+Mécanicien
 Femme de ménage
 Laveur de vitres
-Ramoneur
-Moniteur de ski
-Coach sportif
 Arbitre
-Entraîneur
 Jockey
 Toréador
 Gladiateur
 Chevalier
 Pirate
 Cowboy
-Shérif
 Cambrioleur
 Pickpocket
 Mineur
 Gondolier
-Guide touristique
-Prêtre
-Moine
 Voyante
 La Faucheuse
+Influenceur
+Présentateur météo
+Garde du corps
+Sauveteur en mer
+# Maître-nageur removed (covered by Sauveteur en mer)
+Moniteur de ski
 
 # Sports, danses & loisirs
-Football
-Basketball
 Handball
 Volleyball
 Rugby
 Football américain
-Baseball
 Hockey sur glace
 Tennis
 Tennis de table
 Badminton
 Golf
-Mini-golf
-Pétanque
-Bowling
 Billard
-Natation
 Plongeon
 Natation synchronisée
 Water-polo
-Aviron
-Canoë-kayak
-Voile
 Planche à voile
 Kitesurf
-Surf
-Ski nautique
-Plongée sous-marine
 Rafting
-Athlétisme
-Course à pied
 Marathon
 Sprint
 Saut en hauteur
-Saut en longueur
-Triple saut
+# Saut en longueur removed (weak visual distinction)
 Saut à la perche
-Lancer du poids
-Lancer du disque
+# Lancer du poids removed (keep javelot & marteau)
 Lancer du javelot
 Lancer du marteau
 Course de haies
-Gymnastique
 Gymnastique rythmique
 Accrobranche
 Escalade
 Alpinisme
 Randonnée
-Cyclisme
-Ski alpin
 Saut à ski
-Patinage artistique
 Bobsleigh
 Curling
-Boxe anglaise
-Boxe thaïlandaise
+Boxe
 Karaté
-Judo
-Taekwondo
-Kung-fu
 Sumo
-MMA
 Escrime
 Tir à l'arc
-Équitation
 Rodéo
-Haltérophilie
-CrossFit
 Musculation
 Yoga
-Pilates
 Zumba
-Danse classique
 Hip-hop
 Breakdance
-Salsa
 Tango
 Valse
 Flamenco
@@ -207,46 +125,30 @@ Parkour
 Balle au prisonnier
 Tir à la corde
 Course en sac
-Parachutisme
 Parapente
 Saut à l'élastique
-Rallye
-MotoGP
 Karting
-Échecs
 Poker
-Scrabble
-Monopoly
-Uno
-Trivial Pursuit
 Time's Up
-Pictionary
 Loups-Garous
-Dobble
 Jungle Speed
-Puissance 4
-Bataille navale
-Sudoku
-Mots croisés
 Tricot
 Karaoké
-Blind test
 Escape game
 
 # Actions concrètes & situations hilarantes à mimer
 Faire du vélo
 Faire du skate
 Faire du ski
+Faire du surf
 Faire du patin à glace
-Faire du cheval
 Faire de la moto
 Conduire un camion
-Piloter un hélicoptère
 Ramer dans une barque
 Nager le papillon
 Nager la brasse
 Faire la planche
-Plonger du plongeoir
+# Plonger du plongeoir removed (covered by Plongeon)
 Sauter en parachute
 Marcher sur la lune
 Flotter en apesanteur
@@ -274,7 +176,7 @@ Marquer un panier
 Faire un strike
 Taper dans une piñata
 Gonfler un ballon
-Éclater un ballon
+# Éclater un ballon removed (keep Gonfler un ballon)
 Jongler
 Marcher sur un fil
 Sortir un lapin du chapeau
@@ -283,14 +185,13 @@ Lire dans la main
 Hypnotiser quelqu'un
 Se brosser les dents
 Se laver les cheveux
-Se sécher les cheveux
+# Se sécher les cheveux removed (keep Se laver & Se lisser les cheveux)
 Se maquiller
 Se raser la barbe
-Se mettre de la crème
 Se moucher fort
 Mettre ses lentilles
 Se parfumer
-Se couper les ongles
+# Se couper les ongles removed (keep Se limer les ongles)
 Éternuer en silence
 Avoir un torticolis
 Avoir des fourmis
@@ -305,8 +206,6 @@ Se gratter le dos
 Faire un clin d'œil
 Tirer la langue
 Faire une grimace
-Sourire pour la photo
-Prendre un selfie
 Faire un câlin
 Faire la bise
 Serrer la main
@@ -319,13 +218,12 @@ Chuchoter un secret
 Écouter aux portes
 Espionner aux jumelles
 Chercher ses clés
-Chercher ses lunettes
 Trouver un billet par terre
 Casser un verre
 Renverser son café
 Brûler un plat
 Couper des oignons
-Peler une banane
+# Peler une banane removed (keep Glisser sur une banane)
 Manger des spaghettis
 Manger une glace
 Manger du maïs
@@ -333,11 +231,8 @@ Manger trop épicé
 Manger avec des baguettes
 Boire à la paille
 Boire trop vite
-Déboucher du champagne
 Ouvrir une huître
 Casser des œufs
-Battre une omelette
-Pétrir la pâte
 Faire sauter une crêpe
 Tondre la pelouse
 Arroser les fleurs
@@ -345,7 +240,7 @@ Creuser un trou
 Balayer le sol
 Passer l'aspirateur
 Passer la serpillière
-Faire les vitres
+# Faire les vitres removed (covered by Laveur de vitres)
 Faire la vaisselle
 Étendre le linge
 Repasser une chemise
@@ -361,19 +256,19 @@ Faire le plein d'essence
 Changer une couche
 Bercer un bébé
 Donner le biberon
-Promener son chien
+# Promener son chien removed (keep Chien)
 Ramasser une crotte
-Caresser un chat
+# Caresser un chat removed (keep Chat)
 Nourrir les canards
-Traire une vache
-Tondre un mouton
+# Traire une vache removed (keep Vache)
+# Tondre un mouton removed (keep Mouton)
 Monter une tente
 Allumer un feu de camp
 Griller un marshmallow
 Chasser un moustique
 Écraser une mouche
 Fuir une guêpe
-Avoir peur d'une araignée
+# Avoir peur d'une araignée removed (keep Araignée)
 Se faire piquer
 Lire un journal
 Taper sur un clavier
@@ -388,10 +283,9 @@ Se réveiller en sursaut
 Éteindre son réveil
 Tomber amoureux
 Demander en mariage
-Se marier
 Souffler ses bougies
 Ouvrir un cadeau
-Emballer un cadeau
+# Emballer un cadeau removed (keep Ouvrir un cadeau)
 Compter des billets
 Voler un tableau
 S'évader de prison
@@ -403,7 +297,7 @@ Jouer de la trompette
 Jouer de l'accordéon
 Jouer de la flûte
 Jouer du triangle
-Diriger un orchestre
+# Diriger un orchestre removed (covered by Chef d'orchestre)
 Chanter sous la douche
 Faire du play-back
 Faire du stop
@@ -414,8 +308,7 @@ Prendre sa température
 Faire un massage cardiaque
 Mimer un mur invisible
 Mimer un escalator
-Mimer une corde tirée
-Marcher dans la neige
+# Marcher dans la neige removed (keep bataille & bonhomme de neige)
 Faire une bataille de neige
 Faire un bonhomme de neige
 Faire un château de sable
@@ -425,8 +318,6 @@ Pêcher un gros poisson
 Brûler au soleil
 Faire la sieste
 Piquer du nez
-Ouvrir un pot de confiture
-Fermer une valise trop pleine
 Chercher du réseau
 Batterie à 1 %
 Scanner ses courses
@@ -449,9 +340,9 @@ Faire semblant de travailler
 Éviter un contrôleur
 Se cacher sous le lit
 Manger de la barbe à papa
-Secouer un cadeau
+# Secouer un cadeau removed (keep Ouvrir un cadeau)
 Gonfler un matelas
-Se battre avec un parasol
+# Se battre avec un parasol removed (close to Ouvrir un parapluie cassé)
 Tomber d'un hamac
 Marcher avec des palmes
 Nouer sa cravate
@@ -466,3 +357,41 @@ Faire un discours
 Remettre un trophée
 Signer un autographe
 Saluer la foule
+Marcher à reculons
+# Éternuer sur quelqu'un removed (keep Éternuer en silence)
+Se cogner le petit orteil
+Marcher pieds nus sur des Lego
+Se faire craquer les doigts
+Sauter à cloche-pied
+Mimer un combat au ralenti
+Imiter un robot
+Faire la circulation
+# Soulever un objet très lourd removed (keep Soulever des haltères)
+Marcher dans la boue
+Éviter des lasers
+# Se gratter la tête removed (keep Se gratter le dos)
+Essayer de rester sérieux
+S'étirer au réveil
+Croiser les doigts
+Toucher du bois
+Claquer des doigts
+Envoyer un bisou
+Faire un cœur avec les mains
+Tendre l'oreille
+# Frotter ses mains de froid removed (keep Avoir froid)
+# S'essuyer le front removed (keep Se frapper le front)
+# Boire cul sec removed (profanity filter 'cul')
+Avoir le vertige
+Se retenir de rire
+Trébucher sur un tapis
+Faire du air guitar
+Faire du beatbox
+Faire la révérence
+Saluer militairement
+Faire la statue
+Ne plus sentir ses jambes
+Tirer sur un tiroir bloqué
+Se tordre la cheville
+Enlever une écharde
+Crocheter une serrure
+Déterrer un coffre
